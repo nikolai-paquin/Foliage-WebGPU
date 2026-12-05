@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "id": "dead-snag",
+  "name": "Dead snag",
+  "kind": "tree",
+  "seed": 14,
+  "structure": {
+    "height": 9,
+    "trunkRadius": 0.5,
+    "flare": 0.5,
+    "wander": 1,
+    "bareTrunk": 0.25,
+    "fork": 0.9,
+    "shape": 4,
+    "branches": 10,
+    "branchAngle": 55,
+    "angleVary": 50,
+    "branchLength": 0.42,
+    "sideBranches": 5,
+    "sideLength": 0.4,
+    "levels": 3,
+    "curve": 15,
+    "curveBack": -10,
+    "curveVary": 180,
+    "droop": 0.2,
+    "lightPull": 0.2,
+    "taper": 0.5,
+    "twist": 0.3,
+    "gnarl": 1,
+    "bole": 0.6,
+    "twigs": 3,
+    "twigLength": 0.35,
+    "thinning": 0.6
+  },
+  "foliage": {
+    "leavesPerBranch": 0
+  },
+  "surface": {
+    "bark": "#6e665a",
+    "barkType": "stringy",
+    "barkPack": "stringy",
+    "barkDeep": "#3a3630",
+    "barkAccent": "#b8b2a4",
+    "barkScale": 0.4,
+    "barkTwist": 0.15,
+    "lichen": 0.5
+  },
+  "motion": {
+    "sway": 0.2,
+    "stiffness": 0.8
+  }
+}

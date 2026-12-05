@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "id": "pond",
+  "name": "Pond",
+  "kind": "scene",
+  "seed": 121,
+  "radius": 5,
+  "items": [
+    {
+      "plant": {"from":"willow","epiphytes":[{"type":"hanging-moss","amount":0.6,"height":9},{"type":"moss","amount":0.4,"height":2}]},
+      "count": 1,
+      "minScale": 0.8,
+      "variants": 1,
+      "at": [
+        -0.62,
+        -0.5
+      ],
+      "detail": 0.5
+    },
+    {
+      "plant": "reeds",
+      "count": 7,
+      "minScale": 1,
+      "maxScale": 1.4,
+      "variants": 1,
+      "ring": [
+        0.75,
+        1
+      ],
+      "arc": [
+        200,
+        330
+      ],
+      "clumps": 2,
+      "spread": 0.6,
+      "detail": 0.3,
+      "inWater": true
+    },
+    {
+      "plant": "water-lily",
+      "count": 8,
+      "minScale": 2,
+      "maxScale": 2.6,
+      "variants": 1,
+      "ring": [
+        0.1,
+        0.75
+      ],
+      "arc": [
+        0,
+        200
+      ],
+      "clumps": 2,
+      "spread": 0.6,
+      "detail": 0.35,
+      "inWater": "float"
+    },
+    {
+      "plant": "sedge",
+      "count": 8,
+      "minScale": 1.2,
+      "maxScale": 1.6,
+      "variants": 1,
+      "ring": [
+        0.55,
+        0.95
+      ],
+      "clumps": 3,
+      "spread": 0.8,
+      "detail": 0.25
+    },
+    {
+      "plant": "ostrich-fern",
+      "count": 3,
+      "minScale": 1.4,
+      "maxScale": 1.8,
+      "variants": 1,
+      "ring": [
+        0.6,
+        0.95
+      ],
+      "arc": [
+        90,
+        200
+      ],
+      "detail": 0.3
+    }
+  ],
+  "water": {
+    "radius": [
+      2.7,
+      2.3
+    ],
+    "offset": [
+      0.4,
+      0.3
+    ],
+    "shape": 0.4,
+    "murk": 0.75,
+    "ripple": 0.15
+  },
+  "ground": {
+    "pack": "mud",
+    "detail": 0.03,
+    "spacing": 0.9
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "maple-litter",
+  "name": "Maple litter",
+  "kind": "litter",
+  "seed": 812,
+  "structure": { "brown": 0.25, "curl": 0.25, "radius": 0.9, "leaves": 2600, "edge": 0.85, "clumping": 0.7, "tilt": 0.35 },
+  "foliage": { "leafShape": "palmate", "leafPack": "maple", "leafSize": 0.13, "leafAspect": 0.95, "serration": 0.35 },
+  "surface": { "autumn": "#c42a14" }
+}

@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "id": "young-spruce",
+  "name": "Young spruce",
+  "kind": "tree",
+  "seed": 3113,
+  "structure": {
+    "height": 3,
+    "trunkRadius": 0.03,
+    "flare": 0.15,
+    "wander": 0.05,
+    "bareTrunk": 0,
+    "fork": 0,
+    "shape": 0,
+    "branches": 45,
+    "whorl": 5,
+    "branchAngle": 72,
+    "angleVary": 8,
+    "branchLength": 0.32,
+    "sideBranches": 3,
+    "sideLength": 0.5,
+    "levels": 2,
+    "curve": -5,
+    "curveBack": 20,
+    "droop": 0.25,
+    "lightPull": 0.2,
+    "thinning": 1
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafAspect": 0.6,
+    "fold": 0,
+    "petiole": 0,
+    "normalSpread": 0.5,
+    "evergreen": true,
+    "newGrowth": 0.5,
+    "newGrowthColour": "#7da65c",
+    "cluster": 0.95,
+    "clusterSize": 9,
+    "leafSize": 0.34,
+    "leavesPerBranch": 40,
+    "tufts": 2.5
+  },
+  "surface": {
+    "leaf": "#2e5a38",
+    "bark": "#7a5a48",
+    "barkType": "smooth",
+    "barkPack": "smooth",
+    "barkDeep": "#3a2a20",
+    "barkAccent": "#9a7a5a"
+  }
+}

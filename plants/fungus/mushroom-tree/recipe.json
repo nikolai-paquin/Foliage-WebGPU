@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "mushroom-tree",
+  "name": "Mushroom tree",
+  "kind": "fungus",
+  "seed": 8,
+  "structure": {
+    "capSize": 3,
+    "capShape": "flat",
+    "capDepth": 0.3,
+    "stemHeight": 7.2,
+    "stemWidth": 0.12,
+    "bulb": 0.3,
+    "gills": 48,
+    "lean": 4,
+    "ageVary": 0,
+    "irregular": 0.35,
+    "lobing": 5,
+    "stemSurface": "fibres"
+  },
+  "surface": {
+    "cap": "#5e4a6e",
+    "stem": "#d6cfc0",
+    "gill": "#c7b9d8",
+    "glow": 0.35,
+    "glowColour": "#8fb8ff",
+    "glowOn": "gills"
+  }
+}

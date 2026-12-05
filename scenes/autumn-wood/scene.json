@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "autumn-wood",
+  "name": "Autumn wood",
+  "kind": "scene",
+  "seed": 108,
+  "radius": 9,
+  "season": 0.55,
+  "items": [
+    {"plant":"maple-autumn","count":1,"minScale":0.8,"variants":1,"at":[-0.15,-0.1],"detail":0.5},
+    {"plant":"beech","count":3,"minScale":0.5,"maxScale":0.7,"variants":1,"ring":[0.55,0.95],"arc":[-80,10],"detail":0.2},
+    {"plant":"birch","count":3,"minScale":0.35,"maxScale":0.5,"variants":1,"ring":[0.55,0.95],"arc":[140,290],"clumps":1,"spread":2,"detail":0.3},
+    {"plant":"aspen","count":3,"minScale":0.35,"maxScale":0.5,"variants":1,"ring":[0.6,0.95],"arc":[150,260],"detail":0.3},
+    {"plant":"dry-bracken","count":12,"minScale":1.2,"maxScale":1.7,"variants":1,"ring":[0.15,0.9],"clumps":3,"spread":1.3,"detail":0.15},
+    {"plant":"moss-clump","count":25,"minScale":2,"maxScale":3,"variants":1,"clumps":5,"spread":1.3,"detail":0.2},
+    {"plant":{"from":"maple-litter","structure":{"radius":7,"leaves":15000,"clumping":0.8}},"count":1,"variants":1,"at":[-0.1,-0.05],"detail":0.4},
+    {"plant":"leaf-pile","count":2,"minScale":1.6,"maxScale":2,"variants":1,"ring":[0.25,0.6],"arc":[200,340],"detail":0.4},
+    {"plant":"log-with-brackets","count":1,"minScale":1.3,"ring":[0.2,0.6],"sink":0.04,"variants":1,"detail":0.5},
+    {"plant":"rock-pile","count":1,"minScale":1.5,"ring":[0.5,0.9],"variants":1,"detail":0.5},
+    {"plant":"pale-cluster","count":4,"minScale":2,"maxScale":2.5,"ring":[0.1,0.8],"clumps":2,"spread":0.5,"variants":1,"detail":0.5}
+  ],
+  "ground": { "pack": "autumn","plant":{"from":"lawn","surface":{"leaf":"#8a5a22"}},"detail":0.03,"spacing":1}
+}

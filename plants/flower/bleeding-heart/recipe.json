@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "bleeding-heart",
+  "name": "Bleeding heart",
+  "kind": "flower",
+  "seed": 2006,
+  "structure": {
+    "stems": 5,
+    "stemHeight": 0.6,
+    "stemRadius": 0.004,
+    "bend": 0.6,
+    "spacing": 0.06,
+    "headType": "bell",
+    "spire": 0,
+    "flowers": 7,
+    "petalCount": 4,
+    "petalLength": 0.032,
+    "petalWidth": 0.02,
+    "petalCurl": 0.4,
+    "headSize": 0.017,
+    "basalLeaves": 0,
+    "leafDivide": 3,
+    "tube": 0.25,
+    "tubeFlare": 0.05,
+    "stemLeaves": 4,
+    "leafTaper": 0.3,
+    "fill": 0.15
+  },
+  "foliage": {
+    "leafShape": "trifoliate",
+    "leafAspect": 0.8,
+    "leafSize": 0.16,
+    "petiole": 0.5,
+    "leafUp": 0.4,
+    "leafDroop": 0.4
+  },
+  "surface": {
+    "bark": "#6a7a50",
+    "leaf": "#5a8a5a",
+    "petal": "#d82c6a",
+    "centre": "#f4f0f0"
+  }
+}

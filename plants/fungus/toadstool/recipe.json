@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "toadstool",
+  "name": "Toadstool",
+  "kind": "fungus",
+  "seed": 3,
+  "structure": {
+    "capSize": 0.06,
+    "capDepth": 0.45,
+    "stemHeight": 0.12,
+    "stemWidth": 0.16,
+    "bulb": 0.45,
+    "ring": 0.6,
+    "spots": 0.6,
+    "count": 2,
+    "spread": 0.05,
+    "irregular": 0.2
+  },
+  "surface": {
+    "cap": "#c4241b",
+    "stem": "#f1ece0",
+    "gill": "#f2ecdf",
+    "spot": "#f4f0e6"
+  }
+}

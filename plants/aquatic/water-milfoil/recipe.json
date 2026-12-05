@@ -1,0 +1,7 @@
+{
+  "version": 1, "id": "water-milfoil", "name": "Water-milfoil", "kind": "aquatic", "seed": 15,
+  "structure": { "form": "weed", "variant": "milfoil", "height": 1, "stems": 7, "radius": 0.0025, "blades": 4, "bladeLength": 0.08, "current": 0.2, "spread": 0.15 },
+  "foliage": { "leafShape": "pinnate", "leafAspect": 0.9 },
+  "surface": { "bark": "#6a4a2a", "leaf": "#5a7a2c", "leafVariation": 0.3 },
+  "motion": { "stiffness": 0.1, "sway": 0.9, "flutter": 0.15 }
+}

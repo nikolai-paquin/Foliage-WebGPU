@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "mossy-boulder",
+  "name": "Mossy boulder",
+  "kind": "rock",
+  "seed": 23,
+  "structure": {
+    "size": 1.8,
+    "height": 0.75,
+    "roughness": 0.45,
+    "facets": 4,
+    "sink": 0.25,
+    "smoothing": 0.55
+  },
+  "surface": {
+    "barkPack": "mossy",
+    "moss": 0.45,
+    "lichen": 0.15,
+    "rock": "#7d7b70",
+    "mossTone": 0.5
+  },
+  "epiphytes": [
+    {
+      "type": "moss",
+      "amount": 0.45,
+      "height": 2,
+      "seed": 1
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "lithops",
+  "name": "Living stones",
+  "kind": "succulent",
+  "seed": 5,
+  "structure": {
+    "form": "rosette",
+    "height": 0.02,
+    "stems": 7,
+    "lobes": 1,
+    "spines": 0,
+    "spots": 1
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafAspect": 0.3
+  },
+  "surface": {
+    "bark": "#9c8c76",
+    "barkType": "smooth",
+    "barkRough": 0.3,
+    "barkDeep": "#7a6a58",
+    "barkAccent": "#b4a28a",
+    "leaf": "#b4a28a"
+  },
+  "motion": {
+    "sway": 0,
+    "flutter": 0,
+    "stiffness": 1
+  }
+}

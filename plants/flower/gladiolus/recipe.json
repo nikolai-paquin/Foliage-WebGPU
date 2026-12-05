@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "gladiolus",
+  "name": "Gladiolus",
+  "kind": "flower",
+  "seed": 2004,
+  "structure": {
+    "stems": 3,
+    "stemHeight": 1.0,
+    "stemRadius": 0.006,
+    "bend": 0.1,
+    "spacing": 0.06,
+    "headType": "bell",
+    "spire": 0.5,
+    "flowers": 7,
+    "petalCount": 6,
+    "petalLength": 0.068,
+    "petalWidth": 0.03,
+    "petalCurl": 0.8,
+    "headSize": 0.008,
+    "tube": 0.6,
+    "tubeFlare": 0.8,
+    "fill": 0.45,
+    "buds": 0.25,
+    "basalLeaves": 5,
+    "leafScale": 1.8
+  },
+  "foliage": {
+    "leafShape": "linear",
+    "leafAspect": 0.18,
+    "serration": 0,
+    "edge": "smooth"
+  },
+  "surface": {
+    "bark": "#4a7a3a",
+    "leaf": "#4a7a4a",
+    "petal": "#e8204a",
+    "centre": "#f8d0d8"
+  }
+}

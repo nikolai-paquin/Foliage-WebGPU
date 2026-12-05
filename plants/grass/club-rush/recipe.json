@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": "club-rush",
+  "name": "Club-rush",
+  "kind": "grass",
+  "seed": 2409,
+  "structure": {
+    "patchRadius": 0.35,
+    "density": 350,
+    "height": 1.4,
+    "heightVary": 0.15,
+    "width": 0.006,
+    "lean": 0.03,
+    "curl": 0,
+    "clumping": 0.5,
+    "seedHeads": 36,
+    "spike": 0,
+    "spikeletSize": 0.6,
+    "head": "club",
+    "clusterHead": 1,
+    "dryness": 0
+  },
+  "surface": {
+    "leaf": "#2a5228",
+    "straw": "#5a3a20"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "id": "pale-cluster",
+  "name": "Pale cluster",
+  "kind": "fungus",
+  "seed": 13,
+  "structure": {
+    "habit": "tuft",
+    "count": 9,
+    "capSize": 0.02,
+    "capDepth": 0.4,
+    "stemHeight": 0.06,
+    "stemWidth": 0.2,
+    "lean": 35,
+    "ageVary": 0.6,
+    "irregular": 0.3,
+    "crown": 0.6,
+    "gills": 24
+  },
+  "surface": {
+    "cap": "#d4a04c",
+    "crown": "#9a5a26",
+    "stem": "#d8c492",
+    "gill": "#b4a46a"
+  }
+}

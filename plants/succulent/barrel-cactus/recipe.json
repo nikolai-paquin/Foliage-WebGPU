@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "barrel-cactus",
+  "name": "Barrel cactus",
+  "kind": "succulent",
+  "seed": 62,
+  "structure": {
+    "form": "barrel",
+    "height": 0.5,
+    "radius": 0.32,
+    "ribs": 24,
+    "ribDepth": 0.9,
+    "spines": 1,
+    "spineLength": 0.05,
+    "spineCount": 8,
+    "spineSpread": 0.15,
+    "spineCurve": 0.35,
+    "wool": 1,
+    "flowers": 8
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafAspect": 0.3
+  },
+  "surface": {
+    "bark": "#4e7038",
+    "barkType": "smooth",
+    "barkRough": 0.05,
+    "barkDeep": "#30481f",
+    "barkAccent": "#4e7038",
+    "leaf": "#e2b840",
+    "petal": "#f0c030",
+    "centre": "#c8902a"
+  },
+  "motion": {
+    "sway": 0,
+    "flutter": 0,
+    "stiffness": 1
+  }
+}

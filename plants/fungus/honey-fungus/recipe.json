@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "honey-fungus",
+  "name": "Honey fungus",
+  "kind": "fungus",
+  "seed": 208,
+  "structure": {
+    "habit": "tuft",
+    "count": 16,
+    "capSize": 0.028,
+    "capDepth": 0.35,
+    "capShape": "convex",
+    "stemHeight": 0.11,
+    "stemWidth": 0.18,
+    "lean": 40,
+    "ageVary": 0.6,
+    "irregular": 0.4,
+    "crown": 0.5,
+    "scales": 0,
+    "scaleSize": 0.06,
+    "scaleZone": -0.6,
+    "ring": 0,
+    "gills": 8
+  },
+  "surface": {
+    "cap": "#a46c2c",
+    "crown": "#5a3618",
+    "stem": "#c8a878",
+    "gill": "#e0d0a8",
+    "spot": "#5a3a1e"
+  }
+}

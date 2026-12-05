@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "dry-tuft",
+  "name": "Dry tuft",
+  "kind": "grass",
+  "seed": 18,
+  "structure": { "patchRadius": 0.15, "density": 5000, "height": 0.26, "heightVary": 0.3, "width": 0.0025, "lean": 0.15, "curl": 0.15, "clumping": 1, "seedHeads": 5, "dryness": 0.85 },
+  "surface": { "leaf": "#7a7a48", "straw": "#b89a6a" }
+}

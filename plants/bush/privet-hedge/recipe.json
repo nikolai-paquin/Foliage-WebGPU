@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "privet-hedge",
+  "name": "Privet hedge",
+  "kind": "bush",
+  "seed": 821,
+  "structure": {
+    "height": 1.6,
+    "stems": 12,
+    "spread": 0.4,
+    "envelope": "hedge",
+    "length": 3,
+    "density": 0.4,
+    "shear": 1
+  },
+  "foliage": {
+    "leafShape": "elliptic",
+    "leafSize": 0.035,
+    "leafAspect": 0.5,
+    "edge": "smooth",
+    "gloss": 0.6,
+    "leavesPerBranch": 40,
+    "fold": 0,
+    "evergreen": true,
+    "cluster": 1,
+    "clusterSize": 15
+  },
+  "surface": {
+    "leaf": "#3c5a20",
+    "bark": "#6a5e4a",
+    "barkType": "smooth",
+    "barkPack": "smooth"
+  }
+}

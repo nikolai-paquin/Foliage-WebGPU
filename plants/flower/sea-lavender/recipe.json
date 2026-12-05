@@ -1,0 +1,40 @@
+{
+ "version": 1,
+ "id": "sea-lavender",
+ "name": "Sea lavender",
+ "kind": "flower",
+ "seed": 2832,
+ "structure": {
+  "stems": 9,
+  "stemHeight": 0.3,
+  "stemRadius": 0.0018,
+  "bend": 0.15,
+  "spacing": 0.05,
+  "headType": "umbel",
+  "flowers": 50,
+  "umbellets": 8,
+  "spire": 0.3,
+  "petalCount": 5,
+  "petalLength": 0.0018,
+  "petalWidth": 0.0015,
+  "petalCurl": 0,
+  "headSize": 0.05,
+  "branches": 3,
+  "basalLeaves": 8,
+  "leafRise": 0,
+  "leafScale": 1.1
+ },
+ "foliage": {
+  "leafShape": "elliptic",
+  "leafAspect": 0.35,
+  "leafSize": 0.09,
+  "petiole": 0.3,
+  "leafUp": 0.1
+ },
+ "surface": {
+  "bark": "#6a7a58",
+  "leaf": "#5a7a50",
+  "petal": "#9a7ac8",
+  "centre": "#b8a0d8"
+ }
+}

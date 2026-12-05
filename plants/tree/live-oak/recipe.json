@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "live-oak",
+  "name": "Southern live oak",
+  "kind": "tree",
+  "seed": 2304,
+  "structure": {
+    "height": 12,
+    "trunkRadius": 0.9,
+    "flare": 0.6,
+    "wander": 0.7,
+    "bareTrunk": 0.2,
+    "fork": 0.9,
+    "shape": 2,
+    "branches": 18,
+    "branchAngle": 88,
+    "angleVary": 14,
+    "branchLength": 1,
+    "sideBranches": 12,
+    "sideLength": 0.72,
+    "twigs": 8,
+    "twigLength": 0.55,
+    "levels": 4,
+    "twigs4": 4,
+    "curve": 6,
+    "curveBack": -22,
+    "curveVary": 60,
+    "droop": 0.55,
+    "lightPull": 0.15,
+    "thinning": 0.65,
+    "flute": 0.3,
+    "gnarl": 0.7,
+    "bole": 0.8,
+    "flatTop": 0.4,
+    "twigCards": 1,
+    "flatTwigs": 1
+  },
+  "foliage": {
+    "leafShape": "elliptic",
+    "leafSize": 0.11,
+    "leafAspect": 0.5,
+    "edge": "smooth",
+    "serration": 0,
+    "leavesPerBranch": 95,
+    "cluster": 1,
+    "clusterSize": 40,
+    "clusterForm": "bunch",
+    "evergreen": true,
+    "gloss": 0.6
+  },
+  "surface": {
+    "bark": "#4e4640",
+    "leaf": "#253c1e",
+    "barkType": "furrowed",
+    "barkPack": "furrowed",
+    "barkDeep": "#18130f",
+    "barkAccent": "#8a8478",
+    "barkScale": 0.5,
+    "barkRough": 0.9,
+    "lichen": 0.3,
+    "leafVariation": 0.2
+  },
+  "epiphytes": [
+    {
+      "type": "hanging-moss",
+      "amount": 1,
+      "height": 13,
+      "seed": 3,
+      "colour": "#66705e"
+    },
+    {
+      "type": "hanging-moss",
+      "amount": 1,
+      "height": 13,
+      "seed": 7,
+      "colour": "#5c6656"
+    }
+  ]
+}

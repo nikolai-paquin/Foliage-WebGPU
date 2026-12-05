@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foliage element: a shipped mesh (driftwood)</title>
+<style>body { margin: 0; background: #08090a; } foliage-plant { display: inline-block; width: 420px; height: 360px; }</style>
+</head>
+<body>
+<!-- The same driftwood twice. Left: `mesh-src="/mesh"` (the examples serve ../assets as their public folder) loads
+     assets/mesh/driftwood/driftwood-root.glb and draws the Blender-made model. Right: no `mesh-src`, so no request is
+     made and the grown driftwood stands in. The gate does not time this page. -->
+<script type="module">
+  import '@foliage/element/define';
+  const recipe = { kind: 'log', name: 'Driftwood root', seed: 18, structure: { form: 'driftwood', length: 0.55, radius: 0.06, taper: 0.35, endA: 'broken', endB: 'broken', stubs: 6, forks: 1, flare: 0.9, crook: 1, sink: 0.1, flutes: 0.8, twist: 0.3, knots: 4, checks: 0, mesh: 'driftwood/driftwood-root' } };
+  for (const mesh of [true, false]) {
+    const e = document.createElement('foliage-plant');
+    e.setAttribute('recipe', JSON.stringify(recipe));
+    e.setAttribute('wind', '0');
+    if (mesh) e.setAttribute('mesh-src', '/mesh');
+    document.body.append(e);
+  }
+</script>
+</body>
+</html>

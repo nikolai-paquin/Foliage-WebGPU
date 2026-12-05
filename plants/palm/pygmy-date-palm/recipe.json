@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "pygmy-date-palm",
+  "name": "Pygmy date palm",
+  "kind": "palm",
+  "seed": 303,
+  "structure": {
+    "height": 1.5,
+    "trunkRadius": 0.095,
+    "lean": 0.15,
+    "curve": 0.5,
+    "swell": 0.2,
+    "rings": 1,
+    "fronds": 40,
+    "frondLength": 1.2,
+    "leaflets": 70,
+    "leafletLength": 0.22,
+    "leafletAngle": 50,
+    "arch": 0.9,
+    "spread": 1,
+    "petiole": 0.2
+  },
+  "foliage": {
+    "leafShape": "lanceolate",
+    "leafAspect": 0.16,
+    "fold": 0.3,
+    "edge": "smooth",
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#7a6a58",
+    "barkType": "plated",
+    "barkScale": 0.2,
+    "barkRough": 0.9,
+    "barkDeep": "#6a5c4c",
+    "barkAccent": "#968470",
+    "leaf": "#3f6e2a"
+  },
+  "motion": {
+    "sway": 0.4,
+    "stiffness": 0.4,
+    "flutter": 0.7
+  }
+}

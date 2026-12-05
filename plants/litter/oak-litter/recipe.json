@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "oak-litter",
+  "name": "Oak litter",
+  "kind": "litter",
+  "seed": 813,
+  "structure": { "brown": 0.55, "curl": 0.35, "clumping": 0.65, "radius": 1.0, "leaves": 2700, "edge": 0.85 },
+  "foliage": { "leafShape": "white-oak", "leafPack": "oak", "leafSize": 0.12, "leafAspect": 0.75, "serration": 0 },
+  "surface": { "autumn": "#94441a", "leaf": "#3f6a2a" }
+}

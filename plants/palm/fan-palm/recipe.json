@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "fan-palm",
+  "name": "Fan palm",
+  "kind": "palm",
+  "seed": 43,
+  "structure": {
+    "height": 3.5,
+    "trunkRadius": 0.22,
+    "swell": 0.3,
+    "rings": 0.8,
+    "frondType": "fan",
+    "fronds": 18,
+    "frondLength": 2.2,
+    "leaflets": 40,
+    "arch": 0.4,
+    "spread": 0.9,
+    "petiole": 0.55,
+    "skirt": 6
+  },
+  "foliage": {
+    "leafShape": "lanceolate",
+    "leafAspect": 0.3,
+    "fold": 0.3,
+    "edge": "smooth",
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#6e6356",
+    "barkType": "stringy",
+    "barkDeep": "#3a322a",
+    "leaf": "#4f7a3a"
+  },
+  "motion": {
+    "sway": 0.4,
+    "stiffness": 0.6,
+    "flutter": 0.4
+  }
+}

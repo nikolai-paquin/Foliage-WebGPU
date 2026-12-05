@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "blue-fescue",
+  "name": "Blue fescue",
+  "kind": "grass",
+  "seed": 116,
+  "structure": {
+    "patchRadius": 0.2,
+    "density": 8000,
+    "height": 0.2,
+    "heightVary": 0.15,
+    "width": 0.0015,
+    "lean": 0.4,
+    "curl": 0.2,
+    "clumping": 1,
+    "seedHeads": 6,
+    "spike": 0.3,
+    "spikeletSize": 0.6,
+    "dryness": 0.05
+  },
+  "surface": {
+    "leaf": "#7c9ca8",
+    "straw": "#c4b27e"
+  }
+}

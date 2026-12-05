@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "ice-plant",
+  "name": "Ice plant",
+  "kind": "succulent",
+  "seed": 2401,
+  "structure": {
+    "form": "column",
+    "height": 0.06,
+    "radius": 0.01,
+    "ribs": 0,
+    "ribDepth": 0,
+    "stems": 9,
+    "flare": 1,
+    "spines": 0,
+    "flowers": 9
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafAspect": 0.3
+  },
+  "surface": {
+    "bark": "#5e8a3a",
+    "barkType": "smooth",
+    "barkRough": 0.05,
+    "barkDeep": "#3e5e2a",
+    "barkAccent": "#6e9a48",
+    "leaf": "#5e8a3a",
+    "petal": "#d81e8c",
+    "centre": "#f2e6b0"
+  },
+  "motion": {
+    "sway": 0,
+    "flutter": 0,
+    "stiffness": 1
+  }
+}

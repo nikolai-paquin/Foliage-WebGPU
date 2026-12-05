@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": "slate-stack",
+  "name": "Slate stack",
+  "kind": "rock",
+  "seed": 2507,
+  "structure": {
+    "form": "slabs",
+    "count": 8,
+    "size": 0.7,
+    "height": 0.05,
+    "elongation": 1.4,
+    "spread": 0.04,
+    "sizeVary": 0.4,
+    "roughness": 0.15,
+    "facets": 4,
+    "cutDepth": 0.2,
+    "wear": 0.1,
+    "sink": 0,
+    "tintVary": 0.2
+  },
+  "surface": {
+    "barkPack": "slate",
+    "rock": "#4c4e55",
+    "rockDark": "#2a2b30"
+  }
+}

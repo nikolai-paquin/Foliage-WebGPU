@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": "dune-grass",
+  "name": "Dune grass",
+  "kind": "grass",
+  "seed": 14,
+  "structure": {
+    "patchRadius": 0.5,
+    "density": 2800,
+    "height": 0.9,
+    "heightVary": 0.4,
+    "width": 0.006,
+    "lean": 0.3,
+    "curl": 0.3,
+    "clumping": 0.5,
+    "seedHeads": 14,
+    "spike": 1,
+    "dryness": 0.1,
+    "spikeletSize": 1.6,
+    "head": "ear",
+    "awns": 0
+  },
+  "surface": {
+    "leaf": "#6e8458",
+    "straw": "#c2ad84"
+  }
+}

@@ -1,0 +1,188 @@
+{
+ "version": 1,
+ "id": "cottage-garden",
+ "name": "Cottage garden bed",
+ "group": "Gardens",
+ "span": 4,
+ "seed": 64,
+ "sky": "#c8d8e4",
+ "floor": {
+  "litter": [
+   {
+    "id": "ploughed-earth",
+    "share": 0.6
+   },
+   {
+    "id": "meadow-turf",
+    "share": 0.25
+   },
+   {
+    "id": "leaf-scatter",
+    "share": 0.15
+   }
+  ],
+  "soil": "#4a3826",
+  "bare": 0.15,
+  "patch": 1.2,
+  "macro": 0.08,
+  "relief": {
+   "bumps": 0.015,
+   "bumpScale": 0.12
+  },
+  "world": [
+   {
+    "colours": [
+     "#2e2418",
+     "#342a1c"
+    ],
+    "share": 0.2,
+    "scale": 4,
+    "soft": 0.8,
+    "flat": 0.6
+   }
+  ],
+  "clump": 1,
+  "drift": {
+   "amount": 0.6
+  }
+ },
+ "stood": [
+  {
+   "id": "foxglove",
+   "density": 0.36,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.35,
+    "scale": 5
+   }
+  },
+  {
+   "id": "hollyhock",
+   "density": 0.15,
+   "size": [
+    0.8,
+    1.1
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.25,
+    "scale": 6
+   }
+  },
+  {
+   "id": "delphinium",
+   "density": 0.18,
+   "size": [
+    0.8,
+    1.1
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.3,
+    "scale": 5
+   }
+  },
+  {
+   "id": "lupin",
+   "density": 0.24,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.3,
+    "scale": 5
+   }
+  },
+  {
+   "id": "rose-bush",
+   "density": 0.06,
+   "size": [
+    0.6,
+    0.9
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.25,
+    "scale": 6
+   },
+   "reach": 35
+  },
+  {
+   "id": "lavender",
+   "density": 0.45,
+   "size": [
+    0.6,
+    1
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.3,
+    "scale": 5
+   }
+  },
+  {
+   "id": "peony",
+   "density": 0.15,
+   "size": [
+    0.8,
+    1.1
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.25,
+    "scale": 5
+   }
+  },
+  {
+   "id": "cranesbill",
+   "density": 0.9,
+   "clump": 0.8,
+   "where": {
+    "patches": 0.35,
+    "scale": 4
+   }
+  },
+  {
+   "id": "marigold",
+   "density": 0.675,
+   "clump": 0.8,
+   "where": {
+    "patches": 0.3,
+    "scale": 4
+   }
+  },
+  {
+   "id": "nasturtium",
+   "density": 0.54,
+   "clump": 0.8,
+   "where": {
+    "patches": 0.3,
+    "scale": 4
+   }
+  },
+  {
+   "id": "phlox",
+   "density": 0.36,
+   "clump": 0.8,
+   "where": {
+    "patches": 0.3,
+    "scale": 5
+   }
+  },
+  {
+   "id": "oxeye-daisy",
+   "density": 0.45,
+   "clump": 0.8,
+   "where": {
+    "patches": 0.3,
+    "scale": 5
+   }
+  }
+ ]
+}

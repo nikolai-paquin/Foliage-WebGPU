@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "douglas-fir",
+  "name": "Douglas fir",
+  "kind": "tree",
+  "seed": 1903,
+  "structure": {
+    "height": 37,
+    "trunkRadius": 1.0,
+    "flare": 0.6,
+    "wander": 0.06,
+    "bareTrunk": 0.4,
+    "fork": 0,
+    "shape": 4,
+    "branches": 46,
+    "whorl": 0,
+    "branchAngle": 98,
+    "angleVary": 20,
+    "branchLength": 0.42,
+    "sideBranches": 14,
+    "sideAngle": 55,
+    "sideLength": 0.55,
+    "levels": 2,
+    "curve": -20,
+    "curveBack": 35,
+    "curveVary": 30,
+    "droop": 0.3,
+    "weep": 0,
+    "lightPull": 0.1,
+    "thinning": 1,
+    "bole": 0.7
+  },
+  "foliage": {
+    "leafShape": "fir",
+    "leafSize": 1.2,
+    "leafAspect": 0.8,
+    "leavesPerBranch": 40,
+    "fold": 0,
+    "petiole": 0,
+    "evergreen": true,
+    "cluster": 0.95,
+    "clusterSize": 9,
+    "tufts": 1.4
+  },
+  "surface": {
+    "bark": "#5e4634",
+    "leaf": "#2c4a2e",
+    "barkType": "furrowed",
+    "barkPack": "furrowed",
+    "barkDeep": "#1e140e",
+    "barkAccent": "#8a6a50",
+    "barkScale": 0.55,
+    "barkRough": 1
+  },
+  "motion": {
+    "sway": 0.25,
+    "stiffness": 0.8
+  }
+}

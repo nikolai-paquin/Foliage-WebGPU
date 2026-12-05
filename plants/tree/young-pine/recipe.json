@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "id": "young-pine",
+  "name": "Young pine",
+  "kind": "tree",
+  "seed": 15,
+  "structure": {
+    "height": 3.4,
+    "trunkRadius": 0.06,
+    "flare": 0.2,
+    "wander": 0.2,
+    "bareTrunk": 0.08,
+    "fork": 0,
+    "shape": 0,
+    "branches": 25,
+    "whorl": 5,
+    "branchAngle": 62,
+    "branchLength": 0.36,
+    "sideBranches": 4,
+    "sideLength": 0.45,
+    "levels": 2,
+    "curve": -5,
+    "curveBack": 15,
+    "droop": 0.1,
+    "lightPull": 0.5
+  },
+  "foliage": {
+    "leafShape": "pine",
+    "fold": 0,
+    "petiole": 0,
+    "evergreen": true,
+    "leafSize": 0.45,
+    "leafAspect": 0.8,
+    "leavesPerBranch": 22,
+    "cluster": 0.9,
+    "clusterSize": 7,
+    "newGrowth": 0.6,
+    "newGrowthColour": "#b2ca5e",
+    "tufts": 2.5
+  },
+  "surface": {
+    "bark": "#7a5a44",
+    "leaf": "#4a7244",
+    "barkType": "smooth",
+    "barkPack": "smooth",
+    "barkDeep": "#3a2a20",
+    "barkAccent": "#9a7a5a"
+  }
+}

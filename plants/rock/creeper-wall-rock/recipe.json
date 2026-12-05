@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "creeper-wall-rock",
+  "name": "Creeper on a drystone wall",
+  "kind": "rock",
+  "seed": 8,
+  "structure": {
+    "size": 1,
+    "height": 1.3,
+    "elongation": 2.4,
+    "sink": 0.05,
+    "facets": 3,
+    "cutDepth": 0.15,
+    "form": "wall",
+    "beds": 5,
+    "joints": 2,
+    "wear": 0.22,
+    "roughness": 0.5,
+    "tintVary": 0.4
+  },
+  "surface": {
+    "barkPack": "granite",
+    "lichen": 0.5,
+    "moss": 0.25,
+    "autumn": "#a8231a"
+  },
+  "season": 0.6,
+  "epiphytes": [
+    {
+      "type": "creeper",
+      "amount": 0.9,
+      "height": 2.6,
+      "seed": 3
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+ "version": 1,
+ "id": "alpine-turf",
+ "name": "Alpine turf",
+ "group": "Open land",
+ "span": 8,
+ "seed": 108,
+ "floor": {
+  "litter": [
+   {
+    "id": "alpine-turf",
+    "share": 0.6
+   },
+   {
+    "id": "cushion-plant",
+    "share": 0.2
+   },
+   {
+    "id": "lichen-mat",
+    "share": 0.2
+   }
+  ],
+  "soil": "#4a4034",
+  "bare": 0.15,
+  "patch": 2,
+  "macro": 0.18,
+  "stones": {
+   "share": 0.05,
+   "colours": [
+    "#8a8680",
+    "#a09a90",
+    "#6e6a64"
+   ],
+   "size": [
+    0.02,
+    0.12
+   ]
+  },
+  "world": [
+   {
+    "colours": [
+     "#7a786e",
+     "#8a8478"
+    ],
+    "share": 0.12,
+    "scale": 4,
+    "soft": 0.6,
+    "rough": 0.8
+   },
+   {
+    "colours": [
+     "#56683a",
+     "#4e6034"
+    ],
+    "share": 0.3,
+    "scale": 7,
+    "soft": 1
+   },
+   {
+    "colours": [
+     "#6a6a4a",
+     "#727050"
+    ],
+    "share": 0.2,
+    "scale": 3,
+    "soft": 0.8
+   }
+  ]
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "blue-fescue",
+    "share": 0.5
+   },
+   {
+    "id": "lawn",
+    "share": 0.5
+   }
+  ],
+  "density": 0.6,
+  "amount": 0.6,
+  "patchiness": 0.7,
+  "scale": 3
+ },
+ "stood": [
+  {
+   "id": "gentian",
+   "density": 0.15,
+   "clump": 0.7,
+   "where": {
+    "patches": 0.4,
+    "scale": 8
+   }
+  },
+  {
+   "id": "edelweiss",
+   "density": 0.05,
+   "clump": 0.7
+  },
+  {
+   "id": "thrift",
+   "density": 0.1,
+   "clump": 0.6
+  }
+ ],
+ "sky": "#b8cce0"
+}

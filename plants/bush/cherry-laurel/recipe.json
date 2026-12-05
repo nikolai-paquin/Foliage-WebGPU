@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "cherry-laurel",
+  "name": "Cherry laurel",
+  "kind": "bush",
+  "seed": 405,
+  "structure": {"height":3,"stems":8,"spread":0.6,"envelope":"round","density":1,"droop":0.15},
+  "foliage": {"leafShape":"elliptic","leafSize":0.18,"leafAspect":0.38,"edge":"smooth","serration":0,"leavesPerBranch":22,"fold":0.2,"cup":0.3,"gloss":1,"thickness":0.7,"cluster":0.85,"clusterSize":4,"evergreen":true,"panicles":40,"panicleLength":0.15,"panicleWidth":0.3,"panicleFlowers":24,"panicleHang":0,"panicleShape":"spike","floretSize":1.8},
+  "surface": {"leaf":"#1e4a18","bark":"#5a5048","barkType":"smooth","barkDeep":"#2e2a24","barkAccent":"#7a7064","leafVariation":0.15,"petal":"#f2f0e2"}
+}

@@ -1,0 +1,46 @@
+# The live demo: the studio built as a static site and served by GitHub Pages.
+# Needs, once, in the repository's Settings > Pages: Source set to "GitHub Actions".
+name: pages
+on:
+  push:
+    branches: [main, webgpu]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # (gives the path the site is served under, /<repository name>, so a rename needs no edit here)
+      - id: pages
+        uses: actions/configure-pages@v5
+      # The studio reads the packages from source, so nothing else is built first. The recipes, scenes and biomes
+      # are bundled in; the texture and mesh packs under assets/ are copied beside the page.
+      # VITE_GPU_DEFAULT: the demo opens on WebGPU where the browser has it (WebGL otherwise; see apps/studio/src/main.ts).
+      - run: npx vite build --base "${{ steps.pages.outputs.base_path }}/"
+        working-directory: apps/studio
+        env:
+          VITE_GPU_DEFAULT: '1'
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: apps/studio/dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "vase-sponge", "name": "Vase sponge", "kind": "aquatic", "seed": 64,
+  "structure": {"form": "sponge", "variant": "vase", "height": 0.5, "spread": 0.4, "crinkle": 0.5, "polyp": 0.006, "tips": 0.6},
+  "surface": {"bark": "#6a5a8a", "barkRough": 0.9, "barkAccent": "#a888c0", "barkDeep": "#2a1a3a"},
+  "motion": {"stiffness": 1, "sway": 0, "flutter": 0}
+}

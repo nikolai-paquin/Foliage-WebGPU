@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "rope-sponge", "name": "Rope sponge", "kind": "aquatic", "seed": 65,
+  "structure": {"form": "sponge", "variant": "rope", "height": 0.6, "stems": 5, "radius": 0.014, "crinkle": 0.6, "spread": 0.1, "polyp": 0.006, "tips": 0.4},
+  "surface": {"bark": "#542430", "barkRough": 0.9, "barkAccent": "#6c3a3c", "barkDeep": "#24100e"},
+  "motion": {"stiffness": 1, "sway": 0, "flutter": 0}
+}

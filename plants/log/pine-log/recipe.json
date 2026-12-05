@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "pine-log",
+  "name": "Pine log",
+  "kind": "log",
+  "seed": 2310,
+  "structure": {
+    "form": "log",
+    "length": 3,
+    "radius": 0.24,
+    "taper": 0.15,
+    "bend": 0.1,
+    "endA": "sawn",
+    "endB": "sawn",
+    "stubs": 3,
+    "sink": 0.1
+  },
+  "surface": {
+    "barkPack": "plated",
+    "barkType": "plated",
+    "bark": "#b8683c",
+    "barkDeep": "#3a2418",
+    "barkAccent": "#e09a62",
+    "barkScale": 0.45,
+    "barkRough": 0.75,
+    "wood": "#ecd4a0",
+    "woodDark": "#c89a5a",
+    "heart": 0.35
+  }
+}

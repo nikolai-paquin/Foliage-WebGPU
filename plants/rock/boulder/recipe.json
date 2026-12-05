@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "id": "boulder",
+  "name": "Boulder",
+  "kind": "rock",
+  "seed": 11,
+  "structure": {
+    "size": 1.8,
+    "height": 0.68,
+    "facets": 8,
+    "roughness": 0.55,
+    "cutDepth": 0.32,
+    "smoothing": 0.2
+  },
+  "surface": {
+    "barkPack": "granite",
+    "lichen": 0.15
+  }
+}

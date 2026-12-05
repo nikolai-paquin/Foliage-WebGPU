@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": "papyrus",
+  "name": "Papyrus",
+  "kind": "flower",
+  "seed": 2706,
+  "structure": {
+    "stems": 16,
+    "stemHeight": 1.8,
+    "headType": "umbel",
+    "petalCount": 3,
+    "petalLength": 0.006,
+    "petalWidth": 0.002,
+    "petalCurl": 0.9,
+    "headSize": 0.22,
+    "basalLeaves": 0,
+    "flowers": 56,
+    "spire": 0.45,
+    "stemRadius": 0.007,
+    "bend": 0.2
+  },
+  "surface": {
+    "bark": "#6a9a3a",
+    "petal": "#8a7a3a",
+    "centre": "#6a5a2a"
+  }
+}

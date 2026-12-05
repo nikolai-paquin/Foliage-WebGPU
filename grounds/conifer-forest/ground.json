@@ -1,0 +1,151 @@
+{
+ "version": 1,
+ "id": "conifer-forest",
+ "name": "Conifer forest",
+ "group": "Woods",
+ "span": 6,
+ "seed": 33,
+ "sky": "#a4b0a8",
+ "floor": {
+  "litter": [
+   {
+    "id": "pine-needle-litter",
+    "share": 0.53
+   },
+   {
+    "id": "needle-floor",
+    "share": 0.3
+   },
+   {
+    "id": "moss-carpet",
+    "share": 0.07
+   },
+   {
+    "id": "pine-cones",
+    "share": 0.1
+   }
+  ],
+  "soil": "#2e2418",
+  "bare": 0,
+  "patch": 1.5,
+  "macro": 0.12,
+  "relief": {
+   "bumps": 0.015,
+   "bumpScale": 0.12
+  },
+  "world": [
+   {
+    "colours": [
+     "#2c3a1a",
+     "#34421e"
+    ],
+    "share": 0.25,
+    "scale": 6,
+    "soft": 0.9,
+    "flat": 0.3
+   },
+   {
+    "colours": [
+     "#4a3220",
+     "#42301e"
+    ],
+    "share": 0.15,
+    "scale": 5,
+    "soft": 0.8
+   }
+  ],
+  "clump": 1,
+  "drift": {
+   "amount": 0.85
+  }
+ },
+ "stood": [
+  {
+   "id": "blueberry",
+   "density": 0.8,
+   "size": [
+    0.3,
+    0.5
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.45,
+    "scale": 10
+   },
+   "reach": 25
+  },
+  {
+   "id": "moss-clump",
+   "density": 0.5,
+   "size": [
+    0.8,
+    1.6
+   ],
+   "clump": 0.85,
+   "where": {
+    "patches": 0.2,
+    "scale": 5
+   },
+   "reach": 8
+  },
+  {
+   "id": "pine-cones",
+   "density": 0.06,
+   "clump": 0.5
+  },
+  {
+   "id": "pine-log",
+   "density": 0.008,
+   "size": [
+    0.7,
+    1.1
+   ],
+   "reach": 40
+  },
+  {
+   "id": "chanterelle",
+   "density": 0.3,
+   "clump": 0.9,
+   "where": {
+    "patches": 0.08,
+    "scale": 6
+   },
+   "reach": 12,
+   "far": "none"
+  },
+  {
+   "id": "sword-fern",
+   "density": 0.03,
+   "size": [
+    0.6,
+    1
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.3,
+    "scale": 12
+   },
+   "reach": 25
+  },
+  {
+   "id": "young-spruce",
+   "density": 0.004,
+   "size": [
+    0.3,
+    0.6
+   ],
+   "clump": 0.5,
+   "reach": 40
+  }
+ ],
+ "trees": [
+  {
+   "id": "scots-pine",
+   "density": 35
+  },
+  {
+   "id": "norway-spruce",
+   "density": 45
+  }
+ ]
+}

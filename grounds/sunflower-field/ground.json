@@ -1,0 +1,77 @@
+{
+ "version": 1,
+ "id": "sunflower-field",
+ "name": "Sunflower field",
+ "group": "Fields",
+ "span": 4,
+ "seed": 235,
+ "sky": "#c4d6ea",
+ "floor": {
+  "litter": [
+   {
+    "id": "ploughed-earth",
+    "share": 1
+   }
+  ],
+  "soil": "#5a4430",
+  "bare": 0.5,
+  "patch": 2,
+  "macro": 0.1,
+  "relief": {
+   "ripples": {
+    "length": 0.75,
+    "height": 0.05,
+    "angle": 90,
+    "wander": 0.03
+   },
+   "bumps": 0.012,
+   "bumpScale": 0.08
+  },
+  "world": [
+   {
+    "colours": [
+     "#4a3a28",
+     "#54422e"
+    ],
+    "share": 0.25,
+    "scale": 12,
+    "soft": 1
+   }
+  ],
+  "edge": 0.9,
+  "paint": [
+   {
+    "colours": [
+     "#4a6a26",
+     "#56762a",
+     "#c8a028"
+    ],
+    "share": 0.45,
+    "scale": 3,
+    "dot": 0.06
+   }
+  ],
+  "graze": {
+   "colour": "#5e6a2a",
+   "amount": 0.85
+  }
+ },
+ "stood": [
+  {
+   "id": "sunflower",
+   "density": 2.5,
+   "size": [
+    0.9,
+    1.1
+   ],
+   "clump": 0,
+   "reach": 25,
+   "line": {
+    "width": 0.05,
+    "angle": 0,
+    "every": 0.75,
+    "turn": 30
+   }
+  }
+ ]
+}

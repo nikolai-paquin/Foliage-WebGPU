@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "water-lily",
+  "name": "Water lily",
+  "kind": "flower",
+  "seed": 40,
+  "structure": {
+    "stems": 5,
+    "stemHeight": 0.03,
+    "spacing": 0.15,
+    "headType": "cup",
+    "petalCount": 28,
+    "whorls": 4,
+    "petalLength": 0.075,
+    "petalWidth": 0.026,
+    "petalCurl": 0.5,
+    "headSize": 0.015,
+    "stamens": 30,
+    "buds": 0.4,
+    "basalLeaves": 3,
+    "leafRise": -1,
+    "leafScale": 10,
+    "fill": 0.1
+  },
+  "foliage": {
+    "leafShape": "round",
+    "leafAspect": 1,
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#4f6a3a",
+    "leaf": "#3f6a2e",
+    "petal": "#f6e8ee",
+    "centre": "#f2c030"
+  }
+}

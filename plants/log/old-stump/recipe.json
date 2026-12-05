@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "old-stump",
+  "name": "Old stump",
+  "kind": "log",
+  "seed": 33,
+  "structure": {
+    "form": "stump",
+    "length": 0.7,
+    "radius": 0.32,
+    "flare": 0.8,
+    "hollow": 0.5,
+    "peel": 0.4,
+    "shoots": 4,
+    "brackets": 3
+  },
+  "surface": {
+    "barkPack": "plated",
+    "moss": 0.6,
+    "cap": "#8a5a2e"
+  }
+}

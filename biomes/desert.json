@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "desert",
+  "name": "Desert",
+  "kind": "biome",
+  "about": "Sonoran desert, sparse by nature: a few tall saguaro and organ-pipe cacti as the subject, creosote-like dry shrubs spaced evenly over bare dry ground (each holds its own patch of water), barrel cacti and prickly pear, red sandstone boulders.",
+  "layers": {
+    "canopy": { "pick": 2, "plants": [
+      {"plant":"saguaro","density":0.7,"scale":[0.8,1.15],"detail":0.4,"weight":4},
+      {"plant":"organ-pipe","density":0.35,"scale":[0.8,1.1],"detail":0.2,"weight":2},
+      {"plant":"joshua-tree","density":0.2,"scale":[0.8,1.1],"weight":0.5}
+    ]},
+    "understory": { "pick": 3, "detail": 0.2, "plants": [
+      {"plant":"dry-shrub","density":3,"scale":[0.9,1.3],"clumps":3,"spread":0.1,"weight":3},
+      {"plant":"sagebrush","density":1.5,"scale":[0.7,1],"clumps":1.5,"spread":0.1,"weight":2},
+      {"plant":"ocotillo","density":0.25,"scale":[0.8,1.1],"weight":0.3}
+    ]},
+    "ground": { "pick": 3, "detail": 0.2, "plants": [
+      {"plant":"barrel-cactus","density":1.2,"scale":[0.8,1.3],"weight":2},
+      {"plant":"prickly-pear","density":0.8,"scale":[0.8,1.2],"detail":0.1,"weight":2},
+      {"plant":"pincushion-cactus","density":1.5,"scale":[1,1.4]},
+      {"plant":"dry-tuft","density":3,"scale":[0.8,1.2],"detail":0.1}
+    ]},
+    "litter": { "pick": 1, "plants": [
+      {"plant":"twig-scatter","density":0.6,"scale":[0.8,1.2]},
+      {"plant":"tumbleweed","density":0.15,"scale":[0.8,1.1]}
+    ]},
+    "accents": { "pick": 2, "plants": [
+      {"plant":"red-sandstone-boulder","density":0.8,"scale":[0.27,0.7],"sink":0.1,"weight":3},
+      {"plant":"pebbles","density":0.5,"scale":[1,1.5]},
+      {"plant":"sandstone-outcrop","density":0.04,"scale":[0.25,0.4]}
+    ]}
+  },
+  "ground": {"plant":false,"pack":"dry"}
+}

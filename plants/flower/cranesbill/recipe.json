@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "cranesbill",
+  "name": "Meadow cranesbill",
+  "kind": "flower",
+  "seed": 2407,
+  "structure": {
+    "stems": 10,
+    "stemHeight": 0.5,
+    "stemRadius": 0.002,
+    "bend": 0.4,
+    "spacing": 0.06,
+    "headType": "cup",
+    "petalCount": 5,
+    "petalLength": 0.02,
+    "petalWidth": 0.019,
+    "petalCurl": 1.6,
+    "headSize": 0.004,
+    "stamens": 10,
+    "branches": 3,
+    "buds": 0.2,
+    "basalLeaves": 4,
+    "leafRise": -0.3,
+    "stemLeaves": 3,
+    "leafTaper": 0.3,
+    "leafDivide": 2
+  },
+  "foliage": {
+    "leafShape": "palmate",
+    "lobes": 7,
+    "leafAspect": 0.9,
+    "leafSize": 0.08,
+    "petiole": 0.5,
+    "serration": 0.6,
+    "leafUp": 0.6,
+    "leafDroop": 0.2
+  },
+  "surface": {
+    "bark": "#5a7a3a",
+    "leaf": "#3e6a30",
+    "petal": "#6a6ad8",
+    "centre": "#d8d0f0"
+  }
+}

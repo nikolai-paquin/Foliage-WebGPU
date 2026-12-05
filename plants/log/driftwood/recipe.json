@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "driftwood",
+  "name": "Driftwood",
+  "kind": "log",
+  "seed": 194,
+  "structure": {
+    "form": "driftwood",
+    "length": 1.2,
+    "radius": 0.11,
+    "taper": 0.6,
+    "endA": "broken",
+    "endB": "broken",
+    "stubs": 1,
+    "forks": 0,
+    "flare": 0,
+    "crook": 0.35,
+    "sink": 0.1,
+    "hollow": 0.6,
+    "flutes": 0.7,
+    "twist": 0.2,
+    "knots": 2,
+    "checks": 2,
+    "mesh": "driftwood/driftwood"
+  },
+  "surface": {
+    "bark": "#6a6052",
+    "wood": "#a89a80",
+    "woodDark": "#3e3428",
+    "barkAccent": "#8a6c4a"
+  }
+}

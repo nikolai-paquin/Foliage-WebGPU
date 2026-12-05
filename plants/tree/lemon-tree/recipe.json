@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "id": "lemon-tree",
+  "name": "Lemon tree",
+  "kind": "tree",
+  "seed": 1814,
+  "structure": {
+    "height": 1.8,
+    "trunkRadius": 0.09,
+    "bareTrunk": 0.4,
+    "fork": 0.85,
+    "shape": 1,
+    "branches": 12,
+    "branchAngle": 55,
+    "branchLength": 1,
+    "sideBranches": 8,
+    "twigs": 6,
+    "curve": 15,
+    "curveVary": 70,
+    "droop": 0.3,
+    "lightPull": 0.35,
+    "thinning": 0.8,
+    "branchDensity": 1.2,
+    "wander": 0.6
+  },
+  "foliage": {
+    "leafShape": "elliptic",
+    "leafSize": 0.09,
+    "leafAspect": 0.5,
+    "edge": "smooth",
+    "serration": 0,
+    "gloss": 0.85,
+    "thickness": 0.5,
+    "leavesPerBranch": 14,
+    "cluster": 0.5,
+    "clusterSize": 9,
+    "evergreen": true,
+    "fruit": 110,
+    "fruitSize": 0.036,
+    "fruitDroop": 0.9
+  },
+  "surface": {
+    "bark": "#6e6658",
+    "barkType": "smooth",
+    "barkPack": "smooth",
+    "barkDeep": "#38322a",
+    "barkAccent": "#8c8474",
+    "leaf": "#3a6424",
+    "centre": "#efd320"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "echeveria-cluster",
+  "name": "Echeveria cluster",
+  "kind": "succulent",
+  "seed": 66,
+  "structure": {
+    "form": "rosette",
+    "height": 0.06,
+    "stems": 7,
+    "leaves": 28,
+    "leafWidth": 0.42,
+    "leafThick": 0.8,
+    "taper": 1,
+    "spoon": 0.15,
+    "spread": 0.2,
+    "spines": 0,
+    "incurve": 0.7,
+    "edge": 0.7
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafAspect": 0.3
+  },
+  "surface": {
+    "bark": "#55602c",
+    "barkType": "smooth",
+    "barkRough": 0,
+    "barkDeep": "#5a3a1a",
+    "barkAccent": "#7a1208",
+    "leaf": "#6a1a10"
+  },
+  "motion": {
+    "sway": 0,
+    "flutter": 0,
+    "stiffness": 1
+  }
+}

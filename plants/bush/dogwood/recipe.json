@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "dogwood",
+  "name": "Red-twig dogwood",
+  "kind": "bush",
+  "seed": 111,
+  "structure": {
+    "height": 1.8,
+    "stems": 12,
+    "spread": 0.55,
+    "envelope": "upright",
+    "density": 0.5,
+    "droop": 0.15
+  },
+  "foliage": {
+    "leafShape": "ovate",
+    "leafSize": 0.072,
+    "leafAspect": 0.55,
+    "leavesPerBranch": 16,
+    "arrangement": "opposite",
+    "edge": "smooth",
+    "serration": 0,
+    "veins": "parallel",
+    "veinStrength": 0.7,
+    "fold": 0.2,
+    "cluster": 0,
+    "clusterSize": 8,
+    "panicles": 60,
+    "panicleLength": 0.06,
+    "panicleWidth": 0.6,
+    "panicleFlowers": 24
+  },
+  "surface": {
+    "leaf": "#4a6e34",
+    "bark": "#8a2a22",
+    "barkType": "smooth",
+    "barkPack": "none",
+    "barkDeep": "#5a1612",
+    "barkAccent": "#c04a38",
+    "barkRough": 0.55,
+    "autumn": "#9a2236",
+    "petal": "#efe8cc"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "giant-toadstool",
+  "name": "Giant toadstool",
+  "kind": "fungus",
+  "seed": 31,
+  "structure": {
+    "capSize": 1.6,
+    "capDepth": 0.4,
+    "stemHeight": 3.6,
+    "stemWidth": 0.14,
+    "bulb": 0.5,
+    "ring": 0.6,
+    "gills": 40,
+    "scales": 0.5,
+    "scaleSize": 0.05,
+    "scaleCurl": 0,
+    "lean": 4,
+    "ageVary": 0,
+    "irregular": 0.2
+  },
+  "surface": {
+    "cap": "#c4241b",
+    "stem": "#f1ece0",
+    "gill": "#f2ecdf",
+    "spot": "#f4f0e6"
+  }
+}

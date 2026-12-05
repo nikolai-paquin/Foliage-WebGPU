@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "green-litter",
+  "name": "Green litter",
+  "kind": "litter",
+  "seed": 817,
+  "structure": {
+    "leaves": 1100,
+    "green": 0.6,
+    "brown": 0.12,
+    "curl": 0.12,
+    "clumping": 0.7,
+    "tilt": 0.5,
+    "twigs": 14
+  },
+  "foliage": {
+    "leafShape": "ovate",
+    "leafSize": 0.09,
+    "leafAspect": 0.6,
+    "sizeVary": 0.55
+  },
+  "surface": {
+    "autumn": "#a08a24"
+  }
+}

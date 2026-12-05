@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "chanterelle",
+  "name": "Chanterelle",
+  "kind": "fungus",
+  "seed": 7,
+  "structure": {
+    "capShape": "funnel",
+    "capSize": 0.03,
+    "capDepth": 0.7,
+    "stemHeight": 0.035,
+    "stemWidth": 0.4,
+    "count": 3,
+    "spread": 0.05,
+    "irregular": 0.9,
+    "lobing": 5,
+    "hymenium": "ridges",
+    "gills": 18
+  },
+  "surface": {
+    "cap": "#e8a326",
+    "stem": "#e6aa3a",
+    "gill": "#e09c2c"
+  }
+}

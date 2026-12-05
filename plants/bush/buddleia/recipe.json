@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "buddleia",
+  "name": "Buddleia",
+  "kind": "bush",
+  "seed": 810,
+  "structure": {
+    "height": 2.6,
+    "stems": 9,
+    "spread": 0.7,
+    "envelope": "upright",
+    "density": 0.6,
+    "droop": 0.6,
+    "weep": 0.2
+  },
+  "foliage": {
+    "leafShape": "lanceolate",
+    "leafSize": 0.12,
+    "leafAspect": 0.35,
+    "leavesPerBranch": 34,
+    "arrangement": "opposite",
+    "fuzz": 0.2,
+    "underside": "#b8c0b0",
+    "cluster": 0.9,
+    "panicles": 60,
+    "panicleLength": 0.28,
+    "panicleWidth": 0.18,
+    "panicleFlowers": 26,
+    "panicleHang": 0.45,
+    "clusterSize": 6
+  },
+  "surface": {
+    "leaf": "#3e5a30",
+    "petal": "#7a48b0",
+    "bark": "#7a7060",
+    "barkType": "smooth",
+    "barkPack": "smooth"
+  }
+}

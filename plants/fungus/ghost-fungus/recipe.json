@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "id": "ghost-fungus",
+  "name": "Ghost fungus",
+  "kind": "fungus",
+  "seed": 77,
+  "structure": {
+    "form": "bracket",
+    "capSize": 0.11,
+    "capDepth": 0.15,
+    "count": 7,
+    "host": 0.24,
+    "ageVary": 0.5,
+    "wavy": 0.6,
+    "irregular": 0.5
+  },
+  "surface": {
+    "cap": "#b3ad94",
+    "stem": "#d9d4bf",
+    "gill": "#e6e8d6",
+    "barkPack": "plated",
+    "glow": 0.75,
+    "glowColour": "#7dff4a",
+    "glowOn": "all"
+  }
+}

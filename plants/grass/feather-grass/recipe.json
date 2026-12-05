@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "feather-grass",
+  "name": "Mexican feather grass",
+  "kind": "grass",
+  "seed": 2710,
+  "structure": { "patchRadius": 0.4, "density": 4600, "height": 0.5, "heightVary": 0.2, "width": 0.0012, "lean": 0.22, "curl": 0.35, "clumping": 0.95, "seedHeads": 48, "spikeletSize": 5, "dryness": 0.25, "plume": 0.7, "spike": 0.7, "head": "feathery", "sweep": 0.12 },
+  "surface": { "leaf": "#8aa050", "straw": "#c4b484" }
+}

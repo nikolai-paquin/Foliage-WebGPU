@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "id": "snowy-log",
+  "name": "Fallen log in snow",
+  "kind": "log",
+  "seed": 17,
+  "snow": 0.8,
+  "structure": {
+    "length": 3.4,
+    "radius": 0.3,
+    "stubs": 4
+  },
+  "surface": {
+    "barkPack": "furrowed",
+    "bark": "#7a6650",
+    "barkScale": 0.6
+  }
+}

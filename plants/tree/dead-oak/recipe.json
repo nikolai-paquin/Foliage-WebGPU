@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "id": "dead-oak",
+  "name": "Dead oak",
+  "kind": "tree",
+  "seed": 3205,
+  "structure": {
+    "height": 11,
+    "trunkRadius": 0.7,
+    "flare": 0.6,
+    "wander": 0.7,
+    "bareTrunk": 0.3,
+    "fork": 0.6,
+    "shape": 1,
+    "branches": 7,
+    "branchAngle": 68,
+    "angleVary": 25,
+    "branchLength": 0.75,
+    "sideBranches": 3,
+    "sideLength": 0.5,
+    "levels": 3,
+    "curve": 25,
+    "curveBack": -15,
+    "curveVary": 110,
+    "droop": 0.1,
+    "lightPull": 0.3,
+    "taper": 0.6,
+    "thinning": 0.7,
+    "gnarl": 0.8,
+    "flute": 0.3,
+    "bole": 0.8,
+    "twigs": 2,
+    "twigLength": 0.4
+  },
+  "foliage": {
+    "leavesPerBranch": 0
+  },
+  "surface": {
+    "bark": "#6a6054",
+    "barkType": "furrowed",
+    "barkPack": "furrowed",
+    "barkDeep": "#2a241e",
+    "barkAccent": "#c8bfa8",
+    "barkScale": 0.5,
+    "barkRough": 0.9,
+    "lichen": 0.25
+  },
+  "motion": {
+    "sway": 0.15,
+    "stiffness": 0.9
+  }
+}

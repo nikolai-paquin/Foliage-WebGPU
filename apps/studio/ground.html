@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>Foliage Studio: grown ground</title>
+    <link rel="stylesheet" href="/src/style.css" />
+    <style>
+      /* The page uses the studio's stylesheet and its three columns: the list, the stage over its footer, the panel.
+         Only the bare page (no list or panel: &bare, &bench, view=tile, the measuring pages) keeps the stage full-window,
+         since the measurements are taken at that size. */
+      #stage canvas { display: block; position: absolute; left: 0; top: 0; }
+      .panel .note { color: var(--faint); font-size: 11px; margin: 2px 0 6px; }
+      .panel .seed { font-family: var(--sans); }
+      .panel .read { margin: 8px 0 4px; font: 11px/1.4 var(--mono); white-space: pre; color: var(--muted); background: var(--bg); border: 1px solid var(--line); padding: 6px; border-radius: 6px; overflow: hidden; }
+      #toast { position: fixed; left: 50%; top: 14px; transform: translateX(-50%); background: var(--raise); border: 1px solid var(--line-strong); padding: 4px 12px; border-radius: 6px; font-size: 12px; display: none; z-index: 5; }
+      .label .title span { text-transform: none; }
+      .stats dd { font-variant-numeric: tabular-nums; white-space: nowrap; }
+      /* The bar over the sky: the studio's bar and buttons, on a dark backing so they read the same on any sky (the studio's
+         own stage is dark; a blur over a bright sky tints the buttons blue). */
+      .topbar { padding: 4px; background: rgba(13, 14, 16, 0.88); border: 1px solid var(--line); border-radius: 9px; }
+      .topbar .chip { backdrop-filter: none; }
+      @media (max-width: 760px) { .panel { display: block; } }
+      body.bare { display: block; position: relative; }
+      body.bare main { position: absolute; inset: 0; display: block; }
+      body.bare .stage { position: absolute; inset: 0; }
+      body.bare .list, body.bare .inspector { display: none; }
+    </style>
+  </head>
+  <body>
+    <nav class="list" id="list" aria-label="Grounds">
+      <p class="mark"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.5 12.5c3-2 5-2 7 0s4 2 5.5 0M8 9V4.5M8 6.5c0-1.8 1.2-2.8 3-2.8 0 1.8-1.1 2.8-3 2.8ZM8 8c0-1.4-1-2.2-2.6-2.2 0 1.4.9 2.2 2.6 2.2Z"/></svg>Foliage <span>Grounds</span></p>
+      <input class="filter" id="filter" type="search" placeholder="Filter grounds" aria-label="Filter grounds" autocomplete="off" spellcheck="false" />
+      <div id="items"></div>
+      <p class="empty none-found" id="none-found" hidden>No ground matches</p>
+    </nav>
+    <main>
+      <div class="stage" id="stage"></div>
+      <section class="label" id="info"></section>
+    </main>
+    <aside class="inspector" id="inspector" aria-label="Settings"><div class="panel" id="panel"></div></aside>
+    <div id="toast"></div>
+    <script type="module" src="/src/ground-view.ts"></script>
+  </body>
+</html>

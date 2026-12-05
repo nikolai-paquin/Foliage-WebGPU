@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "sunflower",
+  "name": "Sunflower",
+  "kind": "flower",
+  "seed": 32,
+  "structure": {
+    "stems": 1,
+    "stemHeight": 1.9,
+    "stemRadius": 0.016,
+    "bend": 0.2,
+    "petalCount": 55,
+    "petalLength": 0.055,
+    "petalWidth": 0.02,
+    "petalCurl": 0.15,
+    "headSize": 0.075,
+    "nod": 30,
+    "basalLeaves": 0,
+    "stemLeaves": 16,
+    "leafTaper": 0.6,
+    "facing": 90
+  },
+  "foliage": {
+    "leafShape": "cordate",
+    "leafAspect": 0.85,
+    "leafSize": 0.3,
+    "petiole": 0.35,
+    "leafUp": 0.3,
+    "leafDroop": 0.7
+  },
+  "surface": {
+    "bark": "#5a7a30",
+    "leaf": "#4f7a2e",
+    "petal": "#f2b80c",
+    "centre": "#4a2e14"
+  }
+}

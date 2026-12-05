@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "id": "orange-tree",
+  "name": "Orange tree",
+  "kind": "tree",
+  "seed": 802,
+  "structure": {
+    "height": 2.4,
+    "trunkRadius": 0.11,
+    "bareTrunk": 0.5,
+    "fork": 0.8,
+    "shape": 1,
+    "branches": 12,
+    "branchAngle": 50,
+    "branchLength": 0.9,
+    "sideBranches": 8,
+    "twigs": 6,
+    "curve": 15,
+    "droop": 0.2,
+    "lightPull": 0.4,
+    "thinning": 0.8,
+    "branchDensity": 1.3
+  },
+  "foliage": {
+    "leafShape": "elliptic",
+    "leafSize": 0.09,
+    "leafAspect": 0.5,
+    "edge": "smooth",
+    "serration": 0,
+    "gloss": 0.85,
+    "thickness": 0.5,
+    "leavesPerBranch": 14,
+    "cluster": 0.5,
+    "clusterSize": 9,
+    "evergreen": true,
+    "fruit": 140,
+    "fruitSize": 0.038,
+    "fruitDroop": 0.85
+  },
+  "surface": {
+    "bark": "#6c6456",
+    "barkType": "smooth",
+    "barkPack": "smooth",
+    "barkDeep": "#38322a",
+    "barkAccent": "#8c8474",
+    "leaf": "#2e5422",
+    "centre": "#ec8a12"
+  }
+}

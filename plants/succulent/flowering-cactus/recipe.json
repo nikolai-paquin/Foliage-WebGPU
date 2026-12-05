@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "flowering-cactus",
+  "name": "Flowering cactus",
+  "kind": "succulent",
+  "seed": 67,
+  "structure": {
+    "form": "barrel",
+    "height": 0.13,
+    "radius": 0.065,
+    "ribs": 13,
+    "ribDepth": 0.8,
+    "tubercles": 1,
+    "stems": 3,
+    "spines": 1,
+    "spineLength": 0.012,
+    "spineCount": 18,
+    "spineSpread": 0.95,
+    "wool": 1,
+    "flowers": 24
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafAspect": 0.3
+  },
+  "surface": {
+    "bark": "#5e8048",
+    "barkType": "smooth",
+    "barkRough": 0.05,
+    "barkDeep": "#3a5230",
+    "barkAccent": "#5e8048",
+    "leaf": "#f2efe6",
+    "petal": "#e0306a",
+    "centre": "#f0d040"
+  },
+  "motion": {
+    "sway": 0,
+    "flutter": 0,
+    "stiffness": 1
+  }
+}

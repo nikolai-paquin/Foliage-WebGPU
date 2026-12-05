@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "hollyhock",
+  "name": "Hollyhock",
+  "kind": "flower",
+  "seed": 113,
+  "structure": {
+    "stems": 4,
+    "stemHeight": 2.05,
+    "stemRadius": 0.014,
+    "bend": 0.15,
+    "headType": "bell",
+    "petalCount": 5,
+    "petalLength": 0.06,
+    "petalWidth": 0.12,
+    "petalCurl": 0.5,
+    "headSize": 0.02,
+    "flowers": 24,
+    "spire": 1,
+    "buds": 0.2,
+    "seedHeads": 0.1,
+    "basalLeaves": 0,
+    "stemLeaves": 12,
+    "leafTaper": 0.85,
+    "fill": 1,
+    "tube": 0.5,
+    "tubeFlare": 0.8
+  },
+  "foliage": {
+    "leafShape": "palmate",
+    "leafAspect": 0.9,
+    "edge": "wavy",
+    "leafSize": 0.42,
+    "petiole": 0.45,
+    "leafUp": 0.35,
+    "leafDroop": 0.35
+  },
+  "surface": {
+    "bark": "#5a7a3a",
+    "leaf": "#4a7034",
+    "petal": "#d04a78",
+    "centre": "#f4dca0"
+  }
+}

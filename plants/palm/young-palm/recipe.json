@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "young-palm",
+  "name": "Young palm",
+  "kind": "palm",
+  "seed": 44,
+  "structure": {
+    "height": 0,
+    "fronds": 9,
+    "frondLength": 1.4,
+    "leaflets": 30,
+    "leafletLength": 0.18,
+    "leafletAngle": 65,
+    "arch": 0.6,
+    "spread": 0.8,
+    "petiole": 0.25
+  },
+  "foliage": {
+    "leafShape": "lanceolate",
+    "leafAspect": 0.22,
+    "fold": 0.5,
+    "edge": "smooth",
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#6a6a3e",
+    "leaf": "#5a8a32"
+  },
+  "motion": {
+    "flutter": 0.7
+  }
+}

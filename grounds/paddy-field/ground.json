@@ -1,0 +1,65 @@
+{
+ "version": 1,
+ "id": "paddy-field",
+ "name": "Rice paddy",
+ "group": "Wet",
+ "span": 4,
+ "seed": 237,
+ "sky": "#c8d8e4",
+ "floor": {
+  "litter": [],
+  "soil": "#4a4436",
+  "bare": 1,
+  "patch": 2,
+  "cover": 0,
+  "macro": 0.08,
+  "relief": {
+   "bumps": 0.004,
+   "bumpScale": 0.5
+  },
+  "world": [
+   {
+    "colours": [
+     "#7a8a90",
+     "#829298"
+    ],
+    "share": 0.6,
+    "scale": 12,
+    "soft": 0.8,
+    "flat": 1,
+    "rough": 0.05
+   },
+   {
+    "colours": [
+     "#3e3a2e",
+     "#443e32"
+    ],
+    "share": 0.2,
+    "scale": 6,
+    "soft": 0.9,
+    "flat": 1,
+    "rough": 0.1
+   }
+  ],
+  "graze": {
+   "colour": "#6e8a40"
+  }
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "rice-paddy",
+    "share": 1
+   }
+  ],
+  "density": 0.6,
+  "patchiness": 0,
+  "rows": {
+   "spacing": 0.5,
+   "angle": 0,
+   "width": 0.04
+  },
+  "heads": 0.2,
+  "topFade": 0
+ }
+}

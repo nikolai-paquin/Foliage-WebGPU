@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "tall-fescue",
+  "name": "Tall fescue",
+  "kind": "grass",
+  "seed": 7,
+  "structure": { "patchRadius": 0.55, "density": 2600, "height": 0.75, "heightVary": 0.4, "width": 0.007, "lean": 0.3, "curl": 0.28, "clumping": 0.75, "seedHeads": 40, "dryness": 0.1 },
+  "surface": { "leaf": "#3c662a" }
+}

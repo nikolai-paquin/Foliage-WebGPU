@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "bougainvillea",
+  "name": "Bougainvillea",
+  "kind": "bush",
+  "seed": 503,
+  "structure": {"height":3,"stems":9,"spread":0.9,"envelope":"round","density":0.65,"droop":0.7,"weep":0.6},
+  "foliage": {"leafShape":"ovate","leafSize":0.07,"leafAspect":0.65,"edge":"smooth","serration":0,"leavesPerBranch":16,"fold":0.1,"cluster":0.9,"clusterSize":7,"evergreen":true,"blossom":0.6,"panicles":120,"panicleLength":0.1,"panicleWidth":0.6,"panicleFlowers":12,"panicleShape":"dome","floretSize":1.8},
+  "surface": {"leaf":"#2e5222","petal":"#d01890","bark":"#6a5a44","barkType":"smooth","barkDeep":"#3a3024","barkAccent":"#8a7a62"}
+}

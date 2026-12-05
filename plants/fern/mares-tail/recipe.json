@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "mares-tail",
+  "name": "Mare's-tail",
+  "kind": "fern",
+  "seed": 2713,
+  "structure": { "fronds": 34, "frondLength": 0.35, "joints": 30, "pinnaePairs": 11, "pinnaLength": 0.03, "pinnaAngle": 50, "taper": 0.55, "arch": 0.1, "spread": 0.3, "colony": 0.35, "whorlCards": true },
+  "surface": { "bark": "#7aa040", "leaf": "#86ad3e" },
+  "foliage": { "leafShape": "lanceolate", "leafAspect": 0.3 }
+}

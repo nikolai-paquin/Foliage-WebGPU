@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "primrose",
+  "name": "Primrose",
+  "kind": "flower",
+  "seed": 1804,
+  "structure": {"stems": 14, "stemHeight": 0.08, "stemRadius": 0.0015, "spacing": 0.02, "bend": 0.5, "headType": "cup", "petalCount": 5, "petalLength": 0.016, "petalWidth": 0.016, "petalCurl": 1.7, "headSize": 0.003, "blotch": 0.25, "buds": 0.2, "basalLeaves": 2, "leafRise": -0.6, "leafScale": 2.2},
+  "foliage": {"leafShape": "elliptic", "leafAspect": 0.5, "edge": "wavy", "serration": 0.3, "veinStrength": 0.9, "tip": "rounded"},
+  "surface": {"bark": "#8a9a5a", "leaf": "#5a8a3a", "petal": "#f0d64a", "centre": "#d89008"}
+}

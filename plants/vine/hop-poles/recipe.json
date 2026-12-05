@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "hop-poles", "name": "Hops on poles and strings", "kind": "vine", "seed": 5,
+  "structure": { "form": "trellis", "width": 3.6, "height": 4.6, "posts": 3, "wires": 1, "strings": 2, "twine": 1, "leafSize": 0.2, "fruit": 22, "fruitSize": 0.05 },
+  "surface": { "bark": "#7a6448", "barkType": "smooth", "centre": "#a8c25e" },
+  "epiphytes": [{ "type": "ivy", "amount": 0.8, "height": 2, "seed": 3, "colour": "#4a7430" }]
+}

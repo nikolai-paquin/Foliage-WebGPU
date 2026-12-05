@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "fiddlehead",
+  "name": "Fiddlehead",
+  "kind": "fern",
+  "seed": 5,
+  "structure": { "fronds": 1, "frondLength": 0.55, "arch": 0.25, "pinnaePairs": 20, "pinnaLength": 0.16, "pinnaAngle": 65, "taper": 0.8, "bipinnate": 0.85, "unfurl": 0.45, "spread": 0.45, "crosiers": 7, "pinnaDroop": 0.3 },
+  "foliage": { "leafShape": 0, "leafAspect": 0.6, "fold": 0.2 },
+  "surface": { "leaf": "#558a34", "bark": "#8a9a48" }
+}

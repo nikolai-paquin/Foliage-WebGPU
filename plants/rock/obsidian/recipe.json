@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "obsidian",
+  "name": "Obsidian",
+  "kind": "rock",
+  "seed": 2501,
+  "structure": {
+    "size": 0.6,
+    "height": 0.7,
+    "elongation": 1.4,
+    "roughness": 0.35,
+    "facets": 7,
+    "cutDepth": 0.3,
+    "smoothing": 0.1,
+    "sink": 0.1,
+    "subdiv": 3,
+    "fracture": 5,
+    "conch": 0.8
+  },
+  "surface": {
+    "rock": "#17171b",
+    "rockDark": "#060608",
+    "gloss": 0.9
+  }
+}

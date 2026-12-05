@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "id": "savanna",
+  "name": "Savanna",
+  "kind": "scene",
+  "seed": 104,
+  "radius": 12,
+  "items": [
+    {"plant":"acacia","count":1,"minScale":1.5,"variants":1,"at":[-0.2,-0.15],"detail":0.5},
+    {"plant":"acacia","count":3,"minScale":0.8,"maxScale":1.1,"variants":1,"ring":[0.6,0.95],"arc":[-40,100],"detail":0.3},
+    {"plant":"dead-snag","count":1,"minScale":0.8,"variants":1,"at":[0.45,0.3],"detail":0.35},
+    {"plant":"dry-shrub","count":7,"minScale":1,"maxScale":1.6,"variants":1,"ring":[0.2,0.9],"clumps":3,"spread":1.5,"detail":0.3},
+    {"plant":"savanna-grass","count":40,"minScale":1.2,"maxScale":1.8,"variants":1,"ring":[0.05,0.95],"clumps":6,"spread":2,"detail":0.2},
+    {"plant":"dry-tuft","count":20,"minScale":2,"maxScale":3,"variants":1,"ring":[0.05,0.95],"clumps":4,"spread":1.5,"detail":0.2},
+    {"plant":"sandstone-outcrop","count":1,"minScale":0.64,"ring":[0.5,0.85],"sink":0.1,"variants":1,"detail":0.5},
+    {"plant":"boulder","count":3,"minScale":0.5,"maxScale":0.85,"ring":[0.3,0.95],"sink":0.08,"tilt":15,"variants":1,"detail":0.4},
+    {"plant":{"from":"fallen-log","structure":{"peel":0.6,"stubs":6},"surface":{"bark":"#8a7a66"}},"count":1,"minScale":1.4,"ring":[0.2,0.6],"variants":1,"detail":0.5}
+  ],
+  "ground": { "pack": "dry","plant":"dry-tuft","detail":0.1,"spacing":1.2}
+}

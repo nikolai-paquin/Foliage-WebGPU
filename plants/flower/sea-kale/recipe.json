@@ -1,0 +1,42 @@
+{
+ "version": 1,
+ "id": "sea-kale",
+ "name": "Sea kale",
+ "kind": "flower",
+ "seed": 2834,
+ "structure": {
+  "stems": 5,
+  "stemHeight": 0.45,
+  "stemRadius": 0.007,
+  "bend": 0.2,
+  "spacing": 0.12,
+  "headType": "umbel",
+  "flowers": 40,
+  "umbellets": 10,
+  "spire": 0.2,
+  "petalCount": 4,
+  "petalLength": 0.006,
+  "petalWidth": 0.005,
+  "petalCurl": 0,
+  "headSize": 0.09,
+  "branches": 3,
+  "basalLeaves": 9,
+  "leafRise": 0.1,
+  "leafScale": 2.6
+ },
+ "foliage": {
+  "leafShape": "lobed",
+  "leafAspect": 0.8,
+  "leafSize": 0.16,
+  "petiole": 0.3,
+  "leafUp": 0.3,
+  "leafDroop": 0.2,
+  "gloss": 0.4
+ },
+ "surface": {
+  "bark": "#7a9aa0",
+  "leaf": "#7e9ea4",
+  "petal": "#f2f0e6",
+  "centre": "#e8d880"
+ }
+}

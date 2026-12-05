@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "royal-palm",
+  "name": "Royal palm",
+  "kind": "palm",
+  "seed": 181,
+  "structure": {
+    "height": 16,
+    "trunkRadius": 0.3,
+    "lean": 0,
+    "curve": 0,
+    "swell": 0.2,
+    "rings": 0.15,
+    "fronds": 26,
+    "frondLength": 5.8,
+    "leaflets": 60,
+    "leafletLength": 0.17,
+    "leafletAngle": 55,
+    "arch": 0.85,
+    "spread": 0.85,
+    "petiole": 0.08,
+    "crownshaft": 0.13
+  },
+  "foliage": {
+    "gloss": 0.5,
+    "leafShape": "lanceolate",
+    "leafAspect": 0.18,
+    "fold": 0.5,
+    "edge": "smooth",
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#7e7a72",
+    "barkType": "smooth",
+    "barkRough": 0.2,
+    "barkDeep": "#8a867c",
+    "barkAccent": "#c8c4ba",
+    "leaf": "#4f8a2a",
+    "petal": "#5f8c3c"
+  },
+  "motion": {
+    "sway": 0.4,
+    "stiffness": 0.5,
+    "flutter": 0.6
+  }
+}

@@ -1,0 +1,599 @@
+diff --git a/docs/RECIPE.md b/docs/RECIPE.md
+index 93ccea3..9e89502 100644
+--- a/docs/RECIPE.md
++++ b/docs/RECIPE.md
+@@ -77,7 +77,7 @@ Layers and fields inside them may be left out; `normalise()` fills them from the
+ | tree | `flatTwigs` | 0 or 1, whole: in a leafy crown each one-segment twig and sub-twig is one flat triangle, as wide as a spike's foot, turned to face out of the crown, instead of a three-sided spike (1 triangle, not 3), so a ramified crown can build nearly every twig its cards hang from within the bark's share; bare crowns keep their spikes | 0 |
+ | tree | `roots`, `rootHeight`, `rootSpread`, `rootLimbs` | 0–24, whole: stilt (prop) roots arching from the lower trunk out to the ground, as a mangrove's (bark tubes, still in the wind); 0.02–0.6 of the height, where they leave the trunk; 0.05–1.5 of the height, how far out they land; 0–1, the share of them that instead drop plumb from a point along a main branch (30–80% out) to the ground, thickest at their foot: a banyan's pillar roots. Plank buttresses are `flute` with `flare` | 0, 0.15, 0.3, 0 |
+ | tree | `surfaceRoots` | 0–2, surface roots: each a buttress ridge rising half a radius to a radius up the bole that swells out as it comes down, runs along the ground curving (forking on big trees), sinking lower, and over its last part tapers and dives below the ground (at most half the base radius, 0.2 m); short and broad on a medium trunk (see `flare`). None on a sapling or a lightly flared trunk, otherwise three or more spread round it (on a slim trunk four or five times this, at least two), the heaviest the thickest; how many and how far from the trunk's girth and `flare`, times this. Not on trees with `buttress` or `roots` | 1 |
+-| tree | `rootNet` | 0–1, the surface roots as a spreading net (maple, plane, linden): four to six heavy round roots (each a third to a half of the bole's radius where it parts from it, the heaviest at least 1.35 times the slightest) leaving the collar at uneven angles, the bole flaring into each as a buttress shoulder with a crease between neighbours, so trunk and roots are one mass; each tapers fast to about 0.6 of its start within two trunk radii, meanders a little and goes under by about 3.4 trunk radii from the axis (less on a tree of small crown for its girth: about a third of the crown's radius, never under 1.9); the lightest swings toward a neighbour and ends in it, grafted; each forks once or twice by the pipe model into arms at least a third of its radius that hug it and reach no further than the mains (arms thinner than about a ninth of the bole's radius stay underground); where two roots' courses meet one arches over the other if there is room, else one ends inside the other, fused; the ground shows between roots; each free end bends down from level to about 54 degrees and goes into the soil while still thick, its top under the floor; the bole's bark runs on into each root and a root's into its forks. With `surfaceRoots` 0, none | 0 |
++| tree | `rootNet` | 0–1, the surface roots as a spreading net (maple, plane, linden): four to six heavy round roots (each a third to a half of the bole's radius where it parts from it, the heaviest at least 1.5 times the slightest) leaving the collar at uneven angles, the bole flaring into each as a buttress shoulder with a crease between neighbours, so trunk and roots are one mass; each tapers fast near the bole, then slowly, never under a quarter of the bole's radius before it dives, and runs on gently curving courses to about 4.5 to 5.5 trunk radii from the axis (less on a tree of small crown for its girth: about a third of the crown's radius, never under 3); each forks by the pipe model 1.9 to 3.4 trunk radii out into an arm at least 0.55 of its radius leaving at 25 to 50 degrees (arms thinner than about a ninth of the bole's radius stay underground, and none reach past the mains); pairs of neighbouring mains swing across one another, so two to four crossings, between roots a quarter of the bole's radius or more, 1.5 to 4 trunk radii out, close loops round open ground: the upper arches over the lower by both their heights less a fusing depth, rising and falling over at least three of its diameters each side, the lower pressed into the soil and swelling a little; where two roots meet anywhere else one ends inside the other, fused; each free end bends down from level to about 54 degrees and goes into the soil while still thick, its top under the floor; the bole's bark runs on into each root and a root's into its forks. With `surfaceRoots` 0, none | 0 |
+ | tree | `fluteFoot` | 0–1, a fluted foot (redwood, bald cypress): the bole widens in a straight cone over the lowest 1.5–2.5 m, rounded off where it meets the bole, made of 9–14 broad round-topped ribs of uneven width and depth (the widest and deepest at least twice the narrowest and shallowest) parted by narrow grooves, each furrow running up 4–7 base radii before it fades, each to its own height; at the floor the ribs are still wide and the ground line cuts across them (they go on under it), the footprint a scalloped circle with the crests about 1.9–2.2 base radii out, no toe or tip; a few split in two near the ground; no separate surface roots, and it takes the place of `flute`, `buttress` and the root lobes on the trunk's foot; the trunk then takes 64 sides at full detail | 0 |
+ | tree | `sinew` | 0–1, a smooth bole's own form (beech, plane, gum, birch, aspen), which its bark cannot draw: long broad swells running up from the root lobes (from just above the flare), wandering a little round and fading in and out, with shallow hollows between, up to about 14% of the radius; an oval section (4%) turning about a radian every 1.2–2 m; and under the collar of the lowest big limb (9 cm thick or more) two to five wrinkle arcs as low ridges, unequal in spacing and length, the lower ones longer, curving up round the collar near it and drooping at their ends lower down, the trunk taking rings 3.5 cm apart there. The trunk takes a side to every 5.5 cm round, up to 28 (about 1,100 triangles more on a beech). It fades out below about 14 sides, none below detail 0.5; the arcs are drawn from detail 0.75 up | 0 |
+ | tree | `plates` | 0–1, a smooth or patchy bole's outline (beech, plane, gum), so it is not a plain tube: unequal low bosses and shallow dished hollows 25 to 50 cm across (two octaves of value noise round and up the trunk, a third scaling each boss's height), about 2 to 4% of the radius at 1 (5% at most), from just above the root flare and fading out into the crown; from its own random stream, so nothing else moves. The trunk takes a side to every 4.5 cm round, up to 36, and its rings are spaced wider by that much to the power 1.3, so its triangles stay about the same (about +100 to +200 on beech, plane and gum). It fades out below about three sides to a boss, so lower detail draws a round trunk. Surface roots and collars follow it | 0 |
+diff --git a/packages/core/src/tree.ts b/packages/core/src/tree.ts
+index 1c2bebd..a6e22fd 100644
+--- a/packages/core/src/tree.ts
++++ b/packages/core/src/tree.ts
+@@ -969,7 +969,7 @@ function netMains(tr: Stem, lobes: number[][], rb: number) {
+   const wMax = Math.max(...ms.map((m) => m.w));
+   const rhos = ms.map((m) => rb * clamp((m.lobe ? lerp(0.37, 0.5, m.w / wMax) : rn.range(0.34, 0.38)) * Math.exp(0.06 * rn.gaussian()), 0.34, 0.52));
+   const hiI = rhos.indexOf(Math.max(...rhos)), loR = Math.min(...rhos);
+-  if (rhos[hiI] < 1.35 * loR) rhos[hiI] = 1.35 * loR;
++  if (rhos[hiI] < 1.5 * loR) rhos[hiI] = 1.5 * loR;
+   return { rn, ms, rhos, hiR: rhos[hiI] };
+ }
+ 
+@@ -2900,7 +2900,7 @@ function surfaceRoots(b: MeshBuilder, tr: Stem, stems: Stem[], d: number, tally?
+   // the bole into each root and from a root into its forks (the joint array, as on a limb's collar). All from its own
+   // stream ('root net'), so nothing else moves.
+   const net = () => {
+-    const NET = F.net!, low = d < 0.5, most = 2, DIVE = 1.4;
++    const NET = F.net!, DIVE = 1.4;
+     const { rn, ms, rhos } = netMains(tr, lobes, rb);
+     if (nets) nets.main = rhos.slice();
+     // (a root: its course in plan, points c at distances xs along; L long; radius by rho; its forks [x, the child's
+@@ -2908,12 +2908,14 @@ function surfaceRoots(b: MeshBuilder, tr: Stem, stems: Stem[], d: number, tally?
+     // the collar (e, in its radii, out to x0 + 5 radii); its ridge on the bole (xb, h0); where it is lifted over another
+     // [x, plateau, ramp, rise] and held down under one [from, to, x, half-width of the graft]; the root it ends inside
+     // and where; its parent and where on it)
+-    type Path = { c: V[]; xs: number[]; L: number; rho0: number; gen: number; r: Random; forks: number[][]; lam: number; ph: number; sl: number; ld: number; xd: number; e: number; x0: number; xf: number; xb?: number; h0?: number; up: number[][]; low: number[][]; into?: [Path, number]; pa?: Path; at: number; rows: Row[]; start: number; id?: number };
+-    // (its radius: tapering a little, by the pipe model at each fork, and to about half over its last five radii; never
+-    // under 0.45 of its start, so it goes into the ground thick)
+-    // (T-882b: a main root tapers fast near the bole, from its buttress shoulder to about 0.6 of it within two trunk radii,
+-    // then slowly; an arm evenly. Never under 0.45 of its start at a free end, so it goes into the ground thick)
+-    const rho = (P: Path, x: number) => { let f = P.rho0 * (P.gen ? lerp(1, 0.8, clamp(x / P.L, 0, 1)) * (P.into ? 1 : lerp(1, 0.75, smooth(P.L - 4 * P.rho0, P.L, x))) : lerp(0.55, 1, Math.exp(-x / (0.9 * rb)))); for (const [fx, q] of P.forks) f *= lerp(1, Math.sqrt(1 - q), smooth(fx, fx + 1.5 * P.rho0, x)); return P.into ? f : Math.max(f, (P.gen ? 0.55 : 0.45) * P.rho0); };
++    type Path = { c: V[]; xs: number[]; L: number; Lt: number; rho0: number; gen: number; r: Random; forks: number[][]; lam: number; ph: number; sl: number; ld: number; xd: number; e: number; x0: number; xf: number; xb?: number; h0?: number; up: number[][]; low: number[][]; at2: number[]; into?: [Path, number]; pa?: Path; at: number; rows: Row[]; start: number; id?: number };
++    // (its radius, by the pipe model at each fork. T-887: a main root tapers fast near the bole, from its buttress shoulder
++    // to about two thirds of it within two trunk radii (as T-882b), then slowly, to about 0.4 of its start where it goes under,
++    // but never under a quarter of the trunk's radius, so its outer run is still a stout root; an arm evenly, to 0.8 of
++    // its start, then a little more over its last four radii. Never under 0.45 (an arm 0.55) of its start at a free end,
++    // so it goes into the ground thick)
++    const rho = (P: Path, x: number) => { let f = P.rho0 * (P.gen ? lerp(1, 0.8, clamp(x / P.Lt, 0, 1)) * (P.into ? 1 : lerp(1, 0.85, smooth(P.L - 4 * P.rho0, P.L, x))) : lerp(0.6, 1, Math.exp(-x / (0.9 * rb))) * lerp(1, 0.85, clamp(x / P.Lt, 0, 1))); for (const [fx, q] of P.forks) f *= lerp(1, Math.sqrt(1 - q), smooth(fx, fx + 1.5 * P.rho0, x)); return P.into && P.gen ? f : Math.max(f, P.gen ? 0.55 * P.rho0 : Math.max(0.45 * P.rho0, 0.26 * rb)); };
++    const axis = (p: V) => Math.hypot(p[0] - c0[0], p[2] - c0[2]);
+     // (where on its course a point x lies, and the course's direction there)
+     const on = (P: Path, x: number): [V, V] => {
+       let j = 0;
+@@ -2929,7 +2931,7 @@ function surfaceRoots(b: MeshBuilder, tr: Stem, stems: Stem[], d: number, tally?
+       y -= P.low.reduce((m, [, , xk, ws, pr]) => Math.max(m, (pr ?? 0) * rho(P, x) * (1 - smooth(ws, ws + P.rho0, Math.abs(x - xk)))), 0);
+       // (an arm leaving a root where it is lifted rises with it, coming down over five of its radii)
+       y += rise(P, x);
+-      return P.into ? lerp(y, Math.min(y, yOf(P.into[0], P.into[1])), smooth(P.L - 3 * P.rho0, P.L, x)) : y - dive(P, Math.max(0, x - P.xd));
++      return P.into ? lerp(y, Math.min(y, yOf(P.into[0], P.into[1]) - 0.6 * rho(P, x)), smooth(P.L - 3 * P.rho0, P.L, x)) : y - dive(P, Math.max(0, x - P.xd));
+     };
+     // (a free end's dive, u past its start: from nearly level, so there is no knee, steepening evenly to about 54 degrees
+     // at the floor and on, over two to three of its radii: the root seen bending down into the soil while still thick,
+@@ -2939,43 +2941,48 @@ function surfaceRoots(b: MeshBuilder, tr: Stem, stems: Stem[], d: number, tally?
+     const yOf = (P: Path, x: number) => yb(P, x) + P.up.reduce((m, [xk, pk, Rk, dy]) => Math.max(m, dy * (1 - smooth(pk, pk + Rk, Math.abs(x - xk)))), 0);
+     // (a lower root swells by a tenth where another lies over it, as grafted roots do)
+     const graft = (P: Path, x: number) => 1 + P.low.reduce((m, [, , xk, ws]) => Math.max(m, 0.1 * (1 - smooth(ws, ws + P.rho0, Math.abs(x - xk)))), 0);
+-    const plan = (p: V, head: number, L: number, rho0: number, gen: number, r: Random, o: { xb?: number; h0?: number; pa?: Path; at?: number; straight?: boolean; swing?: number; end?: boolean }): Path => {
+-      const forks: number[][] = [], nf = gen >= most || o.end ? 0 : gen === 0 ? (r.float() < 0.35 ? 1 : 2) : gen === 1 ? (r.float() < 0.85 ? 1 : 0) : r.float() < 0.5 ? 1 : 0;
+-      const x0 = o.xb ?? 0;
+-      for (let k = 0; k < nf; k++) {
+-        const fx = (nf === 2 ? (k ? r.range(0.5, 0.65) : r.range(0.22, 0.38)) : r.range(0.25, 0.55)) * (gen ? 1 : 0.7);
+-        // (T-882b: on a main root, short and thick now, its forks along its free part, past its ridge, and at least 1.5 of its
+-        // radii before its end)
+-        const at = gen ? Math.max(x0 + 2.5 * rho0, fx * L) : x0 + fx * (L - x0);
+-        if (gen ? fx * L > L - 3.2 * rho0 : at > L - 1.5 * rho0) continue;
+-        forks.push([at, gen ? r.range(0.4, 0.5) : r.range(0.25, 0.4), (k + (r.float() < 0.5 ? 0 : 1)) % 2 ? 1 : -1]);
+-      }
+-      const lam = Math.max(L / r.range(1.2, 2.2), 9 * rho0), ph = r.range(0, 6.3), amp = o.straight ? 0 : (o.swing ? 0.3 : 1) * r.range(0.3, 0.5) * (r.float() < 0.35 ? 1.5 : 1) * (gen ? 0.25 : Math.min(1, rho0 / (0.45 * rb)));
+-      const bend = o.swing ?? r.range(-0.4, 0.4), sl = Math.tan(r.range(0.05, 0.1)), e = gen ? 0 : r.range(0, 0.35);
+-      // (the course, a point every third of its radius, a radius past its end for the buried tip: its heading swinging a
+-      // quarter to two fifths of a radian either way, one to two times over its length, on a slow drift, kicked away from
+-      // each fork, and held straight over its last three radii, so it goes under along its own heading)
++    // (a root's course in plan (T-887): from p, heading `head`, turning steadily by `turn` radians a metre until xt along
++    // (an arc), wandering gently either side of that (a slow sine in its heading, wv = [wavelength, phase, amplitude]),
++    // a point every third of its radius; it ends where it first lies `reach` from the trunk's axis, or `most` along,
++    // and runs a radius further for the buried tip. Its forks are given by how far from the axis they leave: [distance,
++    // the child's share of the section, side], each kept past its ridge and three and a half radii before its end)
++    const plan = (p: V, head: number, rho0: number, gen: number, r: Random, o: { xb?: number; h0?: number; pa?: Path; at?: number; turn?: number; xt?: number; reach: number; most: number; wv: number[]; forks?: number[][] }): Path => {
++      const [lam, ph, amp] = o.wv, turn = o.turn ?? 0, xt = o.xt ?? Infinity, x0 = o.xb ?? 0;
++      // (past xt it bends back outward, toward the direction straight away from the trunk, by up to 0.3 radians a trunk
++      // radius, so a root that swung across a neighbour heads out again rather than lying along the next)
+       const c: V[] = [p], xs = [0];
+-      let kick = 0, q = p;
++      let q = p, L = o.most, back = 0;
+       for (let x = 0; x < L + rho0; ) {
+-        const dx = 0.3 * rho0;
+-        kick -= forks.reduce((a, [fx, , sd]) => a + (x < fx && x + dx >= fx ? 0.12 * sd : 0), 0);
+-        const xh = Math.min(x + 0.5 * dx, L - 3 * rho0), h = o.straight ? head + kick : head + (bend * xh) / L + amp * (Math.sin(ph + (2 * Math.PI * xh) / lam) - Math.sin(ph)) + kick;
++        const dx = 0.3 * rho0, xh = x + 0.5 * dx, h0 = head + turn * Math.min(xh, xt) + amp * (Math.sin(ph + (2 * Math.PI * xh) / lam) - Math.sin(ph));
++        if (xh > xt) { const out = Math.atan2(q[2] - c0[2], q[0] - c0[0]), g = out - h0 - back; back += clamp(g - 2 * Math.PI * Math.round(g / (2 * Math.PI)), -0.3 * dx / rb, 0.3 * dx / rb); }
++        const h = h0 + back;
+         q = add(q, [Math.cos(h), 0, Math.sin(h)], dx);
+         x += dx;
+         c.push(q);
+         xs.push(x);
++        if (L === o.most && axis(q) >= o.reach) L = x;
++      }
++      const forks: number[][] = [];
++      for (const [dA, sh, sd] of o.forks ?? []) {
++        const j = c.findIndex((pt) => axis(pt) >= dA);
++        if (j >= 0 && xs[j] >= x0 + 0.3 * rho0 && xs[j] <= L - 2.5 * rho0 && !forks.some((f) => Math.abs(f[0] - xs[j]) < 3 * rho0)) forks.push([xs[j], sh, sd]);
+       }
+-      const P: Path = { c, xs, L, rho0, gen, r, forks, lam, ph, sl, ld: 1, xd: Infinity, e, x0, xf: x0 + 0.5 * rho0, xb: o.xb, h0: o.h0, up: [], low: [], pa: o.pa, at: o.at ?? 0, rows: [], start: -1 };
++      const sl = Math.tan(r.range(0.05, 0.1)), e = gen ? 0 : r.range(0, 0.35);
++      const P: Path = { c, xs, L, Lt: L, rho0, gen, r, forks, lam, ph, sl, ld: 1, xd: Infinity, e, x0, xf: x0 + 0.5 * rho0, xb: o.xb, h0: o.h0, up: [], low: [], at2: [], pa: o.pa, at: o.at ?? 0, rows: [], start: -1 };
+       P.ld = (2 * (yb(P, L) + 0.95 * rho(P, L))) / (sl + DIVE);
+       P.xd = L - P.ld;
+       return P;
+     };
+     // (every point where two roots' courses cross in plan, along the first: [x on a, x on b, sine of the angle])
++    // (each course's box in plan, [min x, min z, max x, max z], so courses far apart are passed over quickly)
++    const boxes = new WeakMap<V[], number[]>(), box = (c: V[]) => { let q = boxes.get(c); if (!q) { q = [Infinity, Infinity, -Infinity, -Infinity]; for (const p of c) { q[0] = Math.min(q[0], p[0]); q[1] = Math.min(q[1], p[2]); q[2] = Math.max(q[2], p[0]); q[3] = Math.max(q[3], p[2]); } boxes.set(c, q); } return q; };
++    const apart = (q: number[], x: number, z: number, m: number) => x < q[0] - m || x > q[2] + m || z < q[1] - m || z > q[3] + m;
+     const meets = (a: Path, b: Path) => {
+-      const out: number[][] = [];
++      const out: number[][] = [], qa = box(a.c), qb = box(b.c);
++      if (qa[2] < qb[0] || qb[2] < qa[0] || qa[3] < qb[1] || qb[3] < qa[1]) return out;
+       for (let i = 0; i + 1 < a.c.length && a.xs[i] < a.L; i++) {
+         const p = a.c[i], u = sub(a.c[i + 1], p);
++        if (apart(qb, p[0], p[2], 0.5 * rb)) continue;
+         for (let j = 0; j + 1 < b.c.length && b.xs[j] < b.L; j++) {
+           const q = b.c[j], v = sub(b.c[j + 1], q), den = u[0] * v[2] - u[2] * v[0];
+           if (Math.abs(den) < 1e-12) continue;
+@@ -2989,34 +2996,59 @@ function surfaceRoots(b: MeshBuilder, tr: Stem, stems: Stem[], d: number, tally?
+     // held down; and whether it may be held down there: clear of its collar and dive and of where it is lifted)
+     // (the ramps' outer halves may run over a graft; a fork under a lift is lifted too, its arm rising with it; a root
+     // may be held down anywhere off its ridge)
+-    const canLift = (P: Path, x: number, pk: number, Rk: number) => { const a = x - pk - 0.5 * Rk, b = x + pk + 0.5 * Rk; return x - pk - Rk >= P.xf && x + pk + Rk <= Math.min(P.xd, P.L) - 0.5 * P.rho0 && !P.low.some(([l, h]) => h > a && l < b); };
+-    const canHold = (P: Path, a: number, b: number) => a >= P.x0 + 0.5 * P.rho0 && b <= P.L && !P.up.some(([x, pk, Rk]) => x + pk + 0.5 * Rk > a && x - pk - 0.5 * Rk < b);
++    // (T-887: the outer ramp ends where the dive starts; a main root's inner ramp may start on its ridge, so it leaves the flare higher and runs on over the other,
++    // the bole's shoulder carrying it: roots leave the collar at different heights; its plateau starts past the ridge)
++    const canLift = (P: Path, x: number, pk: number, Rk: number) => { const a = x - pk - 0.5 * Rk, b = x + pk + 0.5 * Rk; return (P.gen ? x - pk - Rk >= 0 : x - pk >= P.xf && x - pk - Rk >= 0.5 * P.x0) && x + pk + Rk <= (P.into ? P.L - 0.5 * P.rho0 : P.xd) && !P.low.some(([l, h]) => h > a && l < b); };
++    const canHold = (P: Path, a: number, b: number) => a >= 0.6 * P.x0 && b <= P.L && !P.up.some(([x, pk, Rk]) => x + pk + 0.5 * Rk > a && x - pk - 0.5 * Rk < b);
+     // (one root over the other at a crossing (xu along the upper, xl the lower, sn the sine of their angle), if both
+     // have room: the upper's centre raised to the lower's top plus its own half-height less the fusing depth, on a
+     // plateau over the lower's width, with ramps no steeper than about 24 degrees on average)
+-    const over = (U: Path, xu: number, D: Path, xl: number, sn: number) => {
++    // (T-887: the ramps each side at least three of the upper root's diameters long, so it rises and falls gently, no knee;
++    // `dry` only asks whether it would fit)
++    const over = (U: Path, xu: number, D: Path, xl: number, sn: number, dry = false) => {
+       const ru = rho(U, xu), rl = rho(D, xl), fuse = 0.25 * Math.min(ru, rl);
+       const pk = Math.min(rl / Math.max(sn, 0.4), 2.5 * rl) + 0.3 * ru, ws = Math.min(ru / Math.max(sn, 0.4), 2.5 * ru);
+-      const dy = yOf(D, xl) - 0.3 * rl + 1.07 * rl + 0.95 * ru - fuse - yb(U, xu), Rk = Math.max(2.2 * dy, 2 * ru);
++      const dy = yOf(D, xl) - 0.3 * rl + 1.07 * rl + 0.95 * ru - fuse - yb(U, xu), Rk = Math.max(2.8 * dy, 6 * ru);
+       if (dy <= 0 || !canLift(U, xu, pk, Rk) || !canHold(D, xl - ws - 0.5 * ru, xl + ws + 0.5 * ru)) return false;
++      if (dry) return true;
+       U.up.push([xu, pk, Rk, dy]);
+       D.low.push([xl - ws - 0.5 * ru, xl + ws + 0.5 * ru, xl, ws, 0.3]);
+-      crs.push([U, xu, D, xl, fuse]);
++      crs.push([U, xu, D, xl, fuse, Rk / ru, pk]);
+       return true;
+     };
+     // (a new root's crossings with every root already planned, taken in order along it; where it can go neither over nor
+     // under, it ends there inside the other, fused, or, if it would be a stub, is not drawn)
+-    const all: Path[] = [], crs: [Path, number, Path, number, number][] = [];
++    const all: Path[] = [], crs: [Path, number, Path, number, number, number, number][] = [];
++    // (where a new root's course meets those already planned, in order along it: [x on it, x on the other, sine of the
++    // angle, the other's index]; not its parent by the fork, nor a sibling by their shared fork)
++    const crossings = (N: Path) => all.flatMap((E) => (E === N.into?.[0] ? [] : meets(N, E).filter(([xn, xe]) => !(E === N.pa && Math.abs(xe - N.at) < 3 * N.rho0 + rho(E, xe)) && !(N.pa && E.pa === N.pa && E.at === N.at && xn < 4 * N.rho0)).map((m) => [...m, all.indexOf(E)]))).sort((a, b) => a[0] - b[0]);
++    // (T-887: a crossing is drawn only between two stout roots, each a quarter of the trunk's radius or more there, at a
++    // good angle (25 degrees or more), 1.5 to 4 trunk radii from the axis, where it is seen, and at most four to a tree;
++    // anywhere else the roots meet by one ending inside the other, fused)
++    const okCross = (A: Path, xa: number, B: Path, xb: number, sn: number) => { const da = axis(on(A, xa)[0]); return crs.length < 4 && Math.min(rho(A, xa), rho(B, xb)) >= 0.25 * rb && sn >= 0.42 && da >= 1.5 * rb && da <= 4 * rb; };
++    // (whether a root planned would lie along another without crossing it: its course within 0.9 of their two radii of
++    // another's, away from where it crosses one, from its own fork and from the collar)
++    const touches = (N: Path) => {
++      const ms = crossings(N);
++      for (let i = 0; i < N.c.length && N.xs[i] <= N.L; i += 2) {
++        const p = N.c[i], x = N.xs[i], rn = rho(N, x);
++        if ((N.pa && x < 4 * N.rho0) || axis(p) < 1.6 * rb || ms.some(([xn]) => Math.abs(xn - x) < 4 * rn)) continue;
++        for (const E of all) if (E !== N.into?.[0] && !apart(box(E.c), p[0], p[2], 1.5 * rb)) for (let j = 0; j < E.c.length && E.xs[j] <= E.L; j += 2) {
++          if (E === N.pa && Math.abs(E.xs[j] - N.at) < 4 * N.rho0) continue;
++          if (Math.hypot(E.c[j][0] - p[0], E.c[j][2] - p[2]) < 0.9 * (rn + rho(E, E.xs[j]))) return true;
++        }
++      }
++      return false;
++    };
+     const settle = (N: Path) => {
+       // (all of it undone if the root is not drawn after all, so nothing arches over a root that is not there)
+-      const snap = [...all, N].map((E) => [E.up.length, E.low.length]), nc = crs.length;
+-      const undo = () => { [...all, N].forEach((E, i) => { E.up.length = snap[i][0]; E.low.length = snap[i][1]; }); crs.length = nc; return false; };
+-      const xs = all.flatMap((E) => (E === N.into?.[0] ? [] : meets(N, E).filter(([xn, xe]) => !(E === N.pa && Math.abs(xe - N.at) < 3 * N.rho0 + rho(E, xe)) && !(N.pa && E.pa === N.pa && E.at === N.at && xn < 4 * N.rho0)).map((m) => [...m, all.indexOf(E)]))).sort((a, b) => a[0] - b[0]);
+-      for (const [xn, xe, sn, ei] of xs) {
++      const snap = [...all, N].map((E) => [E.up.length, E.low.length, E.at2.length]), nc = crs.length;
++      const undo = () => { [...all, N].forEach((E, i) => { E.up.length = snap[i][0]; E.low.length = snap[i][1]; E.at2.length = snap[i][2]; }); crs.length = nc; return false; };
++      for (const [xn, xe, sn, ei] of crossings(N)) {
+         if (xn >= N.L) break;
+         const E = all[ei], thin = rho(N, xn) < rho(E, xe);
+         const first = N.r.float() < 0.7 === thin;
+-        if (first ? over(N, xn, E, xe, sn) || over(E, xe, N, xn, sn) : over(E, xe, N, xn, sn) || over(N, xn, E, xe, sn)) continue;
++        if (okCross(N, xn, E, xe, sn) && (first ? over(N, xn, E, xe, sn) || over(E, xe, N, xn, sn) : over(E, xe, N, xn, sn) || over(N, xn, E, xe, sn))) continue;
+         // (two main roots meeting by the bole, on their ridges, merge into the collar; further out a main root ends in the
+         // other, fused; an arm too short for that is not drawn)
+         if (!N.gen && xn < N.x0 + 1.5 * N.rho0) continue;
+@@ -3028,88 +3060,107 @@ function surfaceRoots(b: MeshBuilder, tr: Stem, stems: Stem[], d: number, tally?
+       // (a fused end is held down in its host, which swells round it)
+       // (T-882b: a main root ending in another by the bole, on its ridge, where it cannot be held down, is kept, ending in
+       // it as it stands: two heavy roots joined near the trunk)
+-      if (N.into) { const [E, xe] = N.into; if (canHold(E, xe - 2 * N.rho0, xe + 2 * N.rho0)) E.low.push([xe - 2 * N.rho0, xe + 2 * N.rho0, xe, N.rho0]); else if (N.gen) return undo(); }
++      // (T-887: a main root ending in one it cannot press down still gets a section of the host's drawn over its end)
++      if (N.into) { const [E, xe] = N.into; if (canHold(E, xe - 2 * N.rho0, xe + 2 * N.rho0)) E.low.push([xe - 2 * N.rho0, xe + 2 * N.rho0, xe, N.rho0]); else if (N.gen) return undo(); else E.at2.push(xe); }
+       all.push(N);
+       return true;
+     };
+-    // The main roots, each from its ridge on the bole.
+-    const mains: Path[] = [];
+-    // (the lightest main, two of six, swings round toward its nearest neighbour: its heading starts turned two fifths of the
+-    // way to it and turns on by 1.7 to 2.1 times the angle between them, so the two meet near the bole, where it ends in
+-    // the other, grafted, two thick roots joined, or arches over it if there is room)
+-    const dirs = ms.map((m) => add(scale(tr.ref[0], Math.cos(m.a)), bin, Math.sin(m.a))), hs = dirs.map((o) => Math.atan2(o[2], o[0]));
+-    const wrap = (a: number) => a - 2 * Math.PI * Math.round(a / (2 * Math.PI)), swing = rhos.map((_, i) => i).sort((a, b) => rhos[a] - rhos[b]).slice(0, ms.length >= 6 ? 2 : 1);
+-    // (T-882b: how far a main root reaches from the trunk's axis to where it goes under: at most 3.4 trunk radii, and
+-    // about a third of the crown's radius on a tree of small crown for its girth (an ancient oak's), though never under
+-    // 1.9 radii, so the roots are underground within 2 to 4 trunk radii as in a mature maple's foot)
++    // The main roots, each from its ridge on the bole (T-887). Each reaches 4.5 to 5.5 trunk radii from the axis before it
++    // goes under, the heavier further, though on a tree of small crown for its girth (an ancient oak's) no further than
++    // about a third of the crown's radius, and never under 3 radii; it wanders gently either side of a slow arc, and
++    // forks once, a third of them twice, 1.5 to 3.4 trunk radii out, by the pipe model, each arm at least 0.55 of the
++    // root's radius there.
+     // (the crown's radius: the furthest any branch reaches from the trunk's foot in plan)
+     let crownR = 0;
+     for (const s of stems) if (s.level >= 1) for (const p of s.pos) crownR = Math.max(crownR, Math.hypot(p[0] - c0[0], p[2] - c0[2]) || 0);
+-    const cap = clamp(0.3 * crownR, 1.9 * rb, 3.4 * rb);
+-    ms.forEach((m, i) => {
+-      const r = rn.fork(`m${i}`), rho0 = rhos[i], lead = rho0 / Math.max(...rhos), o = dirs[i];
+-      let head = hs[i] + r.range(-0.15, 0.15), sw: number | undefined;
+-      if (swing.includes(i)) { const nb = hs.map((h, j) => (j === i ? 9 : wrap(h - hs[i]))).reduce((a, b) => (Math.abs(b) < Math.abs(a) ? b : a)), sd = Math.sign(nb); head += 0.4 * nb + 0.1 * sd; sw = nb * r.range(1.7, 2.1); }
+-      const X = Math.min(0.4 * R0 + rb * lerp(2, 2.9, 0.6 * lead + 0.4 * r.float()) * lerp(0.85, 1, NET) * Math.sqrt(k), cap - 0.6 * R0);
+-      // (the ridge, the buttress shoulder the bole flares into, ends about a trunk radius out and stands 1.2 to 1.8 radii
++    const cap = clamp(0.3 * crownR, 3 * rb, 5.5 * rb), want = rn.int(3, 4);
++    const dirs = ms.map((m) => add(scale(tr.ref[0], Math.cos(m.a)), bin, Math.sin(m.a))), hs = dirs.map((o) => Math.atan2(o[2], o[0]));
++    const wrap = (a: number) => a - 2 * Math.PI * Math.round(a / (2 * Math.PI));
++    const M = ms.map((m, i) => {
++      const r = rn.fork(`m${i}`), rho0 = rhos[i], lead = rho0 / Math.max(...rhos), s0 = r.float() < 0.5 ? 1 : -1;
++      const reach = Math.min(cap, rb * lerp(4.5, 5.5, 0.6 * lead + 0.4 * r.float()) * lerp(0.9, 1, NET) * Math.sqrt(clamp(k, 0.6, 1.2)));
++      // (the ridge, the buttress shoulder the bole flares into, ends about a trunk radius out (no further than round two's,
++      // 1.05 radii, so the ground shows between the shoulders) and stands 1.2 to 1.8 radii
+       // up the bole, the heavier root higher, so trunk and roots read as one mass)
+-      const xb = Math.min(0.3 * R0 + lerp(0.8, 1, hiF) * rb, 0.4 * X), h0 = Math.max(rb * lerp(1.2, 1.8, lead) * r.range(0.85, 1.15), m.lobe ? 1.8 * hv * lerp(0.8, 1.1, lead) : 0);
+-      const P = plan([c0[0] + o[0] * 0.6 * R0, 0, c0[2] + o[2] * 0.6 * R0], head, X, rho0, 0, r, { xb, h0, swing: sw });
+-      if (settle(P)) mains.push(P);
++      const xb = Math.min(0.3 * R0 + lerp(0.8, 1, hiF) * rb, 1.05 * rb, 0.3 * reach), h0 = Math.max(rb * lerp(1.2, 1.8, lead) * r.range(0.85, 1.15), m.lobe ? 1.8 * hv * lerp(0.8, 1.1, lead) : 0);
++      // (forks 0.38 to 0.68 of its reach out, so 1.9 to 3.4 trunk radii on a root reaching five; the heavier roots' first
++      // fork nearly even, so its arm is stout too)
++      const q1 = lead > 0.85 ? r.range(0.42, 0.5) : r.range(0.3, 0.5);
++      const forks = r.float() < 0.35 ? [[reach * r.range(0.38, 0.48), q1, s0], [reach * r.range(0.56, 0.68), r.range(0.3, 0.45), -s0]] : [[reach * r.range(0.4, 0.64), q1, s0]];
++      return { r, rho0, reach, xb, h0, forks, wv: [rb * r.range(3, 5), r.range(0, 6.3), r.range(0.1, 0.2)], head: hs[i] + r.range(-0.12, 0.12), turn: r.range(-0.06, 0.06) / rb, p: [c0[0] + dirs[i][0] * 0.6 * R0, 0, c0[2] + dirs[i][2] * 0.6 * R0] as V };
+     });
+-    // Then their arms, generation by generation: about half of the first generation and a third of the second run
+-    // toward the neighbouring main root on their side, if one lies about where they would go, and on across it (the
+-    // first such arm of the tree ending inside it, fused), so the roots close round holes, a net.
+-    let queue = mains, nFuse = 0;
+-    const reach = Math.max(...mains.map((P) => { const e = on(P, P.L)[0]; return Math.hypot(e[0] - c0[0], e[2] - c0[2]); }));
+-    const arms: Path[] = [];
+-    while (queue.length) {
+-      const next: Path[] = [];
+-      for (const pa of queue) for (const [fx, q, sd] of pa.forks) {
+-        // (lower details: first arms only; at the lowest, where the GLB's smallest level must stay small, none)
+-        if ((low && pa.gen >= 1) || d < 0.3 || fx >= pa.L - (pa.gen ? 3 : 1.5) * pa.rho0) continue;
+-        const r = pa.r.fork(`f${fx.toFixed(4)}`), [pc, dir] = on(pa, fx), rp = rho(pa, fx);
+-        // (an arm thinner than about a ninth of the bole's radius stays under the soil: not drawn)
+-        const rc = rp * Math.sqrt(q);
+-        if (rc < 0.11 * rb) continue;
+-        const hd = Math.atan2(dir[2], dir[0]) + sd * r.range(0.3, 0.65);
+-        let Lc = Math.max(7 * rc, (pa.L - fx) * r.range(0.5, 0.85) + 0.2 * rb), head = hd, fuse: [Path, number] | undefined;
+-        let steered = false;
+-        // (the neighbour's point it heads for: on its side, 0.5 to 2 rad off its parent's heading, within two and a half
+-        // of its lengths (or three base radii), where the neighbour lies proud and far enough off for the arm to arch
+-        // over it: the nearest. The first such arm of the tree ends in it, fused, where the neighbour is the thicker)
+-        if (r.float() < (pa.gen === 0 ? 0.7 : pa.gen === 1 ? 0.2 : 0)) for (const fu of nFuse > 1 || pa.gen > 1 || yOf(pa, fx) - yb(pa, fx) > 0.1 * rp ? [false] : [true, false]) {
+-          let best: [Path, number] | undefined, bd = Infinity;
+-          for (const nb of [...mains, ...arms]) if (nb !== pa && nb.pa !== pa && nb !== pa.pa && !nb.into) nb.xs.forEach((x) => {
+-            const rl = rho(nb, x);
+-            if (x < nb.xf + 2 * rc || x > Math.min(nb.xd, nb.L) - 3 * rc || rl < (fu ? 1.1 : 0.7) * rc) return;
+-            const pt = on(nb, x)[0], dl = len(sub(pt, pc)), ta = sd * (Math.atan2(pt[2] - pc[2], pt[0] - pc[0]) - Math.atan2(dir[2], dir[0])), turn = ta - 2 * Math.PI * Math.round(ta / (2 * Math.PI));
+-            if (dl > Math.max(2.5 * Lc, 3 * rb) || dl < (fu ? 6 * rc : 2.3 * rc + 1.4 * rl + 2.2 * (1.2 * rl + 0.3 * rc)) || turn < 0.5 || turn > 2) return;
+-            if (dl < bd) { bd = dl; best = [nb, x]; }
+-          });
+-          if (!best) continue;
+-          const pt = on(best[0], best[1])[0];
+-          head = Math.atan2(pt[2] - pc[2], pt[0] - pc[0]);
+-          steered = true;
+-          if (fu) { nFuse++; Lc = bd; fuse = best; } else Lc = bd + rho(best[0], best[1]) + 3 * rc + r.range(6, 9) * rc;
+-          break;
+-        }
+-        // (T-882b: an arm reaches no further from the trunk than the furthest main root: shortened to end inside that, if
+-        // it can still be five of its radii long)
+-        if (!fuse) Lc = Math.min(Lc, 0.9 * (reach - Math.hypot(pc[0] - c0[0], pc[2] - c0[2])));
+-        if (Lc < (fuse ? 6 : 5) * rc) continue;
+-        const ch = plan(pc, head, Lc, rc, pa.gen + 1, r, { pa, at: fx, straight: steered, end: !!fuse });
+-        if (fuse) { ch.into = fuse; ch.xd = Infinity; }
+-        // (an arm whose end would come within three of its radii of another free end is not drawn: a claw of finger ends)
+-        const ce = on(ch, ch.L)[0];
+-        // (nor one reaching past the furthest main root's end: the lowest detail, mains only, keeps the foot's extent)
+-        if (Math.hypot(ce[0] - c0[0], ce[2] - c0[2]) > reach) continue;
+-        if (!ch.into && [...mains, ...arms].some((E) => !E.into && Math.hypot(on(E, E.L)[0][0] - ce[0], on(E, E.L)[0][2] - ce[2]) < 3 * rc)) continue;
+-        if (!settle(ch)) continue;
+-        arms.push(ch);
+-        next.push(ch);
++    const main = (i: number, a0 = 0, turn = M[i].turn, xt?: number, most = 1.6 * M[i].reach, reach = M[i].reach) => { const Q = M[i]; return plan(Q.p, Q.head + a0, Q.rho0, 0, Q.r, { xb: Q.xb, h0: Q.h0, turn, xt, reach, most, wv: Q.wv, forks: Q.forks }); };
++    // (where a root planned first meets another, whether that meeting would be drawn as a crossing, either way over)
++    const fits = (N: Path, E?: Path) => { const m = crossings(N)[0]; return !!m && m[0] < N.L && (!E || all[m[3]] === E) && okCross(N, m[0], all[m[3]], m[1], m[2]) && (over(N, m[0], all[m[3]], m[1], m[2], true) || over(all[m[3]], m[1], N, m[0], m[2], true)) ? m : null; };
++    // Crossings (T-887): pairs of neighbouring mains 45 to 125 degrees apart (nearest 70 first, so the two close round open
++    // ground, not a sliver), as many as the mains make disjoint pairs, the lighter of
++    // each swinging across the heavier: leaving the collar turned up to a quarter radian toward it and turning
++    // on by 0.15 to 0.55 radians a trunk radius (the gentlest that crosses it 1.5 to 4 trunk radii out, at a good angle,
++    // with room to arch over or under it), then running on straight two and a half to three radii past it, so the two
++    // close a loop of root round open ground by the bole.
++    const gaps = hs.map((h, i) => { const j = hs.map((g, jj) => [wrap(g - h), jj]).filter(([g, jj]) => jj !== i && g > 0).sort((a, b) => a[0] - b[0])[0]; return [j ? j[0] : 9, i, j ? j[1] : i]; }).filter((g) => g[0] >= 0.8 && g[0] < 2.2).sort((a, b) => Math.abs(a[0] - 1.2) - Math.abs(b[0] - 1.2));
++    const swing = new Map<number, number>();
++    for (const [, i, j] of gaps) if (swing.size < ms.length >> 1 && ![...swing].some(([a, b]) => [a, b].includes(i) || [a, b].includes(j))) rhos[i] <= rhos[j] ? swing.set(i, j) : swing.set(j, i);
++    const mains: Path[] = [], byI = new Map<number, Path>();
++    // (the heavier of a pair turns a little toward the lighter too, so they meet at a good angle, not glancing)
++    const toward = new Map([...swing].map(([i, j]) => [j, Math.sign(wrap(hs[i] - hs[j])) || 1]));
++    ms.forEach((_, i) => { if (!swing.has(i)) { const t = toward.get(i) ?? 0, P = t ? main(i, 0.12 * t, (0.18 * t) / rb) : main(i); if (settle(P)) { mains.push(P); byI.set(i, P); } } });
++    // (a swing of main i toward main j: the gentlest course that crosses it where a crossing may be drawn, or with `fused`,
++    // the gentlest that meets it 1.8 trunk radii or more out, at a good angle, to end in it)
++    // (first only those meeting it 2.5 trunk radii or more out, so the ground they close round is not covered by the
++    // collar's shoulders)
++    const swingTo = (i: number, j: number, fused: boolean) => {
++      const N = byI.get(j), sd = Math.sign(wrap(hs[j] - hs[i])) || 1;
++      if (!N) return undefined;
++      for (const near of [2.5, fused ? 1.8 : 1.5]) for (const kk of [0.15, 0.22, 0.3, 0.38, 0.46, 0.55]) for (const a0 of mains.length >= 5 ? [0] : [0, 0.12, 0.25]) {
++        const T = main(i, sd * a0, (sd * kk) / rb, undefined, 3 * M[i].reach, fused ? M[i].reach : Infinity);
++        if (fused) { const m = crossings(T)[0]; if (m && all[m[3]] === N && m[0] < T.L && axis(on(T, m[0])[0]) >= near * rb && m[2] >= 0.42 && canHold(N, m[1] - 2 * T.rho0, m[1] + 2 * T.rho0) && !touches(T)) return T; continue; }
++        const m = fits(T, N);
++        if (m && axis(on(T, m[0])[0]) >= near * rb) for (const run of [1.8, 2.1, 2.4, 2.8, 3.2]) { const C = main(i, sd * a0, (sd * kk) / rb, m[0] + 0.5 * rb, m[0] + run * rb, Infinity); if (C.L > m[0] + 1.6 * rb && axis(on(C, C.L)[0]) <= cap + 0.3 * rb && fits(C, N) && !touches(C)) return C; }
+       }
+-      queue = next;
++      return undefined;
++    };
++    // (where no crossing fits toward its partner, one toward its other neighbour; where none fits either way, as on a tree
++    // of small crown, a swing ending in its partner, grafted: still a loop round open ground)
++    for (const [i, j] of swing) {
++      const o = hs.map((h, n) => [wrap(h - hs[i]), n]).filter(([g, n]) => n !== i && Math.sign(g) !== Math.sign(wrap(hs[j] - hs[i]))).sort((a, b) => Math.abs(a[0]) - Math.abs(b[0]))[0];
++      const P = swingTo(i, j, false) ?? (o && !swing.has(o[1]) ? swingTo(i, o[1], false) : undefined) ?? (mains.length < 5 ? swingTo(i, j, true) : undefined) ?? main(i);
++      if (settle(P)) { mains.push(P); byI.set(i, P); }
++    }
++    // Then their arms, the heaviest mains' first: each leaves its root 25 to 50 degrees off its course, on its side, and
++    // runs on a gentle arc turning further that way (0 to 0.45 radians a trunk radius) to 4 to 5 trunk radii from the
++    // axis, never past the furthest main root. Until the tree has its three or four crossings, the first arc that crosses
++    // a neighbour where a crossing may be drawn is taken; else the first that meets nothing and lies along nothing; else
++    // the arm ends where it meets a root, fused, or is not drawn.
++    const far = Math.max(...mains.map((P) => axis(on(P, P.L)[0])));
++    const arms: Path[] = [];
++    for (const pa of mains.slice().sort((a, b) => b.rho0 - a.rho0)) for (const fk of pa.forks) {
++      // (lower details: at the lowest, where the GLB's smallest level must stay small, none)
++      // (nor from where its root is lifted over another: it would drop off the arch; such a fork moves to the nearest
++      // point within 1.5 trunk radii where its root lies on the ground)
++      const flat = (x: number) => x >= pa.x0 + 0.3 * pa.rho0 && x < pa.L - 3 * pa.rho0 && yOf(pa, x) - yb(pa, x) <= 0.05 * pa.rho0;
++      if (!flat(fk[0])) { const to = Array.from({ length: 31 }, (_, k) => fk[0] + ((k % 2 ? 1 : -1) * Math.ceil(k / 2) * rb) / 10).find(flat); if (to !== undefined) fk[0] = to; }
++      const [fx, q, sd] = fk;
++      if (d < 0.3 || !flat(fx)) continue;
++      const r = pa.r.fork(`f${fx.toFixed(4)}`), [pc, dir] = on(pa, fx), rc = rho(pa, fx) * Math.sqrt(q);
++      // (an arm thinner than about a ninth of the bole's radius stays under the soil: not drawn)
++      if (rc < 0.11 * rb) continue;
++      const reach = Math.min(far - 0.25 * rb, rb * r.range(4, 5)), wv = [rb * r.range(2.5, 4), r.range(0, 6.3), r.range(0.06, 0.12)], h0 = Math.atan2(dir[2], dir[0]);
++      const arm = (a: number, kk: number, most = 2 * Math.max(0, reach - axis(pc)) + 2 * rb) => plan(pc, h0 + sd * a, rc, 1, r, { pa, at: fx, turn: (sd * kk) / rb, xt: 2.5 * rb, reach, most, wv });
++      const A = [0.44, 0.58, 0.72, 0.87], K = [0, 0.15, 0.3, 0.45], o = r.int(0, 3), tries = K.flatMap((kk) => A.map((_, n) => arm(A[(n + o) % 4], kk)));
++      let ch = crs.length < want ? tries.find((T) => fits(T) && crossings(T).filter(([x]) => x < T.L).length === 1 && !touches(T)) : undefined;
++      const free = (T: Path) => !crossings(T).some(([x]) => x < T.L) && !touches(T);
++      ch ??= tries.find(free);
++      // (else the first that, shortened to go under two of its and the other's radii before the root it would meet, is
++      // still five of its radii long)
++      if (!ch) for (const [n, T] of tries.entries()) { const m = crossings(T)[0], S = m && arm(A[(n + o) % 4], K[Math.floor(n / 4)], m[0] - 2 * (rc + rho(all[m[3]], m[1]))); if (S && S.L >= 5 * rc && free(S)) { ch = S; break; } }
++      ch ??= tries[o];
++      if (ch.L < 5 * rc) continue;
++      // (an arm whose end would come within three of its radii of another free end is not drawn: a claw of finger ends)
++      const ce = on(ch, ch.L)[0];
++      if ([...mains, ...arms].some((E) => !E.into && Math.hypot(on(E, E.L)[0][0] - ce[0], on(E, E.L)[0][2] - ce[2]) < 3 * rc)) continue;
++      if (!settle(ch)) continue;
++      arms.push(ch);
+     }
+     // The rows of each root: its ridge's, one every 2.2 to 3.5 radii by detail (5 at the lowest), a row at each fork, either side of and on
+     // each crossing and graft, and the dive's: where it starts, half-way, just before and at the floor (so the floor cuts
+@@ -3121,6 +3172,7 @@ function surfaceRoots(b: MeshBuilder, tr: Stem, stems: Stem[], d: number, tally?
+       for (const [fx] of P.forks) xs.push(fx);
+       for (const [xk, pk, Rk] of P.up) for (const f of d < 0.3 ? [0, pk + Rk] : [0, pk, pk + 0.5 * Rk, pk + Rk]) for (const sd of [-1, 1]) xs.push(xk + sd * f);
+       if (d >= 0.3) for (const [, , xk, ws] of P.low) for (const f of [-ws, 0, ws]) xs.push(xk + f);
++      if (d >= 0.3) xs.push(...P.at2);
+       if (P.into) xs.push(P.L - 1.5 * P.rho0);
+       else {
+         let lo = xd, hi = P.L;
+@@ -3141,8 +3193,10 @@ function surfaceRoots(b: MeshBuilder, tr: Stem, stems: Stem[], d: number, tally?
+         if (P.xb !== undefined && x <= P.xb) {
+           // (the ridge up the bole, as a plain surface root's (see root below), its flanks dark where it meets the soil
+           // and the next root: the pockets where two roots part from the bole)
+-          const f = Math.max(0, 1 - x / P.xb), T = 1.45 * rr + (P.h0! - 1.45 * rr) * f * f, yc = lerp(0.36 * rr, -0.2 * rr, f);
+-          return { c, s, w: Math.max(rr * (1 + lerp(0.8, 1.1, hiF) * f), 0.5 * f * P.h0!), yc, hh: T - yc, f, x, dk: 0.85 * f };
++          // (T-887: raised by the lift of a crossing whose ramp starts on the ridge: its top on the bole, its foot whole, the
++          // foot's centre where the lying root's is, so no step where the ridge ends)
++          const f = Math.max(0, 1 - x / P.xb), lift = yOf(P, x) - yb(P, x), T = 1.45 * rr + (P.h0! - 1.45 * rr) * f * f + lift, yc = f > 0 ? lerp(0.36 * rr, -0.2 * rr, f) : lift + Math.min(yb(P, x), 0.45 * rr);
++          return { c, s, w: Math.max(rr * (1 + lerp(0.8, 1.1, hiF) * f), 0.5 * f * P.h0!), yc, hh: T - yc, f, x, dk: 0.85 * f, lf: !f && lift > 0.02 * rr };
+         }
+         let w = rr * graft(P, x);
+         // (a fused end swells where it welds into its host, never past 0.8 of the host's half-width, so it ends inside it)
+@@ -3194,7 +3248,7 @@ function surfaceRoots(b: MeshBuilder, tr: Stem, stems: Stem[], d: number, tally?
+         nets.segs.push({ gen: P.gen, parent: P.pa ? P.pa.id! : -1, at: P.at, fused: !!P.into, rows: seg(P), ...(into ? { into } : {}) });
+         if (P.pa) { const rp = rho(P.pa, P.at), q = P.pa.forks.find((f) => f[0] === P.at)![1]; nets.forks.push([rp, rp * Math.sqrt(1 - q), rp * Math.sqrt(q), P.gen]); nets.joins.push((yOf(P.pa, P.at) + 0.9 * rp) / rp); }
+       }
+-      nets.cross = crs.map(([U, xu, D, xl, fu]) => [U.id!, xu, D.id!, xl, fu]);
++      nets.cross = crs.map(([U, xu, D, xl, fu, rq, pk]) => [U.id!, xu, D.id!, xl, fu, rq, pk]);
+     }
+   };
+   if (F.net) { net(); if (nets) nets.tris = b.triangleCount - t0; }
+@@ -3261,8 +3315,9 @@ function rosettes(b: MeshBuilder, stems: Stem[], fo: Foliage, d: number, rng: Ra
+  * highest lowest edge of any section above ground (m; negative: every section's edges under the floor); for each drawn
+  * arm, how high its parent's top stands at the fork, in the parent's half-widths; and every root and arm drawn: its
+  * generation, its parent's index (−1 for a main root), where along the parent it leaves (m), and each section's [x along,
+- * centre x, y, z, half-width, top height, share of the bole's ridge], and for a fused arm the neighbour's section it ends in: [x, z, half-width, top
+- * height]. */
++ * centre x, y, z, half-width, top height, share of the bole's ridge, 1 if lifted], and for a fused arm the neighbour's section it ends in: [x, z, half-width, top
++ * height]; each crossing: [upper's index, x along it, lower's index, x along it, fusing depth, each ramp's length in the
++ * upper's radii, the plateau's half-length (m)]. */
+ export interface NetInfo { main: number[]; forks: number[][]; ends: number[]; fused: number; high: number; gap: number; joins: number[]; cross: number[][]; tris?: number; segs: { gen: number; parent: number; at: number; fused: boolean; rows: number[][]; into?: number[] }[] }
+ 
+ /** For tests (kept out of the grown path, so no page carries it): a root net's collar creases at full detail, [angle in
+diff --git a/packages/core/test/joints-roots.test.ts b/packages/core/test/joints-roots.test.ts
+index 15af90d..b633104 100644
+--- a/packages/core/test/joints-roots.test.ts
++++ b/packages/core/test/joints-roots.test.ts
+@@ -88,10 +88,10 @@ describe('third pass (T-858b)', () => {
+       if (id === 'birch') expect(reach(id)).toBeLessThan(3);
+       else { expect(reach(id)).toBeGreaterThan(2.5); expect(reach(id)).toBeLessThan(4.5); }
+     }
+-    // (T-882b: a root net's mains go under by about 3.4 trunk radii from the axis, as a mature maple's are underground
+-    // within 2 to 4 trunk radii; over 3.3 before)
+-    expect(reach('london-plane')).toBeGreaterThan(2.5);
+-    expect(reach('london-plane')).toBeLessThan(3.6);
++    // (T-887: a root net's mains run out about 4.5 to 5.5 trunk radii before going under, so there is room for them to
++    // fork and cross (2.5 to 3.6 in T-882b, which left no room to arch; over 3.3 before that))
++    expect(reach('london-plane')).toBeGreaterThan(4.3);
++    expect(reach('london-plane')).toBeLessThan(6);
+   });
+ });
+ 
+@@ -117,14 +117,17 @@ describe('root net (T-868)', () => {
+     it(`${id}: forks two generations or more by the pipe model, unequal main roots, every end under the ground`, () => {
+       expect((load('tree', id).structure as { rootNet?: number }).rootNet).toBeGreaterThan(0);
+       const { info, geometry } = infoOf(id), n = info.net;
+-      // (T-882b: 4 to 6 main roots, fewer and heavier (6 to 8 before), the thickest at least 1.35 times the thinnest (1.6
+-      // before: every main is now a third to a half of the bole's radius, so the range is narrower))
++      // (T-882b: 4 to 6 main roots, fewer and heavier (6 to 8 before); T-887: the thickest at least 1.5 times the thinnest
++      // (1.35 in T-882b, 1.6 before))
+       expect(n.main.length).toBeGreaterThanOrEqual(4);
+       expect(n.main.length).toBeLessThanOrEqual(6);
+-      expect(Math.max(...n.main) / Math.min(...n.main)).toBeGreaterThanOrEqual(1.35 - 1e-9);
+-      // (at each fork the parent's cross-section shared: r² = r₁² + r₂². T-882b: the short heavy mains fork once or not
+-      // at all, so the second generation of arms (required before) is no longer asked for)
++      expect(Math.max(...n.main) / Math.min(...n.main)).toBeGreaterThanOrEqual(1.5 - 1e-9);
++      // (at each fork the parent's cross-section shared: r² = r₁² + r₂². T-887: forks are required again, two or more drawn
++      // arms on each tree (T-882b asked for none), each at least 0.55 of its parent's radius (a third in T-882b); not on
++      // ancient-oak, whose roots its small crown holds to 3 trunk radii, too short to fork)
+       for (const [rp, rc1, rc2] of n.forks) expect(Math.abs(rc1 * rc1 + rc2 * rc2 - rp * rp) / (rp * rp)).toBeLessThan(0.01);
++      for (const [rp, , rc2] of n.forks) expect(rc2 / rp).toBeGreaterThanOrEqual(0.55 - 1e-9);
++      if (id !== 'ancient-oak') expect(n.forks.length).toBeGreaterThanOrEqual(2);
+       // (every end that is not fused into a neighbour has its top under the floor)
+       // (T-882b: every root or arm ends either free or fused; more free ends than mains was asked for before, when every
+       // main forked)
+@@ -198,8 +201,8 @@ describe('root net, second pass (T-870)', () => {
+   for (const id of NET) {
+     it(`${id}: a fused junction ending inside its neighbour, girth range 2.5 or more, creases between the mains`, () => {
+       const { info, geometry } = infoOf(id), n = info.net;
+-      // (T-882b: 1.35, from 2.5: see T-868 above; the junctions, fused ends or crossings, are counted over all six below)
+-      expect(Math.max(...n.main) / Math.min(...n.main)).toBeGreaterThanOrEqual(1.35 - 1e-9);
++      // (T-887: 1.5 (1.35 in T-882b, 2.5 before): see T-868 above; the junctions, fused ends or crossings, are counted over all six below)
++      expect(Math.max(...n.main) / Math.min(...n.main)).toBeGreaterThanOrEqual(1.5 - 1e-9);
+       const fused = n.segs.filter((s) => s.fused);
+       expect(fused.length).toBe(n.fused);
+       for (const s of fused) {
+@@ -341,19 +344,36 @@ describe('root net, ends go under thick (T-870b)', () => {
+ // ground showing between them, each diving in while still thick. Read from the drawn sections.)
+ const sectionAt = (rows: number[][], x: number) => rows.reduce((b, q) => (Math.abs(q[0] - x) < Math.abs(b[0] - x) ? q : b));
+ describe('root net, over and under (T-882)', () => {
++  // (T-887: every crossing between two stout roots, each a quarter of the trunk's radius or more, 1.5 to 4 trunk radii
++  // from the axis; the upper rising and falling over at least three of its diameters each side, its centre line nowhere
++  // steeper than 32 degrees over the arch (no knee); 2 to 4 crossings on at least four of the six trees and 10 or more over
++  // the six (T-882b asked for 0; T-882 for 8). ancient-oak has none: its small crown holds its roots to 3 trunk radii,
++  // too short to arch over one another, and none are forced there)
+   it('crossings lift the upper root clear of the lower by the sum of their half-heights less a fusing depth', () => {
+     let total = 0;
++    const per: number[] = [];
+     for (const id of NET) {
+-      const n = infoOf(id).info.net;
+-      for (const [u, xu, l, xl, fuse] of n.cross) {
++      const n = infoOf(id).info.net, rb = (load('tree', id).structure as { trunkRadius: number }).trunkRadius;
++      per.push(n.cross.length);
++      expect(n.cross.length).toBeLessThanOrEqual(4);
++      for (const [u, xu, l, xl, fuse, ramp, pk] of n.cross) {
+         const U = sectionAt(n.segs[u].rows, xu), D = sectionAt(n.segs[l].rows, xl);
+         expect(fuse).toBeLessThanOrEqual(0.3 * Math.min(U[4], D[4]));
+         expect(U[2] - D[2], `${id} ${u} over ${l}`).toBeGreaterThanOrEqual(U[5] - U[2] + (D[5] - D[2]) - fuse - 1e-6);
+         expect(U[7]).toBe(1);
++        expect(Math.min(U[4], D[4]) / rb, `${id} ${u} over ${l} radii`).toBeGreaterThanOrEqual(0.25 - 0.01);
++        const dist = Math.hypot(U[1], U[3]) / rb;
++        expect(dist).toBeGreaterThanOrEqual(1.5);
++        expect(dist).toBeLessThanOrEqual(4.05);
++        expect(ramp).toBeGreaterThanOrEqual(6 - 1e-9);
++        const span = n.segs[u].rows.filter((q) => q[6] <= 0 && Math.abs(q[0] - xu) <= pk + (ramp * U[4]) / 0.95);
++        for (let k = 1; k < span.length; k++) { const a = span[k - 1], c = span[k]; expect(Math.atan2(Math.abs(c[2] - a[2]), Math.hypot(c[1] - a[1], c[3] - a[3])), `${id} ${u} arch`).toBeLessThanOrEqual((32 * Math.PI) / 180); }
+         total++;
+       }
+     }
+-    expect(total).toBeGreaterThanOrEqual(0);
++    expect(per[NET.indexOf('ancient-oak')]).toBe(0);
++    expect(per.filter((c) => c >= 2).length).toBeGreaterThanOrEqual(4);
++    expect(total).toBeGreaterThanOrEqual(10);
+   });
+   // (T-882b: with the mains short and heavy there is no room for one to arch over another, so the roots meet mostly as
+   // grafts, one ending inside the other; 8 crossings over the six trees were asked for before. At least five junctions,
+@@ -406,26 +426,68 @@ describe('fluted foot, straight cone (T-882)', () => {
+ });
+ 
+ // (T-882b, the manager's reading of the owner's maple photograph: each main root leaves the bole as a thick shoulder, a
+-// third to a half of the trunk's radius, tapers fast and is underground within about 2 to 4 trunk radii; arms at least a
+-// third of their parent; every free end goes into the ground, its last section's top a fifth of its half-width under the floor)
+-describe('root net, heavy and short (T-882b)', () => {
+-  for (const id of NET) it(`${id}: mains a third of the bole's radius or more, under by 3.5 trunk radii, arms within that, ends in the soil`, () => {
++// third to a half of the trunk's radius, and tapers fast; every free end goes into the ground, its last section's top a
++// fifth of its half-width under the floor. T-887, the middle: the mains run on, still stout, to 4.5 to 5.5 trunk radii
++// (under by 3.5 in T-882b), at most about a third of the crown's radius on a tree of small crown for its girth (sweet-
++// chestnut about 3.8, ancient-oak 3), never under 2.8; no main section above the floor thinner than a quarter of the
++// trunk's radius; arms at least 0.55 of their parent (a third in T-882b) and within the mains' reach)
++const CAPPED = ['sweet-chestnut', 'ancient-oak'];
++describe('root net, heavy and reaching (T-882b, T-887)', () => {
++  for (const id of NET) it(`${id}: mains a third of the bole's radius or more, out to about 5 trunk radii and stout there, arms within that, ends in the soil`, () => {
+     const r = load('tree', id), rb = (r.structure as { trunkRadius: number }).trunkRadius, n = infoOf(id).info.net, bad: string[] = [];
+     for (const m of n.main) if (m < rb / 3 - 1e-9) bad.push(`main ${(m / rb).toFixed(2)} rb`);
+     let far = 0;
++    const reaches: number[] = [];
+     n.segs.forEach((s, i) => {
+       // (how far its sections whose top is above the floor reach from the trunk's axis)
+       const reach = Math.max(...s.rows.filter((q) => q[5] > 0).map((q) => Math.hypot(q[1], q[3]))) / rb;
+-      if (s.gen === 0) { far = Math.max(far, reach); if (reach > 3.5) bad.push(`${i} main reaches ${reach.toFixed(2)} rb`); }
+-      else if (reach > far + 1e-6) bad.push(`${i} arm reaches ${reach.toFixed(2)} rb, past the mains' ${far.toFixed(2)}`);
++      if (s.gen === 0) {
++        far = Math.max(far, reach);
++        reaches.push(reach);
++        if (reach > 6) bad.push(`${i} main reaches ${reach.toFixed(2)} rb`);
++        if (reach < 2.8) bad.push(`${i} main under by ${reach.toFixed(2)} rb`);
++        for (const q of s.rows) if (q[6] <= 0 && q[5] > 0 && q[4] < 0.25 * rb - 1e-6) bad.push(`${i} main ${(q[4] / rb).toFixed(2)} rb at ${q[0].toFixed(2)}`);
++      } else if (reach > far + 1e-6) bad.push(`${i} arm reaches ${reach.toFixed(2)} rb, past the mains' ${far.toFixed(2)}`);
+       // (its last section, where the mesh ends, buried by a fifth of its half-width or more, so no end face or tip shows)
+       if (!s.fused) { const e = s.rows[s.rows.length - 1]; if (e[5] > -0.2 * e[4]) bad.push(`${i} end shows: top ${e[5].toFixed(3)}, half-width ${e[4].toFixed(3)}`); }
+     });
+-    for (const [rp, , rc] of n.forks) if (rc < rp / 3) bad.push(`arm ${(rc / rp).toFixed(2)} of its parent`);
++    if (!CAPPED.includes(id)) { expect(far).toBeGreaterThanOrEqual(4.5); expect(reaches.filter((x) => x >= 4.3).length).toBeGreaterThanOrEqual(reaches.length / 2); }
++    for (const [rp, , rc] of n.forks) if (rc < 0.55 * rp - 1e-9) bad.push(`arm ${(rc / rp).toFixed(2)} of its parent`);
+     expect(bad).toEqual([]);
+   });
+ });
+ 
++// (T-887, the owner's maple photograph: seen from above, closed loops of root with soil inside, not a star. The bark
++// under 1.5 trunk radii high drawn in plan on a grid of 0.04 trunk radii; open ground reached neither from the edge nor
++// from the trunk's centre is enclosed; openings of 0.05 square trunk radii or more counted. Two or more on maple,
++// maple-autumn, linden and sweet-chestnut, one or more on london-plane; none asked of ancient-oak, whose roots its small
++// crown holds within the flare's shoulders)
++const openings = (id: string) => {
++  const r = load('tree', id), rb = (r.structure as { trunkRadius: number }).trunkRadius, b = grow(r).parts.bark!, P = b.positions, I = b.indices;
++  const h = 0.04 * rb, E = 7 * rb, N = Math.ceil((2 * E) / h), g = new Uint8Array(N * N), lab = new Int8Array(N * N);
++  for (let t = 0; t < I.length; t += 3) {
++    const v = [I[t] * 3, I[t + 1] * 3, I[t + 2] * 3], ys = v.map((q) => P[q + 1]);
++    if (Math.max(...ys) < 0.01 || Math.min(...ys) > 1.5 * rb) continue;
++    const xs = v.map((q) => P[q]), zs = v.map((q) => P[q + 2]);
++    for (let i = Math.max(0, Math.floor((Math.min(...xs) + E) / h)); i <= Math.min(N - 1, Math.floor((Math.max(...xs) + E) / h)); i++) for (let j = Math.max(0, Math.floor((Math.min(...zs) + E) / h)); j <= Math.min(N - 1, Math.floor((Math.max(...zs) + E) / h)); j++) {
++      const x = -E + (i + 0.5) * h, z = -E + (j + 0.5) * h, s = [0, 1, 2].map((k) => (xs[k] - x) * (zs[(k + 1) % 3] - z) - (xs[(k + 1) % 3] - x) * (zs[k] - z));
++      if (s.every((c) => c >= 0) || s.every((c) => c <= 0)) g[i * N + j] = 1;
++    }
++  }
++  const fill = (c0: number) => { const st = [c0]; lab[c0] = 1; let n = 0; while (st.length) { const c = st.pop()!; n++; const i = (c / N) | 0, j = c % N; for (const [a, k] of [[i + 1, j], [i - 1, j], [i, j + 1], [i, j - 1]]) { if (a < 0 || k < 0 || a >= N || k >= N) continue; const q = a * N + k; if (!g[q] && !lab[q]) { lab[q] = 1; st.push(q); } } } return n; };
++  for (let k = 0; k < N; k++) for (const c of [k, (N - 1) * N + k, k * N, k * N + N - 1]) if (!g[c] && !lab[c]) fill(c);
++  const ctr = ((N / 2) | 0) * N + ((N / 2) | 0);
++  if (!g[ctr] && !lab[ctr]) fill(ctr);
++  let holes = 0;
++  for (let c = 0; c < N * N; c++) if (!g[c] && !lab[c] && fill(c) * h * h >= 0.05 * rb * rb) holes++;
++  return holes;
++};
++describe('root net, loops round open ground (T-887)', () => {
++  for (const id of NET.filter((x) => x !== 'ancient-oak')) it(`${id}: ${id === 'london-plane' ? 'one' : 'two'} or more enclosed openings seen from above`, () => {
++    expect(openings(id)).toBeGreaterThanOrEqual(id === 'london-plane' ? 1 : 2);
++  });
++});
++
+ // (T-882b, the owner's redwood photograph: the ribs still wide where they meet the ground and the ground line cutting
+ // across them, a scalloped circle 1.6 to 2.2 trunk radii out; no toe or pointed tip on the floor)
+ describe('fluted foot, wide ribs at the ground (T-882b)', () => {

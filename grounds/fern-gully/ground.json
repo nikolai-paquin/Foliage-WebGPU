@@ -1,0 +1,159 @@
+{
+ "version": 1,
+ "id": "fern-gully",
+ "name": "Fern gully",
+ "group": "Woods",
+ "span": 6,
+ "seed": 232,
+ "sky": "#a8b8a8",
+ "floor": {
+  "litter": [
+   {
+    "id": "moss-carpet",
+    "share": 0.35
+   },
+   {
+    "id": "old-leaf-litter",
+    "share": 0.4
+   },
+   {
+    "id": "twig-litter",
+    "share": 0.25
+   }
+  ],
+  "soil": "#2a2218",
+  "bare": 0.02,
+  "patch": 1.4,
+  "macro": 0.12,
+  "relief": {
+   "bumps": 0.02,
+   "bumpScale": 0.2
+  },
+  "world": [
+   {
+    "colours": [
+     "#2a4018",
+     "#30461c"
+    ],
+    "share": 0.22,
+    "scale": 5,
+    "soft": 0.9,
+    "flat": 0.4
+   },
+   {
+    "colours": [
+     "#3a2c1c",
+     "#40301e"
+    ],
+    "share": 0.15,
+    "scale": 6,
+    "soft": 0.8
+   }
+  ]
+ },
+ "stood": [
+  {
+   "id": "male-fern",
+   "density": 0.3,
+   "size": [
+    0.8,
+    1.3
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.7,
+    "scale": 10
+   },
+   "reach": 30
+  },
+  {
+   "id": "lady-fern",
+   "density": 0.25,
+   "size": [
+    0.8,
+    1.3
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.65,
+    "scale": 10
+   },
+   "reach": 30
+  },
+  {
+   "id": "harts-tongue",
+   "density": 0.1,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.3,
+    "scale": 8
+   },
+   "reach": 20
+  },
+  {
+   "id": "royal-fern",
+   "density": 0.03,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.3,
+    "scale": 12
+   },
+   "reach": 30
+  },
+  {
+   "id": "moss-clump",
+   "density": 0.3,
+   "size": [
+    0.8,
+    1.5
+   ],
+   "clump": 0.85,
+   "where": {
+    "patches": 0.2,
+    "scale": 5
+   },
+   "reach": 8
+  },
+  {
+   "id": "mossy-log",
+   "density": 0.008,
+   "size": [
+    0.7,
+    1.1
+   ],
+   "reach": 40
+  },
+  {
+   "id": "maidenhair",
+   "density": 0.04,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.2,
+    "scale": 8
+   },
+   "reach": 18
+  }
+ ],
+ "trees": [
+  {
+   "id": "tree-fern",
+   "density": 140
+  },
+  {
+   "id": "mossy-oak",
+   "density": 12
+  }
+ ]
+}

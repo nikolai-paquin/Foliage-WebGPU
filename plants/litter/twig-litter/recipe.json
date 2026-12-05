@@ -1,0 +1,1 @@
+{"version":1,"id":"twig-litter","name":"Twig litter","kind":"litter","seed":4108,"structure":{"leaves":700,"radius":0.8,"brown":1,"green":0,"curl":0.5,"clumping":0.4,"edge":0.9,"twigs":40},"foliage":{"leafShape":"ovate","leafSize":0.06,"leafAspect":0.6,"sizeVary":0.5},"surface":{"autumn":"#6a5640","leaf":"#5a5038"}}

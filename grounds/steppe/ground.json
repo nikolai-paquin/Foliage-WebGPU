@@ -1,0 +1,124 @@
+{
+ "version": 1,
+ "id": "steppe",
+ "name": "Steppe",
+ "group": "Open land",
+ "span": 4,
+ "seed": 52,
+ "sky": "#d0d8e0",
+ "floor": {
+  "litter": [
+   {
+    "id": "dry-turf",
+    "share": 1
+   }
+  ],
+  "soil": "#8a7a5a",
+  "bare": 0.15,
+  "patch": 1.2,
+  "macro": 0.12,
+  "world": [
+   {
+    "colours": [
+     "#9a8a62",
+     "#a49470"
+    ],
+    "share": 0.2,
+    "scale": 8,
+    "soft": 1
+   },
+   {
+    "colours": [
+     "#6a6a3a",
+     "#727240"
+    ],
+    "share": 0.12,
+    "scale": 6,
+    "soft": 0.8
+   }
+  ],
+  "graze": {
+   "colour": "#7f784c"
+  },
+  "tone": {
+   "gain": 1.2
+  },
+  "clump": 0.85,
+  "drift": {
+   "amount": 0.85
+  }
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "feather-grass",
+    "share": 0.5
+   },
+   {
+    "id": "dry-tuft",
+    "share": 0.3
+   },
+   {
+    "id": "blue-fescue",
+    "share": 0.2
+   }
+  ],
+  "density": 0.5,
+  "radius": 55,
+  "amount": 0.75,
+  "patchiness": 0.6,
+  "scale": 5,
+  "heads": 0.4
+ },
+ "stood": [
+  {
+   "id": "sagebrush",
+   "density": 0.03,
+   "size": [
+    0.6,
+    1
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.3,
+    "scale": 12
+   },
+   "reach": 40
+  },
+  {
+   "id": "yarrow",
+   "density": 0.1,
+   "size": [
+    0.8,
+    1.1
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.3,
+    "scale": 10
+   }
+  },
+  {
+   "id": "tumbleweed",
+   "density": 0.004,
+   "size": [
+    0.7,
+    1.1
+   ],
+   "reach": 40
+  },
+  {
+   "id": "thistle",
+   "density": 0.02,
+   "size": [
+    0.8,
+    1.1
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.2,
+    "scale": 10
+   }
+  }
+ ]
+}

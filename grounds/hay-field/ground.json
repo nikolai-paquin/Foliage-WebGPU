@@ -1,0 +1,82 @@
+{
+ "version": 1,
+ "id": "hay-field",
+ "name": "Hay field",
+ "group": "Fields",
+ "span": 4,
+ "seed": 102,
+ "floor": {
+  "litter": [
+   {
+    "id": "meadow-turf",
+    "share": 0.6
+   },
+   {
+    "id": "dry-turf",
+    "share": 0.4
+   }
+  ],
+  "soil": "#4a3a26",
+  "bare": 0.05,
+  "patch": 1.5,
+  "cover": 0.6,
+  "macro": 0.1,
+  "world": [
+   {
+    "colours": [
+     "#5a5e2a",
+     "#626630"
+    ],
+    "share": 0.3,
+    "scale": 10,
+    "soft": 1
+   }
+  ],
+  "graze": {
+   "colour": "#5a5e28"
+  }
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "tall-fescue",
+    "share": 0.6
+   },
+   {
+    "id": "wild-meadow",
+    "share": 0.4
+   }
+  ],
+  "density": 1,
+  "patchiness": 0.4,
+  "scale": 9,
+  "heads": 0.5
+ },
+ "stood": [
+  {
+   "id": "buttercup",
+   "density": 0.3,
+   "size": [
+    1.4,
+    1.8
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.4,
+    "scale": 12
+   }
+  },
+  {
+   "id": "queen-annes-lace",
+   "density": 0.05,
+   "clump": 0.5
+  },
+  {
+   "id": "dock",
+   "density": 0.03,
+   "clump": 0.4,
+   "far": "none"
+  }
+ ],
+ "sky": "#c4d4e2"
+}

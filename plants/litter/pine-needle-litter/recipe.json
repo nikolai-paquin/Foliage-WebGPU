@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "pine-needle-litter",
+  "name": "Pine needle litter",
+  "kind": "litter",
+  "seed": 818,
+  "structure": { "radius": 0.8, "leaves": 12000, "brown": 0.35, "green": 0, "curl": 0, "tilt": 0.15, "clumping": 0.35, "fascicle": 2, "cones": 12, "edge": 0.8 },
+  "foliage": { "leafShape": "needle", "leafSize": 0.1, "leafAspect": 0.3, "sizeVary": 0.3 },
+  "surface": { "leaf": "#8a4a24", "autumn": "#9a4a22" }
+}

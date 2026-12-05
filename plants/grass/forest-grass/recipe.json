@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "forest-grass",
+  "name": "Forest grass",
+  "kind": "grass",
+  "seed": 2209,
+  "structure": {
+    "patchRadius": 0.3,
+    "density": 4000,
+    "height": 0.45,
+    "heightVary": 0.1,
+    "width": 0.007,
+    "lean": 0.6,
+    "curl": 0.9,
+    "clumping": 0.3,
+    "seedHeads": 0,
+    "dryness": 0.02,
+    "flow": 0.6
+  },
+  "surface": {
+    "leaf": "#a8b23a",
+    "straw": "#c4b27e"
+  }
+}

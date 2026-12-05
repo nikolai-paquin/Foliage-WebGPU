@@ -1,0 +1,6 @@
+{"version":1,"id":"sea-buckthorn","name":"Sea buckthorn","kind":"bush","seed":2104,
+"structure":{"height":3,"stems":6,"spread":0.6,"envelope":"upright","density":0.75,"droop":0.2,"thorns":14},
+"foliage":{"leafShape":"linear","leafSize":0.09,"leafAspect":0.2,"edge":"smooth","serration":0,"leavesPerBranch":30,"arrangement":"tufted","fold":0,"gloss":0.3,"fuzz":0.6,"cluster":0.9,"clusterSize":14,"underside":"#c8ccc4",
+"panicles":120,"panicleLength":0.05,"panicleWidth":0.6,"panicleFlowers":12,"panicleHang":0,"flowersAlong":0.4,"floretSize":1.5,
+"fruit":40,"fruitSize":0.005,"fruitCluster":8,"fruitDroop":0.2},
+"surface":{"leaf":"#98a898","petal":"#f07a10","centre":"#f08a14","bark":"#4a3a2e","barkType":"smooth","barkDeep":"#2a201a","barkAccent":"#6a5a4a","leafVariation":0.1}}

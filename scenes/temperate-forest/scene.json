@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "temperate-forest",
+  "name": "Temperate forest",
+  "kind": "scene",
+  "seed": 101,
+  "radius": 9,
+  "items": [
+    {"plant":"ivy-oak","count":1,"minScale":0.75,"variants":1,"at":[-0.25,-0.2],"detail":0.35},
+    {"plant":"beech","count":3,"minScale":0.5,"maxScale":0.7,"variants":1,"ring":[0.55,0.95],"arc":[-80,10],"detail":0.2},
+    {"plant":"maple-autumn","count":2,"minScale":0.5,"maxScale":0.65,"variants":1,"ring":[0.55,0.95],"arc":[190,260],"detail":0.25},
+    {"plant":"young-birch","count":4,"minScale":0.9,"maxScale":1.3,"variants":1,"ring":[0.3,0.9],"arc":[100,330],"clumps":2,"spread":1.5,"detail":0.3},
+    {"plant":"hazel","count":3,"minScale":0.6,"maxScale":0.8,"variants":1,"ring":[0.4,0.9],"arc":[100,180],"detail":0.25},
+    {"plant":"holly","count":2,"minScale":0.7,"maxScale":0.9,"variants":1,"ring":[0.5,0.9],"arc":[-100,-60],"detail":0.25},
+    {"plant":"bracken","count":9,"minScale":1,"maxScale":1.5,"variants":1,"ring":[0.2,0.9],"clumps":3,"spread":1.4,"detail":0.15},
+    {"plant":"lady-fern","count":7,"minScale":1,"maxScale":1.4,"variants":1,"ring":[0.1,0.8],"clumps":2,"spread":1.2,"detail":0.2},
+    {"plant":"bluebell","count":30,"minScale":1.8,"maxScale":2.4,"variants":1,"ring":[0.1,0.85],"arc":[20,150],"clumps":3,"spread":1,"detail":0.3},
+    {"plant":"moss-clump","count":24,"minScale":2,"maxScale":3,"variants":1,"ring":[0,0.95],"clumps":6,"spread":1.2,"detail":0.2},
+    {"plant":{"from":"oak-litter","structure":{"radius":6,"leaves":9000,"clumping":0.8}},"count":1,"variants":1,"at":[-0.2,-0.15],"detail":0.4},
+    {"plant":"mossy-log","count":1,"minScale":1.3,"at":[0.05,0.3],"sink":0.04,"variants":1,"detail":0.5},
+    {"plant":"mossy-boulder","count":2,"minScale":0.7,"maxScale":1.1,"ring":[0.3,0.9],"sink":0.08,"tilt":10,"variants":1,"detail":0.4},
+    {"plant":"toadstool","count":5,"minScale":1.6,"maxScale":2.2,"ring":[0.1,0.7],"clumps":2,"spread":0.6,"variants":1,"detail":0.5}
+  ],
+  "ground": { "pack": "litter","detail":0.03,"spacing":1.3}
+}

@@ -1,0 +1,133 @@
+{
+ "version": 1,
+ "id": "snow-patched",
+ "name": "Snow-patched ground",
+ "group": "Open land",
+ "span": 5,
+ "seed": 57,
+ "sky": "#d4dce6",
+ "floor": {
+  "litter": [
+   {
+    "id": "alpine-turf",
+    "share": 0.5
+   },
+   {
+    "id": "tundra-floor",
+    "share": 0.3
+   },
+   {
+    "id": "dry-turf",
+    "share": 0.2
+   }
+  ],
+  "soil": "#4a4232",
+  "bare": 0.08,
+  "patch": 1.3,
+  "macro": 0.12,
+  "world": [
+   {
+    "colours": [
+     "#e8eef4",
+     "#f0f4f8"
+    ],
+    "share": 0.35,
+    "scale": 9,
+    "soft": 0.6,
+    "flat": 1
+   },
+   {
+    "colours": [
+     "#dfe6ee",
+     "#e8eef4"
+    ],
+    "share": 0.15,
+    "scale": 3,
+    "soft": 0.5,
+    "flat": 1
+   },
+   {
+    "colours": [
+     "#eaf0f6",
+     "#f2f6fa"
+    ],
+    "share": 0.1,
+    "scale": 1.2,
+    "soft": 0.4,
+    "flat": 1
+   }
+  ]
+ },
+ "stood": [
+  {
+   "id": "snowy-grass-tuft",
+   "density": 0.3,
+   "size": [
+    0.6,
+    1.1
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.4,
+    "scale": 6
+   },
+   "reach": 25
+  },
+  {
+   "id": "snowy-juniper",
+   "density": 0.01,
+   "size": [
+    0.5,
+    0.9
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.3,
+    "scale": 10
+   },
+   "reach": 40
+  },
+  {
+   "id": "snowy-boulder",
+   "density": 0.003,
+   "size": [
+    0.4,
+    0.9
+   ],
+   "reach": 50
+  },
+  {
+   "id": "snowy-log",
+   "density": 0.002,
+   "size": [
+    0.7,
+    1
+   ],
+   "reach": 40
+  },
+  {
+   "id": "moss-clump",
+   "density": 0.1,
+   "size": [
+    0.6,
+    1
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.2,
+    "scale": 5
+   },
+   "reach": 10
+  }
+ ],
+ "trees": [
+  {
+   "id": "snowy-spruce",
+   "density": 15
+  },
+  {
+   "id": "snowy-birch",
+   "density": 8
+  }
+ ]
+}

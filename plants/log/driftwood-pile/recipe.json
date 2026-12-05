@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "driftwood-pile",
+  "name": "Driftwood pile",
+  "kind": "log",
+  "seed": 16,
+  "structure": {
+    "form": "driftwood",
+    "length": 1.0,
+    "radius": 0.07,
+    "taper": 0.6,
+    "endA": "broken",
+    "endB": "broken",
+    "stubs": 1,
+    "forks": 0,
+    "flare": 0,
+    "crook": 0.7,
+    "sink": 0.1,
+    "count": 4,
+    "heap": 0.7,
+    "flutes": 0.7,
+    "twist": 0.2,
+    "knots": 1,
+    "checks": 1,
+    "hollow": 0.5,
+    "mesh": "driftwood/driftwood-pile"
+  },
+  "surface": {
+    "bark": "#6a6052",
+    "wood": "#a89a80",
+    "woodDark": "#3e3428",
+    "barkAccent": "#8a6c4a"
+  }
+}

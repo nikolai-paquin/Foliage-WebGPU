@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "id": "black-spruce",
+  "name": "Black spruce",
+  "kind": "tree",
+  "seed": 3103,
+  "structure": {
+    "height": 10,
+    "trunkRadius": 0.1,
+    "flare": 0.3,
+    "wander": 0.35,
+    "bareTrunk": 0.25,
+    "fork": 0,
+    "shape": 5,
+    "branches": 50,
+    "branchAngle": 84,
+    "angleVary": 18,
+    "branchLength": 0.24,
+    "sideBranches": 8,
+    "sideAngle": 60,
+    "sideLength": 0.5,
+    "levels": 2,
+    "curve": -10,
+    "curveBack": 30,
+    "curveVary": 25,
+    "droop": 0.45,
+    "lightPull": 0.1,
+    "thinning": 1,
+    "bole": 0.7
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafAspect": 0.6,
+    "fold": 0,
+    "petiole": 0,
+    "normalSpread": 0.5,
+    "evergreen": true,
+    "newGrowth": 0.5,
+    "newGrowthColour": "#7da65c",
+    "cluster": 0.95,
+    "clusterSize": 9,
+    "leafSize": 0.4,
+    "leavesPerBranch": 50,
+    "tufts": 1.2
+  },
+  "surface": {
+    "leaf": "#2c4a3a",
+    "bark": "#4e4540",
+    "barkType": "plated",
+    "barkPack": "plated",
+    "barkDeep": "#1c1612",
+    "barkAccent": "#6e5e52",
+    "barkScale": 0.2,
+    "barkRough": 0.7
+  },
+  "motion": {
+    "sway": 0.4,
+    "stiffness": 0.5
+  }
+}

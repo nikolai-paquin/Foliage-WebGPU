@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "monstera-wall", "name": "Monstera on a wall", "kind": "vine", "seed": 7,
+  "structure": { "form": "patch", "width": 2.4, "height": 3, "leafSize": 0.5 },
+  "surface": { "bark": "#5d6a3c", "barkType": "smooth" },
+  "epiphytes": [{ "type": "liana", "amount": 0.12, "height": 3, "seed": 2, "leaf": "split", "colour": "#2c5a26" }]
+}

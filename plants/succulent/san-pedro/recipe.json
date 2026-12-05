@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "san-pedro",
+  "name": "San Pedro cactus",
+  "kind": "succulent",
+  "seed": 2103,
+  "structure": {
+    "form": "column",
+    "height": 2.8,
+    "radius": 0.09,
+    "ribs": 7,
+    "ribDepth": 0.4,
+    "stems": 6,
+    "flare": 0.25,
+    "spines": 0.25,
+    "spineLength": 0.006,
+    "spineCount": 3,
+    "spineSpread": 0.6,
+    "wool": 0.3
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafAspect": 0.3
+  },
+  "surface": {
+    "bark": "#5e8a7c",
+    "barkType": "smooth",
+    "barkRough": 0.35,
+    "barkDeep": "#3c6056",
+    "barkAccent": "#5e8a7c",
+    "leaf": "#c8a868"
+  }
+}

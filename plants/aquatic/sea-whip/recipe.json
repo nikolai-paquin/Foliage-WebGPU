@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "sea-whip", "name": "Sea whip", "kind": "aquatic", "seed": 20,
+  "structure": { "form": "coral-fan", "variant": "whip", "height": 1, "stems": 7, "radius": 0.005, "current": 0.3 },
+  "surface": { "bark": "#c8402a", "barkRough": 0.7 },
+  "motion": { "stiffness": 0.3, "sway": 0.4, "flutter": 0 }
+}

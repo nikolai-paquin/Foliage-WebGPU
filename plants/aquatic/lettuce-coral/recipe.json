@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "lettuce-coral", "name": "Whorled plate coral", "kind": "aquatic", "seed": 55,
+  "structure": {"form": "coral-brain", "variant": "plate", "height": 0.35, "spread": 0.6, "stems": 6, "radius": 0.03, "blades": 6, "crinkle": 0.7, "polyp": 0.003, "tips": 0.6},
+  "surface": {"bark": "#5a5228", "barkRough": 0.85, "barkAccent": "#9a9450", "barkDeep": "#2a2a14"},
+  "motion": {"stiffness": 1, "sway": 0, "flutter": 0}
+}

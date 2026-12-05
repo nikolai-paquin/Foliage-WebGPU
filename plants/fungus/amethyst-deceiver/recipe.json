@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "id": "amethyst-deceiver",
+  "name": "Amethyst deceiver",
+  "kind": "fungus",
+  "seed": 309,
+  "structure": {
+    "capSize": 0.018,
+    "capShape": "convex",
+    "capDepth": 0.3,
+    "stemHeight": 0.07,
+    "stemWidth": 0.2,
+    "bulb": 0.1,
+    "gills": 22,
+    "count": 7,
+    "spread": 0.09,
+    "lean": 14,
+    "ageVary": 0.6,
+    "irregular": 0.35
+  },
+  "surface": {
+    "cap": "#7a3a9c",
+    "stem": "#8e5cae",
+    "gill": "#9a66b6"
+  }
+}

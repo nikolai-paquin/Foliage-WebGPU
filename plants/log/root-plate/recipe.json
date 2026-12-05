@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "root-plate",
+  "name": "Root plate",
+  "kind": "log",
+  "seed": 23,
+  "structure": { "form": "rootplate", "length": 2.4, "radius": 0.3, "sink": 0 },
+  "surface": { "barkPack": "plated", "woodDark": "#3a2a1c", "moss": 0.2 }
+}

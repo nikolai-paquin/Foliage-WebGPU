@@ -1,0 +1,105 @@
+{
+ "version": 1,
+ "id": "orchard",
+ "name": "Orchard",
+ "group": "Woods",
+ "span": 4,
+ "seed": 38,
+ "sky": "#c0d0dc",
+ "floor": {
+  "litter": [
+   {
+    "id": "meadow-turf",
+    "share": 0.8
+   },
+   {
+    "id": "dry-turf",
+    "share": 0.2
+   }
+  ],
+  "soil": "#4a3a26",
+  "bare": 0.08,
+  "patch": 1.5,
+  "cover": 1,
+  "macro": 0.1,
+  "world": [
+   {
+    "colours": [
+     "#4c5c26",
+     "#54622a"
+    ],
+    "share": 0.25,
+    "scale": 8,
+    "soft": 1
+   }
+  ]
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "meadow",
+    "share": 0.6
+   },
+   {
+    "id": "lawn",
+    "share": 0.4
+   }
+  ],
+  "patchiness": 0.6,
+  "scale": 6,
+  "heads": 0.55
+ },
+ "stood": [
+  {
+   "id": "dandelion",
+   "density": 0.3,
+   "clump": 0.5,
+   "where": {
+    "patches": 0.6,
+    "scale": 10
+   }
+  },
+  {
+   "id": "buttercup",
+   "density": 0.3,
+   "clump": 0.6,
+   "where": {
+    "patches": 0.6,
+    "scale": 10
+   }
+  },
+  {
+   "id": "clover",
+   "density": 0.5,
+   "clump": 0.7,
+   "where": {
+    "patches": 0.5,
+    "scale": 6
+   }
+  },
+  {
+   "id": "daisy",
+   "density": 0.4,
+   "clump": 0.6,
+   "where": {
+    "patches": 0.4,
+    "scale": 8
+   }
+  },
+  {
+   "id": "leaf-scatter",
+   "density": 0.05,
+   "clump": 0.4
+  }
+ ],
+ "trees": [
+  {
+   "id": "apple",
+   "density": 70
+  },
+  {
+   "id": "apple-in-fruit",
+   "density": 50
+  }
+ ]
+}

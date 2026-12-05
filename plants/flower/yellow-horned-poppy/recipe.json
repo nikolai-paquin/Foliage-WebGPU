@@ -1,0 +1,44 @@
+{
+ "version": 1,
+ "id": "yellow-horned-poppy",
+ "name": "Yellow horned poppy",
+ "kind": "flower",
+ "seed": 2835,
+ "structure": {
+  "stems": 6,
+  "stemHeight": 0.4,
+  "stemRadius": 0.003,
+  "bend": 0.4,
+  "headType": "cup",
+  "petalCount": 4,
+  "petalLength": 0.035,
+  "petalWidth": 0.05,
+  "petalCurl": 0.9,
+  "headSize": 0.007,
+  "stamens": 30,
+  "buds": 0.25,
+  "budNod": 60,
+  "seedHeads": 0.3,
+  "basalLeaves": 7,
+  "leafRise": -0.2,
+  "leafScale": 0.9,
+  "stemLeaves": 3,
+  "leafTaper": 0.6,
+  "branches": 1,
+  "spacing": 0.09,
+  "leafDivide": 3
+ },
+ "foliage": {
+  "leafShape": "pinnate",
+  "leafAspect": 0.4,
+  "leafSize": 0.14,
+  "petiole": 0,
+  "leafUp": 0.3
+ },
+ "surface": {
+  "bark": "#8aa0a4",
+  "leaf": "#8aa4a8",
+  "petal": "#f0c818",
+  "centre": "#d0a010"
+ }
+}

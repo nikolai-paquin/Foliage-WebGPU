@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "id": "queen-palm",
+  "name": "Queen palm",
+  "kind": "palm",
+  "seed": 2202,
+  "structure": {
+    "height": 12,
+    "trunkRadius": 0.17,
+    "lean": 0.1,
+    "curve": 0.3,
+    "swell": 0.15,
+    "rings": 0.6,
+    "fronds": 40,
+    "frondLength": 5.4,
+    "leaflets": 80,
+    "leafletLength": 0.32,
+    "leafletAngle": 40,
+    "arch": 1,
+    "spread": 0.95,
+    "petiole": 0.06,
+    "skirt": 3,
+    "bunches": 7
+  },
+  "foliage": {
+    "gloss": 0.4,
+    "leafShape": "lanceolate",
+    "leafAspect": 0.1,
+    "fold": 0.6,
+    "edge": "smooth",
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#8e8b84",
+    "barkType": "smooth",
+    "barkRough": 0.2,
+    "barkDeep": "#6e6b64",
+    "barkAccent": "#b0ada6",
+    "leaf": "#4c7e2c",
+    "petal": "#c98a3a",
+    "centre": "#e8741c"
+  },
+  "motion": {
+    "sway": 0.5,
+    "stiffness": 0.35,
+    "flutter": 0.8
+  }
+}

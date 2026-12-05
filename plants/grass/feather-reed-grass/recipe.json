@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": "feather-reed-grass",
+  "name": "Feather reed grass",
+  "kind": "grass",
+  "seed": 2411,
+  "structure": {
+    "patchRadius": 0.25,
+    "density": 2500,
+    "height": 1.1,
+    "heightVary": 0.45,
+    "width": 0.006,
+    "lean": 0.1,
+    "curl": 0.5,
+    "clumping": 0.85,
+    "seedHeads": 80,
+    "spike": 1,
+    "spikeletSize": 1.8,
+    "dryness": 0.05,
+    "head": "ear",
+    "awns": 0
+  },
+  "surface": {
+    "leaf": "#5a7a40",
+    "straw": "#a8885a"
+  }
+}

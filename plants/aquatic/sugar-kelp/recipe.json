@@ -1,0 +1,7 @@
+{
+  "version": 1, "id": "sugar-kelp", "name": "Sugar kelp", "kind": "aquatic", "seed": 57,
+  "structure": {"form": "kelp", "variant": "sugar", "height": 2, "stems": 3, "radius": 0.006, "bladeLength": 2, "bladeWidth": 0.22, "crinkle": 0.8, "current": 0.4, "spread": 0.15},
+  "foliage": {"leafShape": "lanceolate", "leafAspect": 0.4, "veinStrength": 0.2, "gloss": 0.5},
+  "surface": {"bark": "#5a4a1a", "leaf": "#6a4a18", "leafVariation": 0.25, "barkRough": 0.4},
+  "motion": {"stiffness": 0.08, "sway": 1, "flutter": 0.1}
+}

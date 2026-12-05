@@ -1,0 +1,1 @@
+{"version":1,"id":"lichen-mat","name":"Reindeer lichen","kind":"litter","seed":3107,"structure":{"form":"mat","radius":0.6,"leaves":370,"depth":0.045,"lumps":0.9,"edge":0.8,"islands":2,"tilt":0.5,"cover":"tufts","green":1,"brown":0},"foliage":{"leafShape":"pinnate","leafSize":0.035,"leafAspect":1,"sizeVary":0.3,"gloss":0},"surface":{"leaf":"#9aa898","autumn":"#a8b0a0"}}

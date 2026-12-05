@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "agave",
+  "name": "Variegated agave",
+  "kind": "succulent",
+  "seed": 27,
+  "structure": {
+    "form": "rosette",
+    "height": 1.2,
+    "stems": 2,
+    "leaves": 22,
+    "leafWidth": 0.24,
+    "leafThick": 0.4,
+    "spread": 0.3,
+    "spines": 0.5,
+    "spineLength": 0.04,
+    "spineCurve": 0.3,
+    "edge": 0.8
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafAspect": 0.3
+  },
+  "surface": {
+    "bark": "#5e7e5a",
+    "barkType": "smooth",
+    "barkRough": 0.05,
+    "barkDeep": "#3e5a3a",
+    "barkAccent": "#d8c860",
+    "leaf": "#3a2a1a"
+  },
+  "motion": {
+    "sway": 0,
+    "flutter": 0,
+    "stiffness": 1
+  }
+}

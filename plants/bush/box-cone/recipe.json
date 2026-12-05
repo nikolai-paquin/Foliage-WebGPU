@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "box-cone",
+  "name": "Box cone",
+  "kind": "bush",
+  "seed": 823,
+  "structure": {
+    "height": 1.6,
+    "stems": 12,
+    "spread": 0.4,
+    "envelope": "cone",
+    "density": 0.6,
+    "shear": 0.8
+  },
+  "foliage": {
+    "leafSize": 0.025,
+    "leafShape": 0,
+    "leafAspect": 0.6,
+    "serration": 0,
+    "fold": 0,
+    "gloss": 0.65,
+    "leavesPerBranch": 40,
+    "evergreen": true,
+    "cluster": 1,
+    "clusterSize": 15
+  },
+  "surface": {
+    "leaf": "#2c5424",
+    "bark": "#6b5a44",
+    "barkType": "smooth",
+    "barkPack": "smooth"
+  }
+}

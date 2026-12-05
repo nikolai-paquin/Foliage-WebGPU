@@ -1,0 +1,172 @@
+{
+ "version": 1,
+ "id": "desert-scrub",
+ "name": "Desert scrub",
+ "group": "Open land",
+ "span": 4,
+ "seed": 54,
+ "sky": "#dcdcd4",
+ "floor": {
+  "litter": [],
+  "soil": "#c09870",
+  "bare": 1,
+  "stones": {
+   "share": 0.12,
+   "colours": [
+    "#8a6a4a",
+    "#a88a68",
+    "#6a5a48",
+    "#c0a888"
+   ],
+   "size": [
+    0.01,
+    0.05
+   ]
+  },
+  "relief": {
+   "bumps": 0.02,
+   "bumpScale": 0.8
+  },
+  "world": [
+   {
+    "colours": [
+     "#b08458",
+     "#b88c60"
+    ],
+    "share": 0.25,
+    "scale": 8,
+    "soft": 1
+   },
+   {
+    "colours": [
+     "#cca882",
+     "#d2b08a"
+    ],
+    "share": 0.15,
+    "scale": 6,
+    "soft": 1
+   }
+  ],
+  "macro": 0.12
+ },
+ "stood": [
+  {
+   "id": "sagebrush",
+   "density": 0.03,
+   "size": [
+    0.5,
+    0.9
+   ],
+   "clump": 0.4,
+   "where": {
+    "patches": 0.3,
+    "scale": 14
+   },
+   "reach": 45
+  },
+  {
+   "id": "dry-shrub",
+   "density": 0.02,
+   "size": [
+    0.5,
+    0.9
+   ],
+   "clump": 0.4,
+   "where": {
+    "patches": 0.3,
+    "scale": 14
+   },
+   "reach": 45
+  },
+  {
+   "id": "barrel-cactus",
+   "density": 0.01,
+   "size": [
+    0.7,
+    1.2
+   ],
+   "clump": 0.4,
+   "reach": 35
+  },
+  {
+   "id": "prickly-pear",
+   "density": 0.006,
+   "size": [
+    0.6,
+    1
+   ],
+   "clump": 0.4,
+   "reach": 40
+  },
+  {
+   "id": "saguaro",
+   "density": 0.0006,
+   "size": [
+    0.6,
+    1
+   ],
+   "reach": 60
+  },
+  {
+   "id": "ocotillo",
+   "density": 0.001,
+   "size": [
+    0.6,
+    1
+   ],
+   "reach": 50
+  },
+  {
+   "id": "yucca",
+   "density": 0.002,
+   "size": [
+    0.6,
+    1
+   ],
+   "reach": 45
+  },
+  {
+   "id": "agave",
+   "density": 0.004,
+   "size": [
+    0.6,
+    1
+   ],
+   "clump": 0.4,
+   "reach": 35
+  },
+  {
+   "id": "tumbleweed",
+   "density": 0.002,
+   "size": [
+    0.6,
+    1
+   ],
+   "reach": 40
+  },
+  {
+   "id": "pebbles",
+   "density": 0.03,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.4,
+   "reach": 20
+  },
+  {
+   "id": "dry-tuft",
+   "density": 0.05,
+   "size": [
+    0.6,
+    1
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.3,
+    "scale": 8
+   },
+   "reach": 25
+  }
+ ]
+}

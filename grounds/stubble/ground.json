@@ -1,0 +1,90 @@
+{
+ "version": 1,
+ "id": "stubble",
+ "name": "Stubble",
+ "group": "Fields",
+ "span": 8,
+ "seed": 105,
+ "floor": {
+  "litter": [
+   {
+    "id": "dry-turf",
+    "share": 1
+   }
+  ],
+  "soil": "#7a6444",
+  "bare": 0.55,
+  "patch": 1.5,
+  "macro": 0.12,
+  "paint": [
+   {
+    "colours": [
+     "#c8b27a",
+     "#b8a068",
+     "#d4c08a"
+    ],
+    "share": 0.7,
+    "scale": 2,
+    "dot": 0.01
+   }
+  ],
+  "world": [
+   {
+    "colours": [
+     "#8a7650",
+     "#7e6a48"
+    ],
+    "share": 0.3,
+    "scale": 9,
+    "soft": 1
+   },
+   {
+    "colours": [
+     "#5a4a34",
+     "#64523a"
+    ],
+    "share": 0.1,
+    "scale": 5,
+    "soft": 0.8
+   }
+  ],
+  "relief": {
+   "ripples": {
+    "length": 0.16,
+    "height": 0.02,
+    "angle": 120,
+    "wander": 0.05
+   },
+   "bumps": 0.01,
+   "bumpScale": 0.06
+  },
+  "clump": 0.85,
+  "drift": {
+   "amount": 0.85
+  }
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "dry-tuft",
+    "share": 1
+   }
+  ],
+  "density": 0.6,
+  "amount": 0.5,
+  "patchiness": 0.8,
+  "scale": 3,
+  "rows": {
+   "spacing": 0.16,
+   "angle": 30
+  }
+ },
+ "stood": [
+  {
+   "id": "dandelion",
+   "density": 0.05,
+   "clump": 0.5
+  }
+ ],
+ "sky": "#cbd4dc"
+}

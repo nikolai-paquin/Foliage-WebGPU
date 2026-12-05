@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "smoke-bush",
+  "name": "Smoke bush",
+  "kind": "bush",
+  "seed": 2505,
+  "structure": {
+    "height": 2.4,
+    "stems": 9,
+    "spread": 0.55,
+    "envelope": "round",
+    "density": 0.6,
+    "droop": 0.25
+  },
+  "foliage": {
+    "leafShape": "round",
+    "leafSize": 0.08,
+    "leafAspect": 0.75,
+    "serration": 0,
+    "edge": "smooth",
+    "leavesPerBranch": 14,
+    "cluster": 0.9,
+    "clusterSize": 6,
+    "panicles": 120,
+    "panicleLength": 0.32,
+    "panicleWidth": 0.6,
+    "panicleFlowers": 24,
+    "haze": 0.8
+  },
+  "surface": {
+    "leaf": "#3e2034",
+    "bark": "#5a4a40",
+    "barkType": "smooth",
+    "petal": "#e6c6b6",
+    "centre": "#b07a84"
+  }
+}

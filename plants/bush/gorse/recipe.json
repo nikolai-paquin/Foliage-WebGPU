@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "gorse",
+  "name": "Gorse",
+  "kind": "bush",
+  "seed": 109,
+  "structure": {
+    "height": 1.4,
+    "stems": 9,
+    "spread": 0.6,
+    "envelope": "round",
+    "density": 1,
+    "droop": 0.15,
+    "thorns": 0,
+    "branchDensity": 1.15
+  },
+  "foliage": {
+    "leafShape": "linear",
+    "leafSize": 0.03,
+    "leafAspect": 0.15,
+    "leavesPerBranch": 30,
+    "fold": 0,
+    "cluster": 0.9,
+    "clusterSize": 16,
+    "evergreen": true,
+    "panicles": 120,
+    "panicleLength": 0.05,
+    "panicleWidth": 0.6,
+    "panicleFlowers": 6,
+    "panicleHang": 0,
+    "blossom": 0.15,
+    "flowersAlong": 0.15,
+    "floretSize": 1.3
+  },
+  "surface": {
+    "leaf": "#22401a",
+    "petal": "#f4c010",
+    "bark": "#5a5238",
+    "barkType": "smooth",
+    "barkPack": "smooth",
+    "barkDeep": "#2e2a1c",
+    "barkAccent": "#7a7058",
+    "leafVariation": 0.2
+  }
+}

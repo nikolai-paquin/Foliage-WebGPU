@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "id": "ghost-pine",
+  "name": "Ghost pine",
+  "kind": "tree",
+  "seed": 4416,
+  "structure": {
+    "height": 16,
+    "trunkRadius": 0.3,
+    "flare": 0.35,
+    "wander": 0.15,
+    "bareTrunk": 0.1,
+    "fork": 0,
+    "shape": 0,
+    "branches": 18,
+    "branchAngle": 78,
+    "angleVary": 30,
+    "branchLength": 0.15,
+    "sideBranches": 1,
+    "sideLength": 0.4,
+    "levels": 2,
+    "curve": -5,
+    "curveBack": -12,
+    "curveVary": 40,
+    "droop": 0.2,
+    "lightPull": 0.1,
+    "taper": 0.55,
+    "thinning": 0.9,
+    "gnarl": 0.3,
+    "bole": 0.85,
+    "ridge": 0.6,
+    "twigs": 0,
+    "stubs": 0.8,
+    "snap": 0.85
+  },
+  "foliage": {
+    "leavesPerBranch": 0
+  },
+  "surface": {
+    "bark": "#b4b2ac",
+    "barkType": "plated",
+    "barkPack": "plated",
+    "barkDeep": "#5e5c58",
+    "barkAccent": "#dcdad4",
+    "barkScale": 0.35,
+    "barkRough": 0.5,
+    "lichen": 0.05
+  },
+  "motion": {
+    "sway": 0.15,
+    "stiffness": 0.9
+  }
+}

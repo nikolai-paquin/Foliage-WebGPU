@@ -1,0 +1,14 @@
+node_modules
+dist
+.DS_Store
+*.log
+loop/shots/*.png
+!loop/shots/.gitkeep
+!loop/shots/review-*.png
+.env
+loop/usage.json
+loop/shots/review/
+reference/*.jpg
+loop/shots/joint/
+.claude/worktrees/
+loop/shots/gpu/

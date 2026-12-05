@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "black-mondo",
+  "name": "Black mondo grass",
+  "kind": "grass",
+  "seed": 2110,
+  "structure": {"patchRadius": 0.18, "density": 2200, "height": 0.15, "heightVary": 0.2, "width": 0.006, "lean": 0.6, "curl": 0.8, "clumping": 1, "seedHeads": 6, "spike": 1, "spikeletSize": 0.8, "dryness": 0},
+  "surface": {"leaf": "#2a2630", "straw": "#c0a0d8"}
+}

@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "tree-coral", "name": "Soft tree coral", "kind": "aquatic", "seed": 56,
+  "structure": {"form": "coral-fan", "variant": "tree", "height": 0.5, "spread": 0.4, "stems": 5, "radius": 0.012, "forks": 3, "blades": 100, "bladeWidth": 0.018, "polyp": 0.004, "tips": 0.6},
+  "surface": {"bark": "#d8c0c8", "leaf": "#c03060", "barkRough": 0.6, "barkAccent": "#f0a0c0", "barkDeep": "#6a4050"},
+  "motion": {"stiffness": 0.2, "sway": 0.6, "flutter": 0}
+}

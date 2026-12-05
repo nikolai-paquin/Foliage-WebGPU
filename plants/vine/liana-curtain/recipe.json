@@ -1,0 +1,7 @@
+{
+  "version": 1, "id": "liana-curtain", "name": "Liana curtain", "kind": "vine", "seed": 4,
+  "structure": { "form": "curtain", "width": 3, "height": 3.4, "strands": 11, "length": 1, "vary": 0.35 },
+  "surface": { "bark": "#5e4d3a", "barkType": "stringy" },
+  "motion": { "sway": 0.35 },
+  "epiphytes": [{ "type": "liana", "amount": 0.5, "height": 4, "seed": 5 }]
+}

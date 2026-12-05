@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "ivy-stump",
+  "name": "Ivy stump",
+  "kind": "log",
+  "seed": 35,
+  "structure": {
+    "form": "stump",
+    "length": 0.7,
+    "radius": 0.32,
+    "flare": 1,
+    "hollow": 0.5,
+    "peel": 0,
+    "shoots": 0,
+    "brackets": 1
+  },
+  "surface": {
+    "barkPack": "furrowed",
+    "bark": "#5a4a3c",
+    "cap": "#8a5a2e"
+  },
+  "epiphytes": [
+    {
+      "type": "ivy",
+      "amount": 0.3,
+      "height": 0.68,
+      "seed": 7
+    }
+  ]
+}

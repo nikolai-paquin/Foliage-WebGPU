@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "id": "young-willow",
+  "name": "Young willow",
+  "kind": "tree",
+  "seed": 3114,
+  "structure": {
+    "height": 4,
+    "trunkRadius": 0.05,
+    "flare": 0.2,
+    "wander": 0.3,
+    "bareTrunk": 0.2,
+    "fork": 0.1,
+    "shape": 2,
+    "branches": 7,
+    "branchAngle": 45,
+    "branchLength": 0.55,
+    "sideBranches": 5,
+    "sideLength": 0.6,
+    "twigs": 6,
+    "twigLength": 0.9,
+    "curve": 30,
+    "curveBack": -15,
+    "droop": 0.3,
+    "weep": 1,
+    "thinning": 0.9
+  },
+  "foliage": {
+    "leafPack": "none",
+    "leafShape": "linear",
+    "leafAspect": 0.5,
+    "leafSize": 0.1,
+    "leavesPerBranch": 90,
+    "leafDroop": 0.8,
+    "fold": 0,
+    "leavesPerNode": 2,
+    "clusterSize": 30,
+    "cluster": 1
+  },
+  "surface": {
+    "bark": "#8a8a4a",
+    "leaf": "#7a9a50",
+    "barkType": "smooth",
+    "barkPack": "smooth",
+    "barkDeep": "#4a4a2a",
+    "barkAccent": "#b0a060",
+    "barkRough": 0.2
+  }
+}

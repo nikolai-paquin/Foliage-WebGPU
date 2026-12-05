@@ -1,0 +1,134 @@
+{
+ "version": 1,
+ "id": "silver-grass-plain",
+ "name": "Silver grass plain",
+ "group": "Open land",
+ "span": 6,
+ "seed": 214,
+ "sky": "#c4d4e4",
+ "floor": {
+  "litter": [
+   {
+    "id": "dry-turf",
+    "share": 0.7
+   },
+   {
+    "id": "meadow-turf",
+    "share": 0.3
+   }
+  ],
+  "soil": "#6a5438",
+  "bare": 0.1,
+  "patch": 1.5,
+  "macro": 0.12,
+  "cover": 0.8,
+  "world": [
+   {
+    "colours": [
+     "#a0884e",
+     "#a88e52"
+    ],
+    "share": 0.25,
+    "scale": 9,
+    "soft": 1
+   },
+   {
+    "colours": [
+     "#7a7440",
+     "#827a44"
+    ],
+    "share": 0.15,
+    "scale": 5,
+    "soft": 0.8
+   }
+  ],
+  "graze": {
+   "colour": "#687737",
+   "amount": 0.8
+  }
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "fountain-grass",
+    "share": 0.55
+   },
+   {
+    "id": "wild-meadow",
+    "share": 0.45
+   }
+  ],
+  "density": 0.9,
+  "radius": 60,
+  "amount": 0.9,
+  "patchiness": 0.6,
+  "scale": 6,
+  "heads": 0.3
+ },
+ "stood": [
+  {
+   "id": "dry-bracken",
+   "density": 0.06,
+   "size": [
+    0.7,
+    1.1
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.35,
+    "scale": 12
+   },
+   "reach": 30
+  },
+  {
+   "id": "aster",
+   "density": 0.06,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.3,
+    "scale": 10
+   }
+  },
+  {
+   "id": "hypericum",
+   "density": 0.004,
+   "size": [
+    0.6,
+    1
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.2,
+    "scale": 14
+   },
+   "reach": 35
+  },
+  {
+   "id": "thistle",
+   "density": 0.02,
+   "size": [
+    0.8,
+    1.1
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.25,
+    "scale": 10
+   }
+  }
+ ],
+ "trees": [
+  {
+   "id": "ginkgo-autumn",
+   "density": 2
+  },
+  {
+   "id": "golden-aspen",
+   "density": 2
+  }
+ ]
+}

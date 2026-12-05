@@ -1,0 +1,204 @@
+{
+ "version": 1,
+ "id": "coastal-scrub",
+ "name": "Coastal scrub",
+ "group": "Shore",
+ "span": 6,
+ "seed": 203,
+ "sky": "#c8d6e2",
+ "floor": {
+  "litter": [
+   {
+    "id": "dry-turf",
+    "share": 1
+   }
+  ],
+  "soil": "#6e6244",
+  "bare": 0.5,
+  "patch": 1.4,
+  "macro": 0.12,
+  "clump": 1,
+  "stones": {
+   "share": 0.01,
+   "colours": [
+    "#e0d4bc",
+    "#9a8e7a"
+   ],
+   "size": [
+    0.006,
+    0.03
+   ]
+  },
+  "relief": {
+   "bumps": 0.04,
+   "bumpScale": 1.5
+  },
+  "world": [
+   {
+    "colours": [
+     "#8a7c58",
+     "#8e805a"
+    ],
+    "share": 0.35,
+    "scale": 16,
+    "soft": 1,
+    "flat": 0.4
+   },
+   {
+    "colours": [
+     "#5e6844",
+     "#626a46"
+    ],
+    "share": 0.2,
+    "scale": 14,
+    "soft": 1
+   }
+  ],
+  "edge": 0.9,
+  "cover": 0.5,
+  "graze": {
+   "colour": "#6a763e",
+   "amount": 0.8
+  }
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "marram",
+    "share": 0.5
+   },
+   {
+    "id": "dune-grass",
+    "share": 0.5
+   }
+  ],
+  "density": 0.7,
+  "radius": 55,
+  "amount": 0.35,
+  "patchiness": 0.9,
+  "scale": 3
+ },
+ "stood": [
+  {
+   "id": "juniper",
+   "density": 0.012,
+   "size": [
+    0.5,
+    0.9
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.35,
+    "scale": 14
+   },
+   "reach": 45
+  },
+  {
+   "id": "creeping-juniper",
+   "density": 0.06,
+   "size": [
+    1.2,
+    2
+   ],
+   "clump": 0.85,
+   "where": {
+    "patches": 0.35,
+    "scale": 12
+   },
+   "reach": 35
+  },
+  {
+   "id": "gorse",
+   "density": 0.015,
+   "size": [
+    0.6,
+    1
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.25,
+    "scale": 16
+   },
+   "reach": 40
+  },
+  {
+   "id": "broom",
+   "density": 0.01,
+   "size": [
+    0.6,
+    1
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.25,
+    "scale": 16
+   },
+   "reach": 40
+  },
+  {
+   "id": "cistus",
+   "density": 0.03,
+   "size": [
+    0.7,
+    1.1
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.3,
+    "scale": 10
+   },
+   "reach": 30
+  },
+  {
+   "id": "sea-holly",
+   "density": 0.02,
+   "size": [
+    0.8,
+    1.1
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.2,
+    "scale": 10
+   },
+   "far": "none"
+  },
+  {
+   "id": "bracken",
+   "density": 0.03,
+   "size": [
+    0.6,
+    1
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.25,
+    "scale": 14
+   },
+   "reach": 30
+  },
+  {
+   "id": "yellow-horned-poppy",
+   "density": 0.02,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.2,
+    "scale": 10
+   }
+  }
+ ],
+ "trees": [
+  {
+   "id": "monterey-cypress",
+   "density": 4
+  },
+  {
+   "id": "young-pine",
+   "density": 10
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "sea-urchin", "name": "Purple sea urchin", "kind": "aquatic", "seed": 69,
+  "structure": {"form": "anemone", "variant": "urchin", "height": 0.05, "radius": 0.035, "blades": 120, "bladeLength": 0.035, "bladeWidth": 0.003, "tips": 0.4},
+  "surface": {"bark": "#4a2a4a", "leaf": "#3a1a3a", "barkRough": 0.6, "barkAccent": "#6a4a6a", "barkDeep": "#1a0a1a"},
+  "motion": {"stiffness": 1, "sway": 0, "flutter": 0}
+}

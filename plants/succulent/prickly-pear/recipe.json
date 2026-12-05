@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "prickly-pear",
+  "name": "Prickly pear",
+  "kind": "succulent",
+  "seed": 63,
+  "structure": {
+    "form": "pads",
+    "height": 0.3,
+    "radius": 0.12,
+    "stems": 4,
+    "arms": 3,
+    "leafThick": 0.35,
+    "spines": 0.55,
+    "spineLength": 0.025,
+    "spineCount": 2,
+    "spineSpread": 0.3,
+    "glochids": 0.8,
+    "wool": 0.6,
+    "flowers": 3,
+    "fruit": 10
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafAspect": 0.3
+  },
+  "surface": {
+    "bark": "#557a4c",
+    "barkType": "smooth",
+    "barkRough": 0.05,
+    "barkDeep": "#3a5634",
+    "barkAccent": "#557a4c",
+    "leaf": "#e6dcc0",
+    "petal": "#e8c040",
+    "centre": "#9a1f4a"
+  },
+  "motion": {
+    "sway": 0,
+    "flutter": 0,
+    "stiffness": 1
+  }
+}

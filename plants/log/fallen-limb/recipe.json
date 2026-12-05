@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "fallen-limb",
+  "name": "Fallen limb",
+  "kind": "log",
+  "seed": 61,
+  "structure": { "form": "limb", "length": 4.2, "radius": 0.09, "forks": 2, "sink": 0 },
+  "surface": { "barkType": "furrowed", "bark": "#5d5146", "moss": 0.15 }
+}

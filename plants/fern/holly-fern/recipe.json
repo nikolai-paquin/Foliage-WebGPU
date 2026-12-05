@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "holly-fern",
+  "name": "Holly fern",
+  "kind": "fern",
+  "seed": 408,
+  "structure": {"fronds":10,"frondLength":0.65,"arch":0.35,"pinnaePairs":8,"pinnaLength":0.22,"pinnaAngle":70,"taper":0.5,"spread":0.6,"stipe":0.25,"pinnaDroop":0.1},
+  "foliage": {"leafShape":"ovate","leafAspect":0.6,"edge":"wavy","serration":0.2,"fold":0.2,"gloss":0.9,"thickness":0.7},
+  "surface": {"leaf":"#26582a","bark":"#4a3a22","leafVariation":0.12}
+}

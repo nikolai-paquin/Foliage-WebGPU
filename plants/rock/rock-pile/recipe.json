@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "id": "rock-pile",
+  "name": "Rock pile",
+  "kind": "rock",
+  "seed": 9,
+  "structure": {
+    "count": 14,
+    "size": 0.42,
+    "spread": 0.8,
+    "sizeVary": 0.6,
+    "facets": 6,
+    "cutDepth": 0.4,
+    "sink": 0.2,
+    "form": "heap",
+    "height": 0.65,
+    "wear": 0.2,
+    "roughness": 0.5,
+    "tintVary": 0.3,
+    "elongation": 1.5
+  },
+  "surface": {
+    "barkPack": "granite",
+    "moss": 0.15
+  }
+}

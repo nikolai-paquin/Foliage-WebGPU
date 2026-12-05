@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "broadleaf",
+  "name": "Maple",
+  "kind": "tree",
+  "seed": 1,
+  "foliage": {
+    "leafPack": "maple",
+    "serration": 0.35,
+    "leafAspect": 0.95,
+    "leafShape": "palmate",
+    "leafSize": 0.18,
+    "leavesPerBranch": 21,
+    "cluster": 1,
+    "clusterSize": 6,
+    "arrangement": "opposite"
+  },
+  "surface": {
+    "bark": "#5b4636",
+    "leaf": "#4f7a32",
+    "barkType": "furrowed",
+    "barkPack": "furrowed",
+    "barkDeep": "#271f19",
+    "barkAccent": "#7f776a",
+    "lichen": 0.12,
+    "barkScale": 0.45,
+    "autumn": "#c42a14"
+  },
+  "structure": {
+    "bareTrunk": 0.22,
+    "branches": 14,
+    "height": 8,
+    "trunkRadius": 0.26,
+    "flare": 0.4,
+    "branchLength": 0.55,
+    "sideBranches": 9,
+    "twigs": 6,
+    "bole": 0.8
+  }
+}

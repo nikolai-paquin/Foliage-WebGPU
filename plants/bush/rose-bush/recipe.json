@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "id": "rose-bush",
+  "name": "Rose bush",
+  "kind": "bush",
+  "seed": 26,
+  "structure": {
+    "height": 1.2,
+    "stems": 8,
+    "spread": 0.4,
+    "envelope": "round",
+    "density": 0.6,
+    "droop": 0.45,
+    "weep": 0.15,
+    "canes": 0,
+    "thorns": 8
+  },
+  "foliage": {
+    "leafShape": "pinnate",
+    "leafSize": 0.08,
+    "leafAspect": 1.0,
+    "serration": 0.35,
+    "leavesPerBranch": 36,
+    "fold": 0.2,
+    "cluster": 0.85,
+    "clusterSize": 6,
+    "leaflets": 5,
+    "panicles": 90,
+    "panicleLength": 0.075,
+    "panicleWidth": 0.6,
+    "panicleFlowers": 7,
+    "blossom": 0,
+    "panicleShape": "dome",
+    "floretSize": 2,
+    "panicleHang": 0
+  },
+  "surface": {
+    "leaf": "#2e5024",
+    "petal": "#e0508c",
+    "bark": "#5a6a3a",
+    "barkType": "smooth",
+    "barkPack": "smooth",
+    "barkDeep": "#2a3218",
+    "barkAccent": "#7a6a4a",
+    "autumn": "#b0602a",
+    "centre": "#e8c040"
+  }
+}

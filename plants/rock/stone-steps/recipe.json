@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "stone-steps",
+  "name": "Stone steps",
+  "kind": "rock",
+  "seed": 2508,
+  "structure": {
+    "form": "steps",
+    "count": 5,
+    "size": 0.38,
+    "height": 0.45,
+    "elongation": 3,
+    "roughness": 0.2,
+    "facets": 2,
+    "cutDepth": 0.05,
+    "wear": 0.15,
+    "sink": 0,
+    "tintVary": 0.25
+  },
+  "surface": {
+    "barkPack": "granite",
+    "rock": "#8a857a"
+  }
+}

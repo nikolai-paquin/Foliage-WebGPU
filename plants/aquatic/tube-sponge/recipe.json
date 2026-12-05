@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "tube-sponge", "name": "Yellow tube sponge", "kind": "aquatic", "seed": 24,
+  "structure": {"form": "sponge", "variant": "tube", "height": 0.5, "stems": 13, "radius": 0.026, "crinkle": 0.6, "spread": 0.2, "polyp": 0.009, "tips": 0.7},
+  "surface": {"bark": "#94781c", "barkRough": 0.9, "barkAccent": "#b4a03c", "barkDeep": "#1e1606", "leaf": "#4a3a10"},
+  "motion": {"stiffness": 1, "sway": 0, "flutter": 0}
+}

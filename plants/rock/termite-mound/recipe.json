@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "id": "termite-mound",
+  "name": "Termite mound",
+  "kind": "rock",
+  "seed": 2511,
+  "structure": {
+    "form": "mound",
+    "count": 5,
+    "size": 1.2,
+    "height": 2.2,
+    "roughness": 0.5
+  },
+  "surface": {
+    "rock": "#b0603a",
+    "rockDark": "#6c3220"
+  }
+}

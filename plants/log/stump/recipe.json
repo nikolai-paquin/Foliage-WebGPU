@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "id": "stump",
+  "name": "Stump",
+  "kind": "log",
+  "seed": 19,
+  "structure": {
+    "form": "stump",
+    "length": 0.45,
+    "radius": 0.26,
+    "flare": 0.6,
+    "endB": "sawn",
+    "stubs": 0
+  },
+  "surface": {
+    "barkPack": "furrowed",
+    "moss": 0.15
+  }
+}

@@ -1,0 +1,5 @@
+{"version":1,"id":"weigela","name":"Weigela","kind":"bush","seed":2105,
+"structure":{"height":2,"stems":12,"spread":0.9,"envelope":"round","density":0.6,"droop":0.6,"weep":0.35},
+"foliage":{"leafShape":"ovate","leafSize":0.08,"leafAspect":0.5,"serration":0.25,"leavesPerBranch":14,"arrangement":"opposite","fold":0.2,"cluster":0.9,"clusterSize":6,"blossom":0.15,
+"panicles":190,"panicleLength":0.06,"panicleWidth":0.6,"panicleFlowers":8,"panicleHang":0,"flowersAlong":0.6,"floretSize":2.4},
+"surface":{"leaf":"#4a7430","petal":"#c41c48","bark":"#7a6650","barkType":"smooth","barkDeep":"#3e3226","barkAccent":"#9a8670"}}

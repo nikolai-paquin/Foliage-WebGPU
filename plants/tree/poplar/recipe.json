@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "poplar",
+  "name": "Lombardy poplar",
+  "kind": "tree",
+  "seed": 6,
+  "structure": {
+    "branchDensity": 1,
+    "height": 20,
+    "trunkRadius": 0.35,
+    "flare": 0.4,
+    "wander": 0.2,
+    "bareTrunk": 0.02,
+    "fork": 0.1,
+    "shape": 4,
+    "branches": 66,
+    "branchAngle": 22,
+    "angleVary": 12,
+    "branchLength": 0.36,
+    "sideBranches": 8,
+    "sideAngle": 26,
+    "sideLength": 0.5,
+    "twigs": 5,
+    "curve": 6,
+    "curveBack": 0,
+    "curveVary": 30,
+    "droop": 0.05,
+    "lightPull": 0.7,
+    "levels": 4,
+    "twigs4": 3,
+    "bole": 0.7,
+    "flatTwigs": 1,
+    "twigCards": 1
+  },
+  "foliage": {
+    "leafPack": "none",
+    "leafShape": "birch",
+    "leafSize": 0.11,
+    "leafAspect": 1,
+    "leavesPerBranch": 52,
+    "serration": 0.25,
+    "fold": 0,
+    "cluster": 1,
+    "clusterSize": 16,
+    "edge": "serrate",
+    "petiole": 0.45,
+    "clusterForm": "bunch"
+  },
+  "surface": {
+    "bark": "#6b6152",
+    "leaf": "#3d5530",
+    "barkType": "furrowed",
+    "barkPack": "furrowed",
+    "barkDeep": "#2a241c",
+    "barkAccent": "#8c8676",
+    "barkScale": 0.35,
+    "autumn": "#d9b52a",
+    "leafVariation": 0.5
+  },
+  "motion": {
+    "flutter": 0.95
+  }
+}

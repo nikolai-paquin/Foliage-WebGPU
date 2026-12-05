@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "juniper",
+  "name": "Juniper",
+  "kind": "bush",
+  "seed": 1,
+  "structure": {
+    "height": 1.1,
+    "stems": 12,
+    "spread": 0.6,
+    "envelope": "round",
+    "density": 1,
+    "droop": 0.15
+  },
+  "foliage": {
+    "leafShape": "scale",
+    "leafSize": 0.2,
+    "leafAspect": 0.8,
+    "leavesPerBranch": 36,
+    "fold": 0,
+    "petiole": 0,
+    "evergreen": true,
+    "cluster": 0.95,
+    "clusterSize": 9,
+    "tufts": 3
+  },
+  "surface": {
+    "leaf": "#3e5a44",
+    "bark": "#5a4636",
+    "barkType": "stringy",
+    "barkPack": "stringy",
+    "barkDeep": "#2a1d16",
+    "barkAccent": "#8e5a3e",
+    "barkScale": 0.3
+  }
+}

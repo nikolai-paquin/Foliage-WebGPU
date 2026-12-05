@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "tulip",
+  "name": "Tulip",
+  "kind": "flower",
+  "seed": 2,
+  "structure": {
+    "stems": 5,
+    "stemHeight": 0.42,
+    "headType": "cup",
+    "petalCount": 6,
+    "petalLength": 0.065,
+    "petalWidth": 0.05,
+    "petalCurl": 0.6,
+    "headSize": 0.014,
+    "basalLeaves": 2,
+    "stemRadius": 0.003,
+    "bend": 0.25,
+    "buds": 0.2,
+    "stamens": 6
+  },
+  "foliage": {
+    "leafShape": 1,
+    "leafAspect": 0.8,
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#5f8a3e",
+    "leaf": "#6d8f72",
+    "petal": "#d8283a",
+    "centre": "#2a2320"
+  }
+}

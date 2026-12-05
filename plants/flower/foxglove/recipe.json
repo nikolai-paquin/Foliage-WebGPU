@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "foxglove",
+  "name": "Foxglove",
+  "kind": "flower",
+  "seed": 34,
+  "structure": {
+    "stems": 3,
+    "stemHeight": 1.1,
+    "headType": "bell",
+    "petalCount": 5,
+    "petalLength": 0.05,
+    "petalWidth": 0.05,
+    "petalCurl": 0.15,
+    "headSize": 0.011,
+    "basalLeaves": 7,
+    "flowers": 38,
+    "spire": 0.5,
+    "leafScale": 0.95,
+    "stemRadius": 0.005,
+    "buds": 0.15,
+    "seedHeads": 0.03,
+    "leafRise": -0.3,
+    "stemLeaves": 5,
+    "leafTaper": 0.8,
+    "tubeFlare": 0.25,
+    "tube": 0.16,
+    "lip": 0.5,
+    "blotch": 0.3
+  },
+  "foliage": {
+    "leafShape": 0,
+    "leafAspect": 0.5,
+    "leafSize": 0.15,
+    "petiole": 0.1
+  },
+  "surface": {
+    "bark": "#4f7a35",
+    "leaf": "#4f7a3a",
+    "petal": "#c04890",
+    "centre": "#e6a6c6"
+  }
+}

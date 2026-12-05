@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "id": "balanced-rock",
+  "name": "Balanced rock",
+  "kind": "rock",
+  "seed": 310,
+  "structure": {
+    "form": "boulder",
+    "count": 2,
+    "size": 4.2,
+    "spread": 0,
+    "sizeVary": 0.7,
+    "height": 0.8,
+    "elongation": 1.3,
+    "roughness": 0.35,
+    "smoothing": 0.6,
+    "sink": 0.1,
+    "subdiv": 3,
+    "stack": 1,
+    "tintVary": 0.4
+  },
+  "surface": {
+    "rock": "#a8745a",
+    "rockDark": "#5a3a2a"
+  }
+}

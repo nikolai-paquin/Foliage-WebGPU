@@ -1,0 +1,117 @@
+{
+ "version": 1,
+ "id": "persimmon-orchard",
+ "name": "Persimmon orchard",
+ "group": "Woods",
+ "span": 4,
+ "seed": 216,
+ "sky": "#c8d4dc",
+ "floor": {
+  "litter": [
+   {
+    "id": "dry-turf",
+    "share": 0.6
+   },
+   {
+    "id": "meadow-turf",
+    "share": 0.25
+   },
+   {
+    "id": "leaf-scatter",
+    "share": 0.15
+   }
+  ],
+  "soil": "#4a3a26",
+  "bare": 0.08,
+  "patch": 1.5,
+  "cover": 1,
+  "macro": 0.1,
+  "world": [
+   {
+    "colours": [
+     "#7a6e38",
+     "#82743c"
+    ],
+    "share": 0.25,
+    "scale": 8,
+    "soft": 1
+   }
+  ],
+  "graze": {
+   "colour": "#587029",
+   "amount": 0.8
+  }
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "meadow",
+    "share": 0.6
+   },
+   {
+    "id": "dry-tuft",
+    "share": 0.4
+   }
+  ],
+  "patchiness": 0.6,
+  "scale": 6,
+  "heads": 0.25,
+  "density": 0.7,
+  "radius": 50
+ },
+ "stood": [
+  {
+   "id": "leaf-scatter",
+   "density": 0.08,
+   "clump": 0.4,
+   "reach": 15
+  },
+  {
+   "id": "aster",
+   "density": 0.05,
+   "clump": 0.6,
+   "where": {
+    "patches": 0.3,
+    "scale": 10
+   }
+  },
+  {
+   "id": "clover",
+   "density": 0.15,
+   "clump": 0.7,
+   "where": {
+    "patches": 0.5,
+    "scale": 6
+   }
+  },
+  {
+   "id": "dandelion",
+   "density": 0.05,
+   "clump": 0.5,
+   "where": {
+    "patches": 0.4,
+    "scale": 10
+   }
+  },
+  {
+   "id": "dry-bracken",
+   "density": 0.01,
+   "size": [
+    0.6,
+    1
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.2,
+    "scale": 14
+   },
+   "reach": 25
+  }
+ ],
+ "trees": [
+  {
+   "id": "persimmon-in-fruit",
+   "density": 90
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "bluebell",
+  "name": "Bluebell",
+  "kind": "flower",
+  "seed": 3,
+  "structure": {
+    "stems": 8,
+    "stemHeight": 0.32,
+    "headType": "bell",
+    "petalCount": 6,
+    "petalLength": 0.021,
+    "petalWidth": 0.008,
+    "petalCurl": 0.5,
+    "headSize": 0.0042,
+    "basalLeaves": 3,
+    "stemRadius": 0.0018,
+    "bend": 0.3,
+    "buds": 0.25,
+    "leafRise": -0.2,
+    "tube": 0.45
+  },
+  "foliage": {
+    "leafShape": 1,
+    "leafAspect": 0.3,
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#4f7a35",
+    "leaf": "#3f6e2e",
+    "petal": "#4b4fc4",
+    "centre": "#e8e0c0"
+  }
+}

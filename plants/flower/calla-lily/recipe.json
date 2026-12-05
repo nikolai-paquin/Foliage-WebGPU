@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "calla-lily",
+  "name": "Calla lily",
+  "kind": "flower",
+  "seed": 2001,
+  "structure": {"stems": 6, "stemHeight": 0.7, "stemRadius": 0.006, "bend": 0.15, "spacing": 0.06, "headType": "cup", "petalCount": 3, "petalLength": 0.11, "petalWidth": 0.1, "petalCurl": 0.8, "headSize": 0.012, "nod": 40, "basalLeaves": 2, "leafDivide": 1},
+  "foliage": {"leafShape": "cordate", "leafAspect": 0.55, "tip": "pointed", "serration": 0, "edge": "smooth", "gloss": 0.75, "leafSize": 0.3, "petiole": 0.6},
+  "surface": {"bark": "#4a7a3a", "leaf": "#2e6a2c", "petal": "#f6f4ec", "centre": "#f0c020"}
+}

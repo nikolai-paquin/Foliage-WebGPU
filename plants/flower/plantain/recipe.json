@@ -1,0 +1,4 @@
+{"version":1,"id":"plantain","name":"Ribwort plantain","kind":"flower","seed":3104,
+"structure":{"stems":6,"stemHeight":0.3,"stemRadius":0.0016,"bend":0.15,"spacing":0.035,"headType":"bell","spire":1,"florets":60,"petalCount":4,"petalLength":0.005,"petalWidth":0.003,"headSize":0.007,"inner":0.2,"basalLeaves":6,"leafScale":1.0,"leafRise":-0.75,"leafStalk":0.2},
+"foliage":{"leafShape":"lanceolate","leafSize":0.16,"leafAspect":0.22,"edge":"smooth","veins":"parallel","veinStrength":0.8,"leafUp":0.3,"leafDroop":0.4},
+"surface":{"bark":"#7a8a50","leaf":"#4a7430","petal":"#6a5a3a","centre":"#e8e0c0"}}

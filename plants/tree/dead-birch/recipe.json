@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "id": "dead-birch",
+  "name": "Dead birch",
+  "kind": "tree",
+  "seed": 3107,
+  "structure": {
+    "height": 11,
+    "trunkRadius": 0.14,
+    "flare": 0.25,
+    "wander": 0.35,
+    "bareTrunk": 0.3,
+    "fork": 0.1,
+    "shape": 1,
+    "branches": 8,
+    "branchAngle": 50,
+    "angleVary": 30,
+    "branchLength": 0.28,
+    "sideBranches": 3,
+    "sideLength": 0.45,
+    "levels": 3,
+    "curve": 5,
+    "curveBack": 10,
+    "curveVary": 60,
+    "droop": 0.4,
+    "lightPull": 0.2,
+    "taper": 0.85,
+    "thinning": 0.9,
+    "twigs": 2,
+    "fineTwigs": 0.5,
+    "bole": 0.7
+  },
+  "foliage": {
+    "leavesPerBranch": 0
+  },
+  "surface": {
+    "bark": "#e0dccf",
+    "barkType": "papery",
+    "barkPack": "none",
+    "barkDeep": "#1c1a18",
+    "barkAccent": "#b8a890",
+    "barkScale": 0.3,
+    "barkRough": 0.4,
+    "lichen": 0.15
+  },
+  "motion": {
+    "sway": 0.3,
+    "stiffness": 0.6
+  }
+}

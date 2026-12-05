@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "split-boulder",
+  "name": "Split boulder",
+  "kind": "rock",
+  "seed": 2506,
+  "structure": {
+    "size": 3,
+    "height": 0.75,
+    "elongation": 1.2,
+    "roughness": 0.4,
+    "facets": 3,
+    "cutDepth": 0.12,
+    "smoothing": 0.5,
+    "sink": 0.12,
+    "subdiv": 3,
+    "split": 0.08
+  },
+  "surface": {
+    "barkPack": "granite",
+    "rock": "#8f8a80",
+    "lichen": 0.15
+  }
+}

@@ -1,0 +1,108 @@
+{
+ "version": 1,
+ "id": "maize-field",
+ "name": "Maize field",
+ "group": "Fields",
+ "span": 4,
+ "seed": 131,
+ "floor": {
+  "litter": [],
+  "soil": "#5e4630",
+  "bare": 1,
+  "patch": 2,
+  "cover": 0,
+  "macro": 0.1,
+  "world": [
+   {
+    "colours": [
+     "#4a3a28",
+     "#54422e"
+    ],
+    "share": 0.25,
+    "scale": 12,
+    "soft": 1
+   }
+  ],
+  "relief": {
+   "ripples": {
+    "length": 0.75,
+    "height": 0.06,
+    "angle": 90,
+    "wander": 0.03
+   },
+   "bumps": 0.012,
+   "bumpScale": 0.08
+  },
+  "graze": {
+   "colour": "#3c5a24"
+  },
+  "paint": [
+   {
+    "colours": [
+     "#6a5038",
+     "#4e3a26"
+    ],
+    "share": 0.5,
+    "scale": 0.4,
+    "height": 0.005
+   },
+   {
+    "colours": [
+     "#3e5a24",
+     "#34501e"
+    ],
+    "share": 0.06,
+    "scale": 3,
+    "dot": 0.035,
+    "height": 0.01
+   }
+  ],
+  "stones": {
+   "share": 0.03,
+   "colours": [
+    "#7a6a58",
+    "#6a5a48"
+   ],
+   "size": [
+    0.01,
+    0.03
+   ]
+  }
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "maize",
+    "share": 1
+   }
+  ],
+  "density": 2.4,
+  "patchiness": 0,
+  "rows": {
+   "spacing": 0.75,
+   "angle": 0,
+   "width": 0.14
+  },
+  "from": 18,
+  "topFade": 0
+ },
+ "sky": "#c8d6e4",
+ "stood": [
+  {
+   "id": "maize-stalk",
+   "density": 5,
+   "size": [
+    0.9,
+    1.08
+   ],
+   "clump": 0,
+   "reach": 18,
+   "line": {
+    "width": 0.05,
+    "angle": 0,
+    "every": 0.75,
+    "turn": 30
+   }
+  }
+ ]
+}

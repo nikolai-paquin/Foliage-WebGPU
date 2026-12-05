@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "pencil-cactus",
+  "name": "Pencil cactus",
+  "kind": "succulent",
+  "seed": 4,
+  "structure": {
+    "form": "column",
+    "height": 1.3,
+    "radius": 0.016,
+    "ribs": 0,
+    "ribDepth": 0,
+    "stems": 4,
+    "arms": 6,
+    "fork": 0.5,
+    "taper": 0.25,
+    "spines": 0
+  },
+  "surface": {
+    "bark": "#5e8a3c",
+    "barkType": "smooth",
+    "barkRough": 0.04,
+    "barkDeep": "#6a6048",
+    "barkAccent": "#5e8a3c",
+    "leaf": "#5e8a3c"
+  },
+  "motion": { "sway": 0, "flutter": 0, "stiffness": 1 }
+}

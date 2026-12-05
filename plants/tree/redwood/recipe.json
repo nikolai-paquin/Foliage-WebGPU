@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "id": "redwood",
+  "name": "Coast redwood",
+  "kind": "tree",
+  "seed": 13,
+  "structure": {
+    "ridge": 1,
+    "height": 35,
+    "trunkRadius": 1.7,
+    "flare": 0.9,
+    "fluteFoot": 1,
+    "wander": 0.08,
+    "bareTrunk": 0.42,
+    "fork": 0,
+    "shape": 0,
+    "branches": 52,
+    "branchAngle": 96,
+    "angleVary": 16,
+    "branchLength": 0.19,
+    "sideBranches": 16,
+    "sideAngle": 55,
+    "sideLength": 0.5,
+    "levels": 2,
+    "curve": -15,
+    "curveBack": 15,
+    "curveVary": 15,
+    "droop": 0.55,
+    "lightPull": 0.1,
+    "flute": 0.85,
+    "bole": 0.6,
+    "twist": 0.08,
+    "branchDensity": 1.4,
+    "whorl": 4
+  },
+  "foliage": {
+    "leafShape": "fir",
+    "fold": 0,
+    "petiole": 0,
+    "evergreen": true,
+    "leafSize": 1.35,
+    "leafAspect": 0.85,
+    "leavesPerBranch": 38,
+    "cluster": 0.95,
+    "clusterSize": 9,
+    "tufts": 1.4
+  },
+  "surface": {
+    "bark": "#5a3424",
+    "leaf": "#2f5034",
+    "barkType": "stringy",
+    "barkPack": "stringy",
+    "barkDeep": "#2a120a",
+    "barkAccent": "#7a4a34",
+    "barkScale": 0.6,
+    "barkRough": 0.95
+  },
+  "motion": {
+    "sway": 0.25,
+    "stiffness": 0.8
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "palmetto",
+  "name": "Cabbage palmetto",
+  "kind": "palm",
+  "seed": 302,
+  "structure": {
+    "height": 8,
+    "trunkRadius": 0.2,
+    "lean": 0.1,
+    "curve": 0.4,
+    "swell": 0.1,
+    "rings": 1,
+    "frondType": "fan",
+    "fronds": 36,
+    "frondLength": 3.9,
+    "leaflets": 40,
+    "arch": 0.5,
+    "spread": 1,
+    "petiole": 0.45,
+    "skirt": 0
+  },
+  "foliage": {
+    "leafShape": "lanceolate",
+    "leafAspect": 0.22,
+    "fold": 0.4,
+    "edge": "smooth",
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#7a6a56",
+    "barkType": "plated",
+    "barkScale": 0.35,
+    "barkRough": 0.9,
+    "barkDeep": "#3a3026",
+    "barkAccent": "#9a8a72",
+    "leaf": "#4e7436"
+  },
+  "motion": {
+    "sway": 0.3,
+    "stiffness": 0.6,
+    "flutter": 0.4
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "delphinium",
+  "name": "Delphinium",
+  "kind": "flower",
+  "seed": 1807,
+  "structure": {"stems": 4, "stemHeight": 1.6, "stemRadius": 0.008, "bend": 0.1, "headType": "bell", "petalCount": 5, "petalLength": 0.035, "petalWidth": 0.04, "petalCurl": 0.5, "headSize": 0.012, "flowers": 50, "spire": 1, "fill": 1, "buds": 0.2, "basalLeaves": 5, "leafRise": -0.2, "stemLeaves": 6, "leafTaper": 0.8},
+  "foliage": {"leafShape": "palmate", "lobes": 5, "leafAspect": 0.9, "leafSize": 0.16, "petiole": 0.5, "leafUp": 0.5, "leafDroop": 0.3},
+  "surface": {"bark": "#4f7a35", "leaf": "#3f6e30", "petal": "#3a5ad8", "centre": "#f0f0f4"}
+}

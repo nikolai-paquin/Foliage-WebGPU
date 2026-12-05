@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "charred-log",
+  "name": "Charred log",
+  "kind": "log",
+  "seed": 214,
+  "structure": {
+    "length": 2.6,
+    "radius": 0.22,
+    "taper": 0.2,
+    "bend": 0.3,
+    "endA": "broken",
+    "endB": "broken",
+    "stubs": 2,
+    "sink": 0.15
+  },
+  "surface": {
+    "bark": "#1e1c1a",
+    "barkType": "charred",
+    "barkScale": 0.5,
+    "barkRough": 0.7,
+    "barkDeep": "#050404",
+    "barkAccent": "#5e3e26",
+    "wood": "#181412",
+    "woodDark": "#0c0a08",
+    "heart": 0.2
+  }
+}

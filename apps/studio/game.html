@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>Foliage Studio: game tier</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #0c0d0e; color: #d8d6cf; font: 13px/1.4 system-ui, sans-serif; overflow: hidden; }
+      #stage { position: absolute; inset: 0; }
+      .cap { position: absolute; transform: translateX(-50%); text-align: center; width: 170px; font-size: 12px; pointer-events: none; text-shadow: 0 1px 2px #000; }
+      .cap b { display: block; font-weight: 600; color: #f2efe6; }
+      #note { position: absolute; left: 12px; top: 10px; opacity: 0.75; }
+      #bench { position: absolute; left: 12px; top: 10px; white-space: pre; font: 12px/1.35 ui-monospace, monospace; background: #000a; padding: 6px 8px; }
+    </style>
+  </head>
+  <body>
+    <div id="stage"></div>
+    <script type="module" src="/src/game-view.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "heather",
+  "name": "Heather",
+  "kind": "bush",
+  "seed": 24,
+  "structure": {
+    "height": 0.28,
+    "stems": 18,
+    "spread": 0.6,
+    "envelope": "round",
+    "density": 0.8,
+    "droop": 0.1,
+    "stemRadius": 0.002
+  },
+  "foliage": {
+    "edge": "smooth",
+    "leafShape": "scale",
+    "leafSize": 0.03,
+    "leavesPerBranch": 20,
+    "fold": 0,
+    "petiole": 0,
+    "evergreen": true,
+    "panicles": 170,
+    "panicleLength": 0.07,
+    "panicleWidth": 0.16,
+    "panicleFlowers": 14,
+    "panicleHang": 0,
+    "cluster": 0.5,
+    "clusterSize": 10,
+    "panicleShape": "spike",
+    "peduncle": 0.03,
+    "floretSize": 0.45
+  },
+  "surface": {
+    "leaf": "#2e4a26",
+    "bark": "#5a4636",
+    "barkType": "stringy",
+    "barkPack": "stringy",
+    "barkDeep": "#2a1d16",
+    "barkAccent": "#7a5a46",
+    "leafVariation": 0.25,
+    "petal": "#c46cb4"
+  }
+}

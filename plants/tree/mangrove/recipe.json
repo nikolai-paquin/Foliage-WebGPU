@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "mangrove",
+  "name": "Red mangrove",
+  "kind": "tree",
+  "seed": 806,
+  "structure": {
+    "height": 4.5,
+    "trunkRadius": 0.2,
+    "flare": 0,
+    "bareTrunk": 0.45,
+    "fork": 0.7,
+    "shape": 1,
+    "branches": 13,
+    "branchAngle": 60,
+    "branchLength": 0.8,
+    "sideBranches": 7,
+    "twigs": 5,
+    "droop": 0.3,
+    "roots": 14,
+    "rootHeight": 0.3,
+    "rootSpread": 0.38
+  },
+  "foliage": {
+    "leafShape": "elliptic",
+    "leafSize": 0.1,
+    "leafAspect": 0.5,
+    "edge": "smooth",
+    "gloss": 0.75,
+    "thickness": 0.5,
+    "leavesPerBranch": 12,
+    "arrangement": "opposite",
+    "leafUp": 0.8,
+    "cluster": 0.5,
+    "evergreen": true
+  },
+  "surface": {
+    "bark": "#6a5e50",
+    "barkType": "smooth",
+    "barkPack": "smooth",
+    "barkDeep": "#2e2820",
+    "barkAccent": "#8a7e6c",
+    "leaf": "#3a5e28"
+  }
+}

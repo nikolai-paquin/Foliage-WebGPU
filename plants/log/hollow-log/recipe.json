@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "id": "hollow-log",
+  "name": "Hollow log",
+  "kind": "log",
+  "seed": 41,
+  "structure": {
+    "length": 2.6,
+    "radius": 0.32,
+    "hollow": 0.62,
+    "peel": 0.2,
+    "stubs": 2
+  },
+  "surface": {
+    "barkPack": "furrowed",
+    "moss": 0.35,
+    "woodDark": "#4a3220"
+  }
+}

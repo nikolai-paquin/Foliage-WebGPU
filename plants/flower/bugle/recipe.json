@@ -1,0 +1,4 @@
+{"version":1,"id":"bugle","name":"Bugle","kind":"flower","seed":3111,
+"structure":{"stems":6,"stemHeight":0.15,"stemRadius":0.0018,"bend":0.1,"spacing":0.05,"headType":"bell","spire":1,"florets":30,"petalCount":5,"petalLength":0.008,"petalWidth":0.004,"headSize":0.007,"stemLeaves":3,"leafTaper":0.3,"basalLeaves":8,"leafScale":1.0,"leafRise":-0.5},
+"foliage":{"leafShape":"elliptic","leafSize":0.07,"leafAspect":0.45,"edge":"wavy","serration":0.2,"arrangement":"opposite","gloss":0.6,"leafUp":0.2,"leafDroop":0.3},
+"surface":{"bark":"#6a5a6a","leaf":"#4a5a3a","petal":"#4a58c8","centre":"#7a5a9a"}}

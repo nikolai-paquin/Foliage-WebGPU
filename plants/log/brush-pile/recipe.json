@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "brush-pile",
+  "name": "Brush pile",
+  "kind": "log",
+  "seed": 71,
+  "structure": { "form": "sticks", "length": 2.2, "radius": 0.045, "count": 14, "forks": 2, "heap": 0.8, "sink": 0 },
+  "surface": { "barkType": "furrowed", "bark": "#584a3d" }
+}

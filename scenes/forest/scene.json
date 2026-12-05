@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "id": "forest",
+  "name": "Forest",
+  "kind": "scene",
+  "seed": 23,
+  "radius": 30,
+  "items": [
+    {"plant": "conifer", "count": 120, "minScale": 0.7, "maxScale": 1.2, "clumps": 5, "spread": 14, "detail": 0.2, "variants": 1},
+    {"plant": "broadleaf", "count": 90, "minScale": 0.7, "maxScale": 1.1, "ring": [0.2, 1], "detail": 0.15, "variants": 1},
+    {"plant": "birch", "count": 70, "minScale": 0.7, "maxScale": 1.1, "arc": [-60, 150], "clumps": 4, "spread": 10, "detail": 0.12, "variants": 1}
+  ],
+  "ground": { "plant": false, "pack": "litter" },
+  "impostors": {"behind": -8}
+}

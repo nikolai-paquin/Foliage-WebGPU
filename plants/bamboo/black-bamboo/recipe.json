@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "black-bamboo",
+  "name": "Black bamboo",
+  "kind": "bamboo",
+  "seed": 192,
+  "structure": {"height":7.5,"culms":30,"radius":0.02,"arch":0.75,"nodes":22,"branchLength":0.12,"shoots":6,"branches":0.8,"grove":1,"spread":0.85},
+  "foliage": {"leafSize":0.25,"leavesPerBranch":16,"leafShape":"lanceolate","leafAspect":0.25,"leafDroop":0.8,"fold":0.2,"edge":"smooth","serration":0},
+  "surface": {"bark":"#3a3430","barkType":"smooth","barkRough":0.02,"barkDeep":"#080706","barkAccent":"#6a6254","leaf":"#6aa040"},
+  "motion": {"sway":0.6,"stiffness":0.3,"flutter":0.7}
+}

@@ -1,0 +1,1 @@
+{"version":1,"id":"duckweed","name":"Duckweed","kind":"litter","seed":3108,"structure":{"form":"scatter","radius":1,"leaves":5000,"clumping":0.15,"edge":0.3,"tilt":0,"curl":0,"green":1,"brown":0},"foliage":{"leafShape":"round","leafSize":0.025,"leafAspect":1},"surface":{"leaf":"#6ad030"}}

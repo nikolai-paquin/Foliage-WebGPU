@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "sea-rod", "name": "Sea rod", "kind": "aquatic", "seed": 23,
+  "structure": {"form": "coral-fan", "variant": "rod", "height": 0.45, "stems": 5, "radius": 0.024, "forks": 2, "plate": 0, "spread": 0.4, "polyp": 0.008, "tips": 0.4},
+  "surface": {"bark": "#4e4430", "barkRough": 0.8, "barkAccent": "#8a8060", "barkDeep": "#2a1a14"},
+  "motion": {"stiffness": 0.3, "sway": 0.4, "flutter": 0}
+}

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Foliage in a plain page</title>
+<style>
+  :root { color-scheme: dark; --ink: #ecedee; --muted: #8a8f98; --line: rgba(255,255,255,.09); }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #08090a; color: var(--ink); font: 15px/1.6 -apple-system, system-ui, 'Segoe UI', Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+  main { max-width: 1040px; margin: 0 auto; padding: 56px 16px 64px; }
+  h1 { margin: 0 0 4px; font-size: 22px; font-weight: 600; letter-spacing: -.01em; }
+  .lede { margin: 0 0 32px; color: var(--muted); }
+  .row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  figure { margin: 0; border: 1px solid var(--line); border-radius: 10px; background: radial-gradient(ellipse at 50% 85%, rgba(255,241,220,.05), transparent 70%); }
+  foliage-plant { height: 420px; }
+  figcaption { padding: 8px 12px 12px; color: var(--muted); font-size: 13px; }
+  h2 { margin: 40px 0 8px; font-size: 15px; font-weight: 600; }
+  p { max-width: 68ch; margin: 0 0 12px; color: var(--muted); }
+  code, pre { font: 13px ui-monospace, 'SF Mono', Menlo, Consolas, monospace; }
+  code { color: var(--ink); }
+  pre { margin: 0 0 12px; padding: 12px 14px; overflow-x: auto; color: var(--ink); background: #0d0e10; border: 1px solid var(--line); border-radius: 8px; }
+  #size { color: var(--ink); font-variant-numeric: tabular-nums; }
+  @media (max-width: 760px) { .row { grid-template-columns: minmax(0, 1fr); } foliage-plant { height: 340px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Foliage in a plain page</h1>
+  <p class="lede">Three plants, each grown in your browser from a recipe of a few hundred bytes. No framework, no build step for the page.</p>
+
+  <div class="row">
+    <figure>
+      <foliage-plant recipe='{"version":1,"id":"birch","name":"Birch","kind":"tree","seed":2,"structure":{"height":11,"trunkRadius":0.12,"flare":0.3,"wander":0.3,"bareTrunk":0.2,"fork":0.05,"shape":7,"branches":22,"branchAngle":42,"branchLength":0.3,"sideBranches":7,"sideAngle":40,"twigs":5,"twigLength":0.8,"droop":0.35,"weep":0.35,"thinning":1.05},"foliage":{"leafSize":0.14,"leavesPerBranch":26,"leafAspect":0.75,"serration":0.6,"fold":0},"surface":{"bark":"#ddd8cc","leaf":"#6b8f3a","barkRough":0.25,"barkScale":0.15}}' wind="0.45" aria-label="A birch tree"></foliage-plant>
+      <figcaption>Birch, wind 0.45</figcaption>
+    </figure>
+    <figure>
+      <foliage-plant recipe='{"version":1,"id":"lady-fern","name":"Lady fern","kind":"fern","seed":4,"structure":{"fronds":12,"frondLength":0.7,"arch":0.5,"pinnaePairs":22,"pinnaLength":0.16,"pinnaAngle":70,"taper":0.75,"bipinnate":0.9,"unfurl":1,"spread":0.6},"foliage":{"leafShape":0,"leafAspect":0.6,"fold":0.2,"serration":0.6},"surface":{"leaf":"#6c9a3c","bark":"#7a8a40"}}' light="backlit" wind="0.25" aria-label="A lady fern"></foliage-plant>
+      <figcaption>Lady fern, backlit</figcaption>
+    </figure>
+    <figure>
+      <foliage-plant recipe='{"version":1,"id":"tulip","name":"Tulip","kind":"flower","seed":2,"structure":{"stems":4,"stemHeight":0.42,"headType":"cup","petalCount":6,"petalLength":0.065,"petalWidth":0.042,"petalCurl":0.22,"headSize":0.008,"basalLeaves":2},"foliage":{"leafShape":1,"leafAspect":0.8,"serration":0},"surface":{"bark":"#5f8a3e","leaf":"#5d8a52","petal":"#d8283a","centre":"#2a2320"}}' light="raking" turn="0.25" aria-label="Tulips"></foliage-plant>
+      <figcaption>Tulips, raking light, turning</figcaption>
+    </figure>
+    <figure>
+      <foliage-plant bark-src="/bark" recipe='{"version":1,"id":"oak-bark","name":"Oak","kind":"tree","seed":5,"structure":{"height":9,"trunkRadius":0.22,"flare":0.4,"wander":0.3,"bareTrunk":0.2,"fork":0.1,"shape":7,"branches":20,"branchAngle":55,"branchLength":0.35,"sideBranches":6,"sideAngle":45,"twigs":4,"twigLength":0.8,"droop":0.1,"weep":0,"thinning":1.05},"foliage":{"leafSize":0.14,"leavesPerBranch":22,"leafAspect":0.75,"serration":0.5,"fold":0},"surface":{"bark":"#5b4636","leaf":"#4f7a32","barkRough":0.7,"barkPack":"furrowed"}}' wind="0.3" aria-label="An oak with scanned bark"></foliage-plant>
+      <figcaption>Oak with a scanned bark pack (<code>bark-src="/bark"</code>)</figcaption>
+    </figure>
+  </div>
+
+  <h2>How to use it</h2>
+  <p>Import the element once, then write <code>&lt;foliage-plant&gt;</code> wherever a plant should stand. Put the recipe inline, or point <code>src</code> at a recipe file on your own site. Move over a plant to light it, press to push it, drag to turn it. Plants wait until they are near the screen, stop when they are off it, and hold still if you have asked your system for reduced motion.</p>
+<pre>&lt;script type="module"&gt;import '@foliage/element/define'&lt;/script&gt;
+
+&lt;foliage-plant src="/birch.json" wind="0.4" light="backlit"&gt;
+  &lt;img src="/birch.jpg" alt="A birch"&gt;  &lt;!-- shown until the plant is ready, or if WebGL is missing --&gt;
+&lt;/foliage-plant&gt;</pre>
+  <p>Attributes: <code>recipe</code>, <code>src</code>, <code>seed</code>, <code>wind</code> (0 to 1), <code>light</code> (studio, raking, backlit, daylight), <code>interactive</code>, <code>turn</code>, <code>background</code> (transparent or black), <code>detail</code> (0 to 1), <code>bark-src</code> (the folder your page serves the scanned bark packs from; without it the bark is drawn in code).</p>
+
+  <h2>What it cost</h2>
+  <p id="size">Measuring&hellip;</p>
+</main>
+
+<script type="module">
+  import '@foliage/element/define';
+
+  // What this page transferred, worked out from the browser's own resource list (the page makes no other requests).
+  // Sizes are gzipped, as a web server would send them; the dev server sends them as they are, with source maps and
+  // three.js unminified, so those are left out here (and only files from /@fs/, not the dev server's own, are counted).
+  const gzipped = async (url) => {
+    const text = (await (await fetch(url)).text()).replace(/\n?\/\/# sourceMappingURL=\S+/g, '');
+    const stream = new Blob([text]).stream().pipeThrough(new CompressionStream('gzip'));
+    return (await new Response(stream).arrayBuffer()).byteLength;
+  };
+  const kb = (n) => (n / 1024).toFixed(1) + ' KB';
+  async function measure() {
+    const out = document.getElementById('size');
+    try {
+      let foliage = 0, three = 0;
+      for (const e of performance.getEntriesByType('resource')) {
+        if (!e.name.includes('/@fs/')) continue;
+        const n = await gzipped(e.name);
+        if (e.name.includes('/node_modules/')) three += n; else foliage += n;
+      }
+      out.textContent = 'Transferred, gzipped: Foliage ' + kb(foliage) + ' (the element, the generator and the three.js adapter), plus your own copy of three.js (' + kb(three) + ' here, unminified by the dev server). This page: ' + kb(performance.getEntriesByType('navigation')[0]?.encodedBodySize ?? 0) + '. No images or fonts: the leaves and bark are drawn in the browser, except the oak, whose bark pack (about 190 KB) is fetched from bark-src.';
+    } catch { out.textContent = 'Could not measure the transfer in this browser.'; }
+  }
+  addEventListener('load', () => setTimeout(measure, 1500));
+</script>
+</body>
+</html>

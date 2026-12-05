@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": "slab",
+  "name": "Slab",
+  "kind": "rock",
+  "seed": 5,
+  "structure": {
+    "size": 1.5,
+    "height": 0.16,
+    "elongation": 1.5,
+    "facets": 5,
+    "cutDepth": 0.25,
+    "sink": 0.3,
+    "strata": 0.8,
+    "form": "slab",
+    "beds": 4,
+    "wear": 0.08,
+    "lean": 10,
+    "roughness": 0.3,
+    "subdiv": 2
+  },
+  "surface": {
+    "barkPack": "slate",
+    "rock": "#8a8378",
+    "lichen": 0.35
+  }
+}

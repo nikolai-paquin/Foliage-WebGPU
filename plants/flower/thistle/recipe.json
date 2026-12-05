@@ -1,0 +1,4 @@
+{"version":1,"id":"thistle","name":"Spear thistle","kind":"flower","seed":3102,
+"structure":{"stems":3,"stemHeight":1.2,"stemRadius":0.01,"bend":0.05,"spacing":0.08,"headType":"umbel","spire":1,"florets":60,"petalCount":4,"petalLength":0.01,"petalWidth":0.002,"headSize":0.042,"spiky":0.8,"branches":1,"stemLeaves":14,"leafTaper":0.6,"leafRise":1,"basalLeaves":3,"leafScale":1.0},
+"foliage":{"leafShape":"holly","leafSize":0.28,"leafAspect":0.4,"edge":"spiny","serration":1,"fold":0,"leafUp":0.45,"leafDroop":0.2,"veins":"pinnate"},
+"surface":{"bark":"#6a8060","leaf":"#68806a","petal":"#a848b0","centre":"#5a3c5c"}}

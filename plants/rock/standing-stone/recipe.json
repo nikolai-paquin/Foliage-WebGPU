@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "standing-stone",
+  "name": "Standing stone",
+  "kind": "rock",
+  "seed": 7,
+  "structure": {
+    "size": 1,
+    "height": 3,
+    "elongation": 2.5,
+    "lean": 5,
+    "sink": 0.06,
+    "facets": 7,
+    "cutDepth": 0.15,
+    "form": "pillar",
+    "wear": 0.3,
+    "roughness": 0.8
+  },
+  "surface": {
+    "barkPack": "granite",
+    "lichen": 0.5,
+    "moss": 0.2
+  }
+}

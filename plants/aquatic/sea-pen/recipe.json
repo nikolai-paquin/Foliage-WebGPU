@@ -1,0 +1,7 @@
+{
+  "version": 1, "id": "sea-pen", "name": "Sea pen", "kind": "aquatic", "seed": 66,
+  "structure": {"form": "coral-fan", "variant": "pen", "height": 0.3, "radius": 0.01, "blades": 26, "bladeLength": 0.085, "bladeWidth": 0.035, "current": 0.2},
+  "foliage": {"leafShape": "ovate", "leafAspect": 0.5, "veinStrength": 0, "gloss": 0.3},
+  "surface": {"bark": "#e09050", "leaf": "#d07030", "leafVariation": 0.15, "barkRough": 0.5},
+  "motion": {"stiffness": 0.3, "sway": 0.5, "flutter": 0}
+}

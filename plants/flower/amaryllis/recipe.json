@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "amaryllis",
+  "name": "Amaryllis",
+  "kind": "flower",
+  "seed": 2107,
+  "structure": {"stems": 1, "stemHeight": 0.55, "stemRadius": 0.011, "bend": 0, "headType": "cup", "petalCount": 6, "petalLength": 0.11, "petalWidth": 0.06, "petalCurl": 1.5, "headSize": 0.008, "basalLeaves": 4, "leafScale": 1.6, "leafRise": -0.3, "branches": 3, "nod": 80, "stamens": 6},
+  "foliage": {"leafShape": "linear", "leafAspect": 0.2, "serration": 0, "edge": "smooth", "gloss": 0.6},
+  "surface": {"bark": "#5a8a3a", "leaf": "#3e7a34", "petal": "#c8101e", "centre": "#f0e0c0"}
+}

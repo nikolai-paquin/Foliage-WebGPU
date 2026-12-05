@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "fire-coral", "name": "Blade fire coral", "kind": "aquatic", "seed": 52,
+  "structure": {"form": "coral-branch", "variant": "blade", "height": 0.35, "spread": 0.5, "stems": 6, "radius": 0.012, "forks": 2, "polyp": 0.002, "tips": 0.8},
+  "surface": {"bark": "#8a7a30", "barkRough": 0.8, "barkAccent": "#e8e0b0", "barkDeep": "#3a3010"},
+  "motion": {"stiffness": 1, "sway": 0, "flutter": 0}
+}

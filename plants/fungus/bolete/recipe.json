@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "bolete",
+  "name": "Bolete",
+  "kind": "fungus",
+  "seed": 5,
+  "structure": {
+    "capSize": 0.065,
+    "capDepth": 0.75,
+    "stemHeight": 0.08,
+    "stemWidth": 0.42,
+    "bulb": 0,
+    "club": 0.5,
+    "gills": 0,
+    "hymenium": "pores",
+    "stemSurface": "net"
+  },
+  "surface": {
+    "cap": "#7a4524",
+    "stem": "#c9ae84",
+    "gill": "#c9b25c",
+    "spot": "#efe4cc"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "hemlock",
+  "name": "Hemlock",
+  "kind": "tree",
+  "seed": 3102,
+  "structure": {
+    "height": 24,
+    "trunkRadius": 0.4,
+    "flare": 0.4,
+    "wander": 0.2,
+    "bareTrunk": 0.08,
+    "fork": 0,
+    "shape": 0,
+    "branches": 56,
+    "branchAngle": 76,
+    "angleVary": 20,
+    "branchLength": 0.3,
+    "sideBranches": 14,
+    "sideAngle": 65,
+    "sideLength": 0.55,
+    "levels": 2,
+    "curve": 5,
+    "curveBack": 15,
+    "curveVary": 24,
+    "droop": 0.6,
+    "weep": 0.2,
+    "lightPull": 0,
+    "flatTop": 0.3,
+    "thinning": 1,
+    "bole": 0.7
+  },
+  "foliage": {
+    "leafShape": "fir",
+    "leafSize": 0.9,
+    "leafAspect": 0.8,
+    "leavesPerBranch": 50,
+    "fold": 0,
+    "petiole": 0,
+    "leafUp": 0.5,
+    "evergreen": true,
+    "underside": "#a8bca8",
+    "cluster": 0.95,
+    "clusterSize": 9,
+    "tufts": 1.4
+  },
+  "surface": {
+    "leaf": "#3a5c34",
+    "bark": "#6a5448",
+    "barkType": "furrowed",
+    "barkPack": "furrowed",
+    "barkDeep": "#2a1e18",
+    "barkAccent": "#8a6a58",
+    "barkScale": 0.35,
+    "barkRough": 0.7
+  },
+  "motion": {
+    "sway": 0.4,
+    "stiffness": 0.5
+  }
+}

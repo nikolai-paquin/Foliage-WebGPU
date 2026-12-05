@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "tree-fern",
+  "name": "Tree fern",
+  "kind": "fern",
+  "seed": 26,
+  "structure": {
+    "fronds": 18,
+    "frondLength": 1.9,
+    "trunk": 1.6,
+    "stipe": 0.1,
+    "arch": 0.75,
+    "pinnaePairs": 26,
+    "pinnaLength": 0.34,
+    "bipinnate": 1,
+    "spread": 1,
+    "crosiers": 3,
+    "dead": 0.25,
+    "pinnaAngle": 75,
+    "taper": 0.8,
+    "pinnaDroop": 0.3
+  },
+  "foliage": {
+    "leafShape": "lanceolate",
+    "leafAspect": 0.7,
+    "fold": 0.2,
+    "serration": 0.5
+  },
+  "surface": {
+    "leaf": "#5a9a34",
+    "bark": "#3a2a1c"
+  }
+}

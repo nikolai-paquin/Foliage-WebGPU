@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "leaf-drift",
+  "name": "Leaf drift",
+  "kind": "litter",
+  "seed": 816,
+  "structure": {
+    "form": "drift",
+    "radius": 1.3,
+    "stretch": 4,
+    "height": 0.3,
+    "leaves": 3500,
+    "brown": 0.45
+  },
+  "foliage": {
+    "leafShape": "lobed",
+    "leafSize": 0.1,
+    "leafAspect": 0.8
+  },
+  "surface": {
+    "autumn": "#b45a1c"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "snowy-grass-tuft",
+  "name": "Sedge tuft in snow",
+  "kind": "grass",
+  "seed": 16,
+  "snow": 0.6,
+  "structure": { "patchRadius": 0.4, "density": 2600, "height": 0.5, "heightVary": 0.25, "width": 0.01, "lean": 0.45, "curl": 0.65, "clumping": 0.95, "seedHeads": 14, "spike": 0.9, "spikeletSize": 1, "dryness": 0.04, "culmLeaves": 2 },
+  "surface": { "leaf": "#3a5a24", "straw": "#5a4426" }
+}

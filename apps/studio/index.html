@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>Foliage Studio</title>
+    <meta name="description" content="Plants grown from a small recipe: an open-source WebGL plant generator." />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#stage">Skip to the plant</a>
+    <nav class="list" aria-label="Plants" id="nav">
+      <p class="mark"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 14V7M8 7c0-3 2-4.5 5-4.5 0 3-1.8 4.5-5 4.5ZM8 10c0-2.2-1.5-3.4-4-3.4 0 2.2 1.4 3.4 4 3.4Z"/></svg>Foliage <span>Studio</span></p>
+      <input class="filter" id="filter" type="search" placeholder="Filter plants" aria-label="Filter plants" autocomplete="off" spellcheck="false" />
+      <div id="list"></div>
+      <p class="empty none-found" id="none-found" hidden>No plant matches</p>
+    </nav>
+    <p class="wordmark" aria-hidden="true">Foliage</p>
+    <main>
+      <div class="stage" id="stage" role="img" aria-label="The chosen plant on a plinth. Move the pointer to move the light; drag to turn it; scroll or pinch to come closer."></div>
+      <section class="label" id="label" aria-live="polite"></section>
+    </main>
+    <aside class="inspector" id="inspector" aria-label="Inspector">
+      <button class="handle" id="sheet" type="button" aria-expanded="false" aria-controls="panel"><span>Inspector</span><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10l4-4 4 4"/></svg></button>
+      <div class="panel" id="panel"></div>
+    </aside>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

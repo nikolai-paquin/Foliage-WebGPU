@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "id": "river-stones",
+  "name": "River stones",
+  "kind": "rock",
+  "seed": 192,
+  "structure": {
+    "form": "bed",
+    "count": 22,
+    "size": 0.3,
+    "spread": 0.7,
+    "sizeVary": 0.55,
+    "height": 0.75,
+    "facets": 0,
+    "smoothing": 0.8,
+    "roughness": 0.1,
+    "sink": 0.2,
+    "subdiv": 1,
+    "tintVary": 0.5,
+    "cutDepth": 0.1
+  },
+  "surface": {
+    "rock": "#7e8082",
+    "rockDark": "#4a4c4e"
+  }
+}

@@ -1,0 +1,146 @@
+{
+ "version": 1,
+ "id": "volcanic-ash",
+ "name": "Volcanic ash slope",
+ "group": "Open land",
+ "span": 6,
+ "seed": 225,
+ "sky": "#c8ced4",
+ "floor": {
+  "litter": [],
+  "soil": "#3e3b38",
+  "bare": 1,
+  "patch": 1.3,
+  "macro": 0.14,
+  "stones": {
+   "share": 0.06,
+   "colours": [
+    "#2a2826",
+    "#5a4a40",
+    "#8a847a"
+   ],
+   "size": [
+    0.01,
+    0.06
+   ]
+  },
+  "paint": [
+   {
+    "colours": [
+     "#45423f",
+     "#262423",
+     "#5a5550"
+    ],
+    "share": 0.2,
+    "scale": 1.5,
+    "dot": 0.01
+   }
+  ],
+  "relief": {
+   "ripples": {
+    "length": 0.2,
+    "height": 0.006,
+    "angle": 30,
+    "wander": 0.6
+   },
+   "bumps": 0.04,
+   "bumpScale": 1.5
+  },
+  "world": [
+   {
+    "colours": [
+     "#2c2a28",
+     "#302e2b"
+    ],
+    "share": 0.3,
+    "scale": 8,
+    "soft": 0.9
+   },
+   {
+    "colours": [
+     "#4a4744",
+     "#4e4b48"
+    ],
+    "share": 0.12,
+    "scale": 5,
+    "soft": 1
+   }
+  ]
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "dry-tuft",
+    "share": 0.6
+   },
+   {
+    "id": "sedge",
+    "share": 0.4
+   }
+  ],
+  "density": 0.45,
+  "radius": 50,
+  "amount": 0.3,
+  "patchiness": 1,
+  "scale": 2.5
+ },
+ "stood": [
+  {
+   "id": "fiddlehead",
+   "density": 0.15,
+   "size": [
+    0.7,
+    1.1
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.4,
+    "scale": 10
+   },
+   "reach": 20
+  },
+  {
+   "id": "bracken",
+   "density": 0.1,
+   "size": [
+    0.7,
+    1.1
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.35,
+    "scale": 14
+   },
+   "reach": 30
+  },
+  {
+   "id": "polypody",
+   "density": 0.12,
+   "size": [
+    0.8,
+    1.1
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.35,
+    "scale": 8
+   },
+   "reach": 20
+  },
+  {
+   "id": "burnt-stump",
+   "density": 0.001,
+   "size": [
+    0.6,
+    1
+   ],
+   "reach": 40
+  }
+ ],
+ "trees": [
+  {
+   "id": "alder",
+   "density": 4
+  }
+ ]
+}

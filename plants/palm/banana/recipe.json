@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "banana",
+  "name": "Banana",
+  "kind": "palm",
+  "seed": 183,
+  "structure": {
+    "height": 2.3,
+    "trunkRadius": 0.26,
+    "lean": 0.1,
+    "curve": 0.5,
+    "swell": 0.25,
+    "rings": 0.05,
+    "fronds": 7,
+    "frondLength": 3.4,
+    "leaflets": 80,
+    "leafletLength": 0.17,
+    "leafletAngle": 70,
+    "arch": 0.9,
+    "spread": 1,
+    "petiole": 0.14,
+    "skirt": 2
+  },
+  "foliage": {
+    "gloss": 0.4,
+    "leafShape": "round",
+    "leafAspect": 1,
+    "fold": 0,
+    "edge": "smooth",
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#7e8c4c",
+    "barkType": "smooth",
+    "barkRough": 0.3,
+    "barkDeep": "#55602e",
+    "barkAccent": "#9aa266",
+    "leaf": "#5e9a36"
+  },
+  "motion": {
+    "sway": 0.5,
+    "stiffness": 0.4,
+    "flutter": 0.5
+  }
+}

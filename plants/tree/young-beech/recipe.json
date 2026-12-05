@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "id": "young-beech",
+  "name": "Young beech",
+  "kind": "tree",
+  "seed": 3111,
+  "structure": {
+    "height": 4.5,
+    "trunkRadius": 0.05,
+    "flare": 0.2,
+    "wander": 0.2,
+    "bareTrunk": 0.12,
+    "fork": 0,
+    "shape": 1,
+    "branches": 11,
+    "branchAngle": 60,
+    "angleVary": 20,
+    "branchLength": 0.4,
+    "sideBranches": 4,
+    "sideLength": 0.5,
+    "twigs": 3,
+    "levels": 3,
+    "curve": 0,
+    "curveBack": -5,
+    "droop": 0.3,
+    "lightPull": 0.2,
+    "thinning": 0.9
+  },
+  "foliage": {
+    "leafPack": "none",
+    "leafShape": "elliptic",
+    "leafSize": 0.08,
+    "leafAspect": 0.72,
+    "serration": 0.15,
+    "leavesPerBranch": 44,
+    "fold": 0.2,
+    "cluster": 1,
+    "clusterSize": 12
+  },
+  "surface": {
+    "bark": "#8e8a7e",
+    "leaf": "#5a8a30",
+    "barkType": "smooth",
+    "barkPack": "smooth",
+    "barkDeep": "#5a5a54",
+    "barkAccent": "#b4b2a6",
+    "barkRough": 0.2,
+    "autumn": "#a8501c"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "candelabra-euphorbia",
+  "name": "Candelabra euphorbia",
+  "kind": "succulent",
+  "seed": 206,
+  "structure": {
+    "form": "column",
+    "height": 4.5,
+    "radius": 0.09,
+    "ribs": 4,
+    "ribDepth": 1,
+    "stems": 1,
+    "arms": 6,
+    "spines": 0.3,
+    "spineLength": 0.008,
+    "spineCount": 8,
+    "spineSpread": 0.3,
+    "reach": 1
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafAspect": 0.3
+  },
+  "surface": {
+    "bark": "#2f4a2a",
+    "barkType": "smooth",
+    "barkRough": 0.15,
+    "barkDeep": "#1c3018",
+    "barkAccent": "#2f4a2a",
+    "leaf": "#3a2a1e"
+  },
+  "motion": {
+    "sway": 0,
+    "flutter": 0,
+    "stiffness": 1
+  }
+}

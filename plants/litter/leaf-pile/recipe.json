@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": "leaf-pile",
+  "name": "Leaf pile",
+  "kind": "litter",
+  "seed": 815,
+  "structure": {
+    "form": "pile",
+    "radius": 0.6,
+    "height": 0.42,
+    "leaves": 5000,
+    "curl": 0.3,
+    "green": 0.02,
+    "brown": 0.4
+  },
+  "foliage": {
+    "leafShape": "ovate",
+    "leafPack": "beech",
+    "leafSize": 0.11,
+    "leafAspect": 0.62,
+    "serration": 0.15
+  },
+  "surface": {
+    "autumn": "#a8501c",
+    "leaf": "#4c7a2c"
+  }
+}

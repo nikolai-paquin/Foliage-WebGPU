@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "geranium",
+  "name": "Geranium",
+  "kind": "flower",
+  "seed": 2103,
+  "structure": {"stems": 6, "stemHeight": 0.3, "stemRadius": 0.003, "bend": 0.3, "spacing": 0.05, "headType": "umbel", "flowers": 40, "spire": 1, "petalCount": 5, "petalLength": 0.014, "petalWidth": 0.012, "petalCurl": 0.1, "headSize": 0.03, "basalLeaves": 4, "leafScale": 1.1, "leafRise": 0.4, "stemLeaves": 0, "leafTaper": 0},
+  "foliage": {"leafShape": "round", "leafAspect": 1, "edge": "wavy", "serration": 0.4, "leafSize": 0.08, "petiole": 0.6, "leafUp": 0.8, "variegation": "blotch", "variegationColour": "#2e4020", "fuzz": 0.3},
+  "surface": {"bark": "#5a7a3a", "leaf": "#4a7a34", "petal": "#d8141e", "centre": "#a80a14"}
+}

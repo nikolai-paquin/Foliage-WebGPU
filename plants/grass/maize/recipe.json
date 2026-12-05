@@ -1,0 +1,1 @@
+{"version":1,"id":"maize","name":"Maize","kind":"grass","seed":3112,"structure":{"patchRadius":0.45,"density":50,"height":1.25,"heightVary":0.1,"width":0.03,"lean":0.2,"curl":0.5,"clumping":0.1,"seedHeads":6,"dryness":0,"spikeletSize":1.2,"head":"cob","culmLeaves":7},"surface":{"leaf":"#4f8a2e","straw":"#c8a850","headColour":"#d8c070"}}

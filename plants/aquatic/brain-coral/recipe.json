@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "brain-coral", "name": "Brain coral", "kind": "aquatic", "seed": 18,
+  "structure": { "form": "coral-brain", "height": 0.45, "spread": 0.9, "crinkle": 0.7 },
+  "surface": { "bark": "#b8a070", "barkRough": 0.9 },
+  "motion": { "stiffness": 1, "sway": 0, "flutter": 0 }
+}

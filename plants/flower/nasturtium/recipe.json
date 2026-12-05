@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "nasturtium",
+  "name": "Nasturtium",
+  "kind": "flower",
+  "seed": 2104,
+  "structure": {"stems": 14, "stemHeight": 0.2, "stemRadius": 0.002, "bend": 0.8, "spacing": 0.06, "headType": "cup", "petalCount": 5, "petalLength": 0.028, "petalWidth": 0.026, "petalCurl": 1.6, "headSize": 0.004, "blotch": 0.2, "nod": 60, "colours": 2, "basalLeaves": 0, "stemLeaves": 3, "leafTaper": 0},
+  "foliage": {"leafShape": "round", "leafAspect": 1, "serration": 0, "edge": "smooth", "leafSize": 0.065, "petiole": 0.6, "leafUp": 0.9, "leafDroop": 0, "cup": 0.2, "veins": "palmate", "veinStrength": 0.8},
+  "surface": {"bark": "#7a9a4a", "leaf": "#5a8a3e", "petal": "#f06a10", "centre": "#c02010"}
+}

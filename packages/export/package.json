@@ -1,0 +1,39 @@
+{
+  "name": "@foliage/export",
+  "version": "0.1.0",
+  "description": "GLB export with levels of detail for Foliage plants: quantised, textures embedded, wind data in vertex colours. No three.js, no DOM.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nikolai-paquin/WebGPU-Foliage-Generator.git",
+    "directory": "packages/export"
+  },
+  "homepage": "https://github.com/nikolai-paquin/WebGPU-Foliage-Generator#readme",
+  "bugs": "https://github.com/nikolai-paquin/WebGPU-Foliage-Generator/issues",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/types/export/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/export/src/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "foliage": "./bin/foliage.mjs"
+  },
+  "files": [
+    "dist",
+    "bin"
+  ],
+  "scripts": {
+    "build": "vite build && tsc -p tsconfig.build.json"
+  },
+  "dependencies": {
+    "@foliage/core": "^0.1.0",
+    "meshoptimizer": "^1.1.1"
+  }
+}

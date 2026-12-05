@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "chrysanthemum",
+  "name": "Chrysanthemum",
+  "kind": "flower",
+  "seed": 2005,
+  "structure": {
+    "stems": 7,
+    "stemHeight": 0.25,
+    "stemRadius": 0.003,
+    "bend": 0.5,
+    "spacing": 0.1,
+    "headType": "daisy",
+    "petalCount": 64,
+    "petalLength": 0.03,
+    "petalWidth": 0.012,
+    "petalCurl": 0,
+    "headSize": 0.022,
+    "whorls": 1,
+    "fill": 1,
+    "globe": 1,
+    "branches": 2,
+    "buds": 0.15,
+    "basalLeaves": 0,
+    "stemLeaves": 16,
+    "leafTaper": 0.3,
+    "ruffle": 0.5
+  },
+  "foliage": {
+    "leafShape": "lobed",
+    "leafAspect": 0.6,
+    "leafSize": 0.075,
+    "petiole": 0.25,
+    "leafUp": 0.4,
+    "leafDroop": 0.3
+  },
+  "surface": {
+    "bark": "#4a6a30",
+    "leaf": "#3a5a2a",
+    "petal": "#c04a82",
+    "centre": "#e0b040"
+  }
+}

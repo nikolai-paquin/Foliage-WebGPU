@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "id": "monkey-puzzle",
+  "name": "Monkey puzzle",
+  "kind": "tree",
+  "seed": 1811,
+  "structure": {
+    "height": 18,
+    "trunkRadius": 0.4,
+    "flare": 0.3,
+    "wander": 0.05,
+    "bareTrunk": 0.45,
+    "fork": 0,
+    "shape": 1,
+    "branches": 60,
+    "whorl": 5,
+    "branchAngle": 80,
+    "angleVary": 8,
+    "branchLength": 0.4,
+    "sideBranches": 3,
+    "sideAngle": 60,
+    "sideLength": 0.4,
+    "levels": 2,
+    "curve": -12,
+    "curveBack": 60,
+    "curveVary": 10,
+    "droop": 0.6,
+    "lightPull": 0.3,
+    "thinning": 1.1,
+    "taper": 0.6,
+    "thick2": 1.4,
+    "bole": 0.5
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "fold": 0,
+    "petiole": 0,
+    "evergreen": true,
+    "leafSize": 0.7,
+    "leafAspect": 0.9,
+    "leavesPerBranch": 40,
+    "cluster": 0.95,
+    "clusterSize": 9,
+    "tufts": 3
+  },
+  "surface": {
+    "bark": "#7c7670",
+    "leaf": "#22381e",
+    "barkType": "plated",
+    "barkPack": "plated",
+    "barkDeep": "#3a3632",
+    "barkAccent": "#9a948c",
+    "barkScale": 0.3,
+    "barkRough": 0.5
+  },
+  "motion": {
+    "sway": 0.2,
+    "stiffness": 0.85
+  }
+}

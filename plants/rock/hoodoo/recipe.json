@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "hoodoo",
+  "name": "Hoodoo",
+  "kind": "rock",
+  "seed": 2109,
+  "structure": {
+    "form": "pillar",
+    "count": 2,
+    "stack": 1,
+    "size": 1.7,
+    "height": 3,
+    "sizeVary": 0.2,
+    "elongation": 1,
+    "roughness": 0.4,
+    "wear": 1,
+    "facets": 0,
+    "cutDepth": 0.2,
+    "strata": 1,
+    "sink": 0.05,
+    "subdiv": 3,
+    "tintVary": 0.3,
+    "lean": 0
+  },
+  "surface": {
+    "rock": "#e0b48a",
+    "rockDark": "#7a4a30",
+    "barkPack": "slate"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "ivy-curtain", "name": "Ivy curtain", "kind": "vine", "seed": 11,
+  "structure": { "form": "curtain", "width": 2.4, "height": 2.6, "strands": 26, "length": 0.75, "vary": 0.6 },
+  "surface": { "bark": "#5a4a36" },
+  "epiphytes": [{ "type": "ivy", "amount": 0.85, "height": 3, "seed": 2 }]
+}

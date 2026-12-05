@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "mushroom-coral", "name": "Mushroom coral", "kind": "aquatic", "seed": 54,
+  "structure": {"form": "coral-brain", "variant": "disc", "height": 0.05, "spread": 0.2, "blades": 64, "crinkle": 0.8, "tips": 0.4},
+  "surface": {"bark": "#8a6a4a", "barkRough": 0.8, "barkAccent": "#c8a070", "barkDeep": "#3a2a1a"},
+  "motion": {"stiffness": 1, "sway": 0, "flutter": 0}
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "heath",
+  "name": "Heath",
+  "kind": "biome",
+  "about": "Lowland heath on acid sand: heather massed over a purple-brown heather-and-bilberry mat, gorse and broom as yellow accents, a birch or a Scots pine or two, a few stones.",
+  "layers": {
+    "canopy": { "pick": 2, "plants": [
+      {"plant":"young-birch","density":0.6,"scale":[0.9,1.3],"clumps":0.3,"spread":3,"weight":2},
+      {"plant":"scots-pine","density":0.04,"scale":[0.4,0.6],"detail":0.1},
+      {"plant":"young-pine","density":0.3,"scale":[0.8,1.2]}
+    ]},
+    "understory": { "pick": 2, "detail": 0.1, "plants": [
+      {"plant":"gorse","density":1.2,"scale":[0.7,1.1],"clumps":0.5,"spread":3},
+      {"plant":"broom","density":0.8,"scale":[0.7,1],"clumps":0.4,"spread":3}
+    ]},
+    "ground": { "pick": 2, "detail": 0.05, "plants": [
+      {"plant":"heather","density":24,"scale":[2,3],"clumps":2,"spread":4.5,"detail":0.1,"weight":6},
+      {"plant":"blueberry","density":6,"scale":[0.35,0.55],"clumps":1,"spread":3,"weight":2},
+      {"plant":"bracken","density":2,"scale":[0.7,1],"clumps":0.4,"spread":3}
+    ]},
+    "litter": { "pick": 1, "plants": [
+      {"plant":"lichen-mat","density":2,"scale":[0.6,1],"detail":0.1}
+    ]},
+    "accents": { "pick": 1, "plants": [
+      {"plant":"lichen-boulder","density":0.6,"scale":[0.5,1],"sink":0.15},
+      {"plant":"erratic","density":0.03,"scale":[0.4,0.65]}
+    ]}
+  },
+  "ground": {"plant":false,"pack":"soil"},
+  "floor": {"plant":"heath-floor","detail":0.05,"cover":2.6}
+}

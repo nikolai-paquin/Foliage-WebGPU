@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "zinnia",
+  "name": "Zinnia",
+  "kind": "flower",
+  "seed": 1904,
+  "structure": {"stems": 7, "stemHeight": 0.5, "stemRadius": 0.004, "bend": 0.1, "spacing": 0.06, "headType": "daisy", "petalCount": 50, "petalLength": 0.04, "petalWidth": 0.022, "petalCurl": 0.3, "headSize": 0.016, "whorls": 3, "fill": 0.15, "blotch": 0.05, "colours": 3, "buds": 0.2, "basalLeaves": 0, "stemLeaves": 16, "leafTaper": 0.3, "branches": 2},
+  "foliage": {"leafShape": "lanceolate", "leafAspect": 0.45, "leafSize": 0.09, "arrangement": "opposite", "leafUp": 0.4, "leafDroop": 0.2},
+  "surface": {"bark": "#4a6a30", "leaf": "#3e6a30", "petal": "#e8285a", "centre": "#f0c020"}
+}

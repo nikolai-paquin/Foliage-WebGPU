@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "tumbleweed",
+  "name": "Tumbleweed",
+  "kind": "litter",
+  "seed": 2513,
+  "structure": {
+    "leaves": 2200,
+    "radius": 0.4,
+    "ball": 0.7,
+    "brown": 0.9,
+    "green": 0,
+    "form": "pile",
+    "height": 0.6
+  },
+  "foliage": {
+    "leafShape": "lanceolate",
+    "leafSize": 0.05,
+    "veinStrength": 0.6
+  },
+  "surface": {
+    "leaf": "#b89a6a",
+    "autumn": "#b08a5a"
+  }
+}

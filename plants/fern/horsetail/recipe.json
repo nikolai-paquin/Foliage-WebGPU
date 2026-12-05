@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "horsetail",
+  "name": "Field horsetail",
+  "kind": "fern",
+  "seed": 2712,
+  "structure": { "fronds": 18, "frondLength": 0.42, "joints": 12, "pinnaePairs": 14, "pinnaLength": 0.075, "pinnaAngle": 48, "taper": 0.8, "arch": 0.25, "spread": 0.5, "colony": 0.6, "whorlCards": true, "fertile": 0.15 },
+  "surface": { "bark": "#5e8a38", "leaf": "#6c9c3a" },
+  "foliage": { "leafShape": "lanceolate", "leafAspect": 0.1 }
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "id": "meadow-scene",
+  "name": "Meadow",
+  "kind": "scene",
+  "seed": 11,
+  "radius": 3.5,
+  "items": [
+    {"plant": "broadleaf", "count": 1, "minScale": 0.6, "at": [-0.3, -0.25], "detail": 0.5, "variants": 1},
+    {"plant": "sapling", "count": 1, "minScale": 0.8, "at": [0.5, -0.45], "detail": 0.6, "variants": 1},
+    {"plant": "hazel", "count": 1, "minScale": 0.5, "at": [-0.68, 0.1], "detail": 0.3, "variants": 1},
+    {"plant": "lady-fern", "count": 5, "minScale": 0.7, "maxScale": 1, "ring": [0.1, 0.6], "arc": [170, 280], "clumps": 2, "spread": 0.8, "detail": 0.25},
+    {"plant": "tall-fescue", "count": 5, "minScale": 0.55, "maxScale": 0.85, "ring": [0.35, 0.95], "arc": [-70, 110], "clumps": 2, "spread": 0.7, "detail": 0.25},
+    {"plant": "meadow", "count": 9, "minScale": 0.5, "maxScale": 0.8, "ring": [0.15, 0.95], "clumps": 3, "spread": 0.7, "detail": 0.2},
+    {"plant": "daisy", "count": 18, "minScale": 2.0, "maxScale": 2.6, "ring": [0.1, 0.85], "arc": [-90, 120], "clumps": 3, "spread": 0.5, "detail": 0.4},
+    {"plant": "bluebell", "count": 14, "minScale": 1.4, "maxScale": 1.8, "ring": [0.1, 0.65], "arc": [150, 300], "clumps": 2, "spread": 0.5, "detail": 0.35}
+  ],
+  "ground": { "pack": "soil","plant": "lawn", "detail": 0.12, "spacing": 0.85}
+}

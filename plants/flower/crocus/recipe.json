@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "crocus",
+  "name": "Crocus",
+  "kind": "flower",
+  "seed": 37,
+  "structure": {
+    "stems": 10,
+    "stemHeight": 0.04,
+    "spacing": 0.016,
+    "headType": "cup",
+    "petalCount": 6,
+    "petalLength": 0.028,
+    "petalWidth": 0.013,
+    "petalCurl": 0.1,
+    "headSize": 0.004,
+    "buds": 0.4,
+    "basalLeaves": 3,
+    "leafScale": 3.4,
+    "stamens": 3
+  },
+  "foliage": {
+    "leafShape": "linear",
+    "leafAspect": 0.12,
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#d8cce6",
+    "leaf": "#4f7a35",
+    "petal": "#8a4fd0",
+    "centre": "#f08c10"
+  }
+}

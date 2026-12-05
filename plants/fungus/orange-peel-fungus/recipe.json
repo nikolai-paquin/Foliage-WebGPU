@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "orange-peel-fungus",
+  "name": "Orange peel fungus",
+  "kind": "fungus",
+  "seed": 2402,
+  "structure": {
+    "capShape": "funnel",
+    "capSize": 0.034,
+    "capDepth": 0.6,
+    "stemHeight": 0.014,
+    "stemWidth": 0.2,
+    "bulb": 0,
+    "count": 8,
+    "spread": 0.09,
+    "lean": 20,
+    "ageVary": 0.5,
+    "irregular": 1,
+    "lobing": 3,
+    "hymenium": "smooth",
+    "gills": 0
+  },
+  "surface": {
+    "cap": "#e85200",
+    "stem": "#eca060",
+    "gill": "#eca868"
+  }
+}

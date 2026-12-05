@@ -1,0 +1,338 @@
+{
+ "alpine-meadow:desktop": {
+  "hash": "d60edaf16d00",
+  "calls": 18,
+  "triangles": 280802,
+  "instances": 214,
+  "parts": "mugo-pine:bark:3:7167 mugo-pine:leaves:3:11832 young-pine:bark:3:2343 young-pine:leaves:3:1692 wild-meadow:blades:16:63552 lupin:bark:12:21276 lupin:leaves:12:8736 lupin:petals:12:11376 buttercup:bark:16:6480 buttercup:leaves:16:8512 buttercup:petals:16:27120 cornflower:bark:10:3450 cornflower:leaves:10:5600 cornflower:petals:10:24610 crocus:bark:14:2100 crocus:leaves:14:5600 crocus:petals:14:16296 lawn:ground:140:53060"
+ },
+ "alpine-meadow:phone": {
+  "hash": "ba7645b0db66",
+  "calls": 18,
+  "triangles": 85772,
+  "instances": 113,
+  "parts": "mugo-pine:bark:3:3096 mugo-pine:leaves:3:5964 young-pine:bark:3:1914 young-pine:leaves:3:1008 wild-meadow:blades:8:15872 lupin:bark:6:4914 lupin:leaves:6:4368 lupin:petals:6:1872 buttercup:bark:8:2400 buttercup:leaves:8:3616 buttercup:petals:8:5280 cornflower:bark:5:975 cornflower:leaves:5:1200 cornflower:petals:5:6955 crocus:bark:7:945 crocus:leaves:7:2632 crocus:petals:7:6993 lawn:ground:73:15768"
+ },
+ "autumn-wood:desktop": {
+  "hash": "30c440004dff",
+  "calls": 18,
+  "triangles": 270655,
+  "instances": 265,
+  "parts": "maple-autumn:bark:1:4199 maple-autumn:leaves:1:16528 beech:bark:3:7740 beech:leaves:3:8610 birch:bark:3:5349 birch:leaves:3:17430 aspen:bark:3:11409 aspen:leaves:3:11964 dry-bracken:bark:10:6000 dry-bracken:leaves:10:19200 moss-clump:blades:25:47100 maple-litter:leaves:1:11760 leaf-pile:leaves:2:9348 log-with-brackets:bark:1:808 log-with-brackets:petals:1:2114 rock-pile:bark:1:1983 pale-cluster:petals:4:9144 lawn:ground:211:79969"
+ },
+ "autumn-wood:phone": {
+  "hash": "9e558bbb8111",
+  "calls": 18,
+  "triangles": 112344,
+  "instances": 151,
+  "parts": "maple-autumn:bark:1:2106 maple-autumn:leaves:1:8754 beech:bark:3:1503 beech:leaves:3:4284 birch:bark:3:4362 birch:leaves:3:8910 aspen:bark:3:9312 aspen:leaves:3:5766 dry-bracken:bark:9:5400 dry-bracken:leaves:9:8640 moss-clump:blades:13:11986 maple-litter:leaves:1:7052 leaf-pile:leaves:1:2798 log-with-brackets:bark:1:438 log-with-brackets:petals:1:1366 rock-pile:bark:1:1983 pale-cluster:petals:2:3276 lawn:ground:113:24408"
+ },
+ "boreal:desktop": {
+  "hash": "9017fd48e5d9",
+  "calls": 21,
+  "triangles": 208812,
+  "instances": 197,
+  "parts": "scots-pine:bark:1:3111 scots-pine:leaves:1:4948 conifer:bark:5:8410 conifer:leaves:5:9580 larch:bark:3:4044 larch:leaves:3:8220 young-pine:bark:5:3345 young-pine:leaves:5:2100 mugo-pine:bark:3:7167 mugo-pine:leaves:3:11832 heather:bark:8:7296 heather:leaves:8:8832 heather:petals:8:6144 sedge:blades:10:14970 dry-tuft:blades:10:4480 moss-clump:blades:30:56520 fallen-log:bark:1:880 fallen-log:petals:1:650 boulder:bark:3:921 bolete:petals:4:2156 lawn:ground:114:43206"
+ },
+ "boreal:phone": {
+  "hash": "5f0b237916bc",
+  "calls": 21,
+  "triangles": 79124,
+  "instances": 124,
+  "parts": "scots-pine:bark:1:1982 scots-pine:leaves:1:3220 conifer:bark:5:2375 conifer:leaves:5:4860 larch:bark:3:1374 larch:leaves:3:4236 young-pine:bark:5:2970 young-pine:leaves:5:1260 mugo-pine:bark:3:3096 mugo-pine:leaves:3:5964 heather:bark:8:4416 heather:leaves:8:4592 heather:petals:8:3456 sedge:blades:5:3810 dry-tuft:blades:5:1295 moss-clump:blades:15:13830 fallen-log:bark:1:492 fallen-log:petals:1:396 boulder:bark:3:234 bolete:petals:2:578 lawn:ground:68:14688"
+ },
+ "cottage-garden:desktop": {
+  "hash": "1bc45714f8bd",
+  "calls": 27,
+  "triangles": 198785,
+  "instances": 129,
+  "parts": "boxwood:bark:7:10500 boxwood:leaves:7:23786 hydrangea:bark:2:3606 hydrangea:leaves:2:2544 hydrangea:petals:2:10500 rose-bush:bark:3:3177 rose-bush:leaves:3:5904 rose-bush:petals:3:3024 sunflower:bark:4:60 sunflower:leaves:4:512 sunflower:petals:4:1868 foxglove:bark:5:10215 foxglove:leaves:5:1440 foxglove:petals:5:10500 lavender:bark:6:14874 lavender:leaves:6:10176 lavender:petals:6:14256 lily:bark:3:810 lily:leaves:3:6936 lily:petals:3:6696 wildflower-mix:bark:8:2400 wildflower-mix:leaves:8:10880 wildflower-mix:petals:8:8272 snowdrop:bark:16:4608 snowdrop:leaves:16:2048 snowdrop:petals:16:768 lawn:ground:75:28425"
+ },
+ "cottage-garden:phone": {
+  "hash": "126b3269efa6",
+  "calls": 26,
+  "triangles": 93002,
+  "instances": 76,
+  "parts": "boxwood:bark:7:4424 boxwood:leaves:7:12684 hydrangea:bark:2:1392 hydrangea:leaves:2:2552 hydrangea:petals:2:5700 rose-bush:bark:3:1428 rose-bush:leaves:3:2976 rose-bush:petals:3:2232 sunflower:bark:2:30 sunflower:leaves:2:256 sunflower:petals:2:934 foxglove:bark:4:4980 foxglove:leaves:4:768 foxglove:petals:4:4960 lavender:bark:6:5736 lavender:leaves:6:5448 lavender:petals:6:8820 lily:bark:3:810 lily:leaves:3:1608 lily:petals:3:6696 wildflower-mix:bark:4:1200 wildflower-mix:leaves:4:2832 wildflower-mix:petals:4:4136 snowdrop:bark:8:1512 snowdrop:leaves:8:896 lawn:ground:37:7992"
+ },
+ "desert:desktop": {
+  "hash": "2fd1ca212f04",
+  "calls": 14,
+  "triangles": 116719,
+  "instances": 137,
+  "parts": "saguaro:bark:1:6937 saguaro:bark:2:6706 barrel-cactus:bark:5:25335 barrel-cactus:petals:5:1700 prickly-pear:bark:3:17736 prickly-pear:petals:3:930 agave:bark:4:13320 sagebrush:bark:6:5850 sagebrush:leaves:6:6636 sagebrush:petals:6:3780 dry-shrub:bark:3:3201 dry-shrub:leaves:3:2838 dry-tuft:blades:18:6930 dry-tuft:ground:95:14820"
+ },
+ "desert:phone": {
+  "hash": "3c3c072c55af",
+  "calls": 14,
+  "triangles": 42493,
+  "instances": 73,
+  "parts": "saguaro:bark:1:3353 saguaro:bark:1:1001 barrel-cactus:bark:3:7311 barrel-cactus:petals:3:768 prickly-pear:bark:2:6344 prickly-pear:petals:2:548 agave:bark:2:4884 sagebrush:bark:6:2304 sagebrush:leaves:6:3468 sagebrush:petals:6:1800 dry-shrub:bark:3:1386 dry-shrub:leaves:3:2490 dry-tuft:blades:9:1638 dry-tuft:ground:46:5198"
+ },
+ "forest:desktop": {
+  "hash": "292e49d8967d",
+  "calls": 6,
+  "triangles": 757000,
+  "instances": 280,
+  "parts": "conifer:bark:120:201840 conifer:leaves:120:229920 broadleaf:bark:90:108720 broadleaf:leaves:90:55800 birch:bark:70:32200 birch:leaves:70:128520"
+ },
+ "forest:phone": {
+  "hash": "09195a2e564b",
+  "calls": 6,
+  "triangles": 330790,
+  "instances": 280,
+  "parts": "conifer:bark:120:57000 conifer:leaves:120:116640 broadleaf:bark:90:34740 broadleaf:leaves:90:32040 birch:bark:70:24710 birch:leaves:70:65660"
+ },
+ "kelp-forest:desktop": {
+  "hash": "5002d9043ddf",
+  "calls": 17,
+  "triangles": 86391,
+  "instances": 43,
+  "parts": "giant-kelp:bark:2:3468 giant-kelp:leaves:2:2080 giant-kelp:bark:6:10404 giant-kelp:leaves:6:6240 bull-kelp:bark:3:1209 bull-kelp:leaves:3:2352 bladderwrack:bark:9:15300 bladderwrack:leaves:9:13392 eelgrass:blades:3:3060 boulder:bark:1:307 boulder:bark:2:614 pebbles:bark:4:4960 oarweed:bark:3:594 oarweed:leaves:3:1584 sea-urchin:bark:5:7130 starfish:bark:2:2492 sea-anemone:bark:3:11205"
+ },
+ "kelp-forest:phone": {
+  "hash": "f02074a45fa9",
+  "calls": 14,
+  "triangles": 39360,
+  "instances": 29,
+  "parts": "giant-kelp:bark:5:5740 giant-kelp:leaves:5:3380 bull-kelp:bark:2:528 bull-kelp:leaves:2:1056 bladderwrack:bark:5:8350 bladderwrack:leaves:5:3720 eelgrass:blades:2:1010 boulder:bark:3:234 pebbles:bark:4:4960 oarweed:bark:2:304 oarweed:leaves:2:832 sea-urchin:bark:3:4128 starfish:bark:1:690 sea-anemone:bark:2:4428"
+ },
+ "meadow:desktop": {
+  "hash": "7b44cd0ec33d",
+  "calls": 28,
+  "triangles": 245365,
+  "instances": 91,
+  "parts": "broadleaf:bark:1:3083 broadleaf:leaves:1:3236 sapling:bark:1:461 sapling:leaves:1:220 hazel:bark:1:2329 hazel:leaves:1:1136 hazel:petals:1:900 lady-fern:bark:4:3432 lady-fern:leaves:4:16896 lady-fern:bark:1:858 lady-fern:leaves:1:4224 tall-fescue:blades:3:8205 tall-fescue:blades:2:5410 meadow:blades:6:19068 meadow:blades:3:9885 daisy:bark:9:1215 daisy:leaves:9:2952 daisy:petals:9:15795 daisy:bark:9:1215 daisy:leaves:9:2952 daisy:petals:9:15795 bluebell:bark:9:13392 bluebell:leaves:9:1728 bluebell:petals:9:6480 bluebell:bark:5:7350 bluebell:leaves:5:960 bluebell:petals:5:3540 lawn:ground:37:92648"
+ },
+ "meadow:phone": {
+  "hash": "c80474ab5a81",
+  "calls": 18,
+  "triangles": 90427,
+  "instances": 49,
+  "parts": "broadleaf:bark:1:1633 broadleaf:leaves:1:1788 sapling:bark:1:223 sapling:leaves:1:244 hazel:bark:1:1240 hazel:leaves:1:604 hazel:petals:1:360 lady-fern:bark:4:2856 lady-fern:leaves:4:8448 tall-fescue:blades:3:4713 meadow:blades:5:8750 daisy:bark:9:1215 daisy:leaves:9:2952 daisy:petals:9:15795 bluebell:bark:7:7476 bluebell:leaves:7:1344 bluebell:petals:7:3192 lawn:ground:18:27594"
+ },
+ "mediterranean:desktop": {
+  "hash": "cd7de8e129ec",
+  "calls": 19,
+  "triangles": 197265,
+  "instances": 139,
+  "parts": "olive:bark:1:2640 olive:leaves:1:6968 cypress:bark:3:9345 cypress:leaves:3:15300 lavender:bark:10:24790 lavender:leaves:10:16960 lavender:petals:10:23760 sagebrush:bark:4:3900 sagebrush:leaves:4:4424 sagebrush:petals:4:2520 rose-bush:bark:2:2018 rose-bush:leaves:2:3248 rose-bush:petals:2:1728 agave:bark:2:6660 dune-grass:blades:8:18864 poppy:bark:11:2970 poppy:leaves:11:10648 poppy:petals:11:25234 dry-tuft:ground:98:15288"
+ },
+ "mediterranean:phone": {
+  "hash": "9369d45f397b",
+  "calls": 19,
+  "triangles": 93404,
+  "instances": 85,
+  "parts": "olive:bark:1:1638 olive:leaves:1:3496 cypress:bark:3:8124 cypress:leaves:3:6096 lavender:bark:10:9560 lavender:leaves:10:9080 lavender:petals:10:14700 sagebrush:bark:4:1536 sagebrush:leaves:4:2312 sagebrush:petals:4:1200 rose-bush:bark:2:936 rose-bush:leaves:2:1640 rose-bush:petals:2:1344 agave:bark:2:4884 dune-grass:blades:5:6360 poppy:bark:8:1920 poppy:leaves:8:5888 poppy:petals:8:7040 dry-tuft:ground:50:5650"
+ },
+ "orchard:desktop": {
+  "hash": "c4cb481b0212",
+  "calls": 14,
+  "triangles": 278696,
+  "instances": 273,
+  "parts": "apple:bark:4:3204 apple:leaves:4:20112 cherry-blossom:bark:3:2685 cherry-blossom:leaves:3:10632 cherry-blossom:petals:3:11880 dandelion:bark:24:1440 dandelion:leaves:24:4416 dandelion:petals:24:31824 daisy:bark:30:4050 daisy:leaves:30:9840 daisy:petals:30:52650 moss-clump:blades:30:56520 green-litter:leaves:3:1602 lawn:ground:179:67841"
+ },
+ "orchard:phone": {
+  "hash": "2eb12290a044",
+  "calls": 14,
+  "triangles": 103700,
+  "instances": 147,
+  "parts": "apple:bark:4:2968 apple:leaves:4:10240 cherry-blossom:bark:3:2550 cherry-blossom:leaves:3:5232 cherry-blossom:petals:3:7680 dandelion:bark:12:720 dandelion:leaves:12:2208 dandelion:petals:12:7272 daisy:bark:15:1800 daisy:leaves:15:4440 daisy:petals:15:23400 moss-clump:blades:15:13830 green-litter:leaves:2:624 lawn:ground:96:20736"
+ },
+ "pond:desktop": {
+  "hash": "1fd05a50ded6",
+  "calls": 11,
+  "triangles": 69645,
+  "instances": 52,
+  "parts": "willow:bark:1:3451 willow:leaves:1:12060 reeds:blades:2:4392 water-lily:bark:6:450 water-lily:leaves:6:1200 water-lily:petals:6:15510 sedge:blades:8:11976 ostrich-fern:bark:3:414 ostrich-fern:leaves:3:6336 lawn:ground:32:12128 :water:1:1728"
+ },
+ "pond:phone": {
+  "hash": "ac1b94496a1d",
+  "calls": 11,
+  "triangles": 32020,
+  "instances": 34,
+  "parts": "willow:bark:1:1832 willow:leaves:1:5602 reeds:blades:2:2970 water-lily:bark:4:300 water-lily:leaves:4:800 water-lily:petals:4:9392 sedge:blades:4:3048 ostrich-fern:bark:2:276 ostrich-fern:leaves:2:2304 lawn:ground:21:4536 :water:1:960"
+ },
+ "pond-margin:desktop": {
+  "hash": "14b57ad27015",
+  "calls": 12,
+  "triangles": 72467,
+  "instances": 54,
+  "parts": "water-lily:bark:7:525 water-lily:leaves:7:1400 water-lily:petals:7:18095 reeds:blades:3:6588 club-rush:blades:4:6216 hornwort:bark:5:3070 hornwort:leaves:5:6360 water-milfoil:bark:3:1653 water-milfoil:leaves:3:2304 sedge:blades:8:15432 lawn:ground:24:9096 :water:1:1728"
+ },
+ "pond-margin:phone": {
+  "hash": "b252cdb8a434",
+  "calls": 12,
+  "triangles": 30021,
+  "instances": 24,
+  "parts": "water-lily:bark:4:300 water-lily:leaves:4:800 water-lily:petals:4:10340 reeds:blades:3:4455 club-rush:blades:2:2084 hornwort:bark:3:1464 hornwort:leaves:3:2592 water-milfoil:bark:2:874 water-milfoil:leaves:2:1088 sedge:blades:4:3768 lawn:ground:6:1296 :water:1:960"
+ },
+ "redwood-grove:desktop": {
+  "hash": "6d88a8012707",
+  "calls": 20,
+  "triangles": 253068,
+  "instances": 284,
+  "parts": "redwood:bark:2:4158 redwood:leaves:2:3384 redwood:bark:2:3738 redwood:leaves:2:2040 tree-fern:bark:3:6792 tree-fern:leaves:3:26208 sword-fern:bark:9:2970 sword-fern:leaves:9:20160 harts-tongue:bark:8:2160 harts-tongue:leaves:8:3584 maidenhair:bark:7:7938 maidenhair:leaves:7:12544 moss-clump:blades:35:65940 hollow-log:bark:1:740 hollow-log:petals:1:1578 old-stump:bark:1:620 old-stump:leaves:1:32 old-stump:petals:1:1666 chanterelle:petals:4:6468 lawn:ground:212:80348"
+ },
+ "redwood-grove:phone": {
+  "hash": "70455acb449e",
+  "calls": 20,
+  "triangles": 93102,
+  "instances": 167,
+  "parts": "redwood:bark:2:3532 redwood:leaves:2:1916 redwood:bark:2:3172 redwood:leaves:2:1144 tree-fern:bark:2:3520 tree-fern:leaves:2:8736 sword-fern:bark:7:2310 sword-fern:leaves:7:8400 harts-tongue:bark:6:1620 harts-tongue:leaves:6:2688 maidenhair:bark:5:4410 maidenhair:leaves:5:4480 moss-clump:blades:18:16596 hollow-log:bark:1:390 hollow-log:petals:1:866 old-stump:bark:1:390 old-stump:leaves:1:32 old-stump:petals:1:1030 chanterelle:petals:2:1734 lawn:ground:121:26136"
+ },
+ "reef:desktop": {
+  "hash": "06eb417c7bc1",
+  "calls": 28,
+  "triangles": 179292,
+  "instances": 245,
+  "parts": "boulder:bark:1:1212 reef-floor:leaves:2:1642 brain-coral:bark:2:5476 brain-coral:bark:2:5476 table-coral:bark:2:4062 table-coral:bark:1:1995 staghorn-coral:bark:7:10920 sea-fan:bark:4:12240 sea-whip:bark:6:4524 finger-coral:bark:3:12096 elkhorn-coral:bark:1:1360 barrel-sponge:bark:1:3139 tube-sponge:bark:2:4836 sea-anemone:bark:3:8451 giant-clam:bark:1:1078 :belt:1:836 coralline-crust:bark:12:2232 brain-coral:bark:21:9450 boulder-coral:bark:21:9450 finger-coral:bark:13:8424 staghorn-coral:bark:7:8575 lettuce-coral:bark:10:12200 tube-sponge:bark:11:11154 rope-sponge:bark:4:7200 sea-fan:bark:2:4912 encrusting-sponge:bark:80:13920 sea-anemone:bark:14:5712 feather-duster:bark:12:6720"
+ },
+ "reef:phone": {
+  "hash": "baad65c7329a",
+  "calls": 25,
+  "triangles": 77593,
+  "instances": 108,
+  "parts": "boulder:bark:1:307 reef-floor:leaves:1:558 brain-coral:bark:2:3136 table-coral:bark:2:1408 staghorn-coral:bark:4:4680 sea-fan:bark:2:3608 sea-whip:bark:3:1437 finger-coral:bark:2:3120 elkhorn-coral:bark:1:1088 barrel-sponge:bark:1:1924 tube-sponge:bark:1:2106 sea-anemone:bark:2:3282 giant-clam:bark:1:833 :belt:1:240 coralline-crust:bark:1:186 brain-coral:bark:15:9720 boulder-coral:bark:26:7488 finger-coral:bark:11:9504 staghorn-coral:bark:7:8190 lettuce-coral:bark:4:2960 tube-sponge:bark:3:3042 rope-sponge:bark:3:5160 encrusting-sponge:bark:12:2088 sea-anemone:bark:1:408 feather-duster:bark:2:1120"
+ },
+ "rocky-shore:desktop": {
+  "hash": "808f2b9c578e",
+  "calls": 22,
+  "triangles": 158237,
+  "instances": 116,
+  "parts": "sandstone-outcrop:bark:1:2522 boulder:bark:4:4848 boulder:bark:1:1218 bladderwrack:bark:16:26960 bladderwrack:leaves:16:11904 oarweed:bark:4:792 oarweed:leaves:4:2112 mussel-bed:bark:8:36608 sea-anemone:bark:3:11205 starfish:bark:2:2492 tide-wrack:leaves:2:4008 pebbles:bark:4:4960 :stain:1:8551 :belt:1:6168 coralline-crust:bark:4:744 bladderwrack:bark:32:15520 bladderwrack:leaves:32:7680 sea-lettuce:bark:15:975 sea-lettuce:leaves:15:1200 mussel-bed:bark:1:210 barnacles:bark:1:216 sea-anemone:bark:18:7344"
+ },
+ "rocky-shore:phone": {
+  "hash": "ab211888eed9",
+  "calls": 20,
+  "triangles": 69618,
+  "instances": 63,
+  "parts": "sandstone-outcrop:bark:1:2190 boulder:bark:5:1535 bladderwrack:bark:8:13360 bladderwrack:leaves:8:5952 oarweed:bark:2:304 oarweed:leaves:2:832 mussel-bed:bark:4:10816 sea-anemone:bark:2:4428 starfish:bark:1:690 tide-wrack:leaves:1:1200 pebbles:bark:4:4960 :stain:1:3706 :belt:1:2776 coralline-crust:bark:2:372 bladderwrack:bark:16:7760 bladderwrack:leaves:16:3840 sea-lettuce:bark:7:455 sea-lettuce:leaves:7:560 mussel-bed:bark:1:210 sea-anemone:bark:9:3672"
+ },
+ "savanna:desktop": {
+  "hash": "2b18622dedfa",
+  "calls": 14,
+  "triangles": 184122,
+  "instances": 340,
+  "parts": "acacia:bark:1:3097 acacia:leaves:1:12112 acacia:bark:3:5784 acacia:leaves:3:18324 dead-snag:bark:1:1512 dry-shrub:bark:7:7469 dry-shrub:leaves:7:6622 savanna-grass:blades:37:75147 dry-tuft:blades:20:7700 sandstone-outcrop:bark:1:2190 boulder:bark:3:921 fallen-log:bark:1:630 fallen-log:petals:1:1118 dry-tuft:ground:266:41496"
+ },
+ "savanna:phone": {
+  "hash": "6d782851ba3f",
+  "calls": 14,
+  "triangles": 75023,
+  "instances": 192,
+  "parts": "acacia:bark:1:1928 acacia:leaves:1:6108 acacia:bark:3:3480 acacia:leaves:3:9936 dead-snag:bark:1:820 dry-shrub:bark:7:3234 dry-shrub:leaves:7:5810 savanna-grass:blades:20:22060 dry-tuft:blades:10:1820 sandstone-outcrop:bark:1:2190 boulder:bark:3:234 fallen-log:bark:1:366 fallen-log:petals:1:652 dry-tuft:ground:145:16385"
+ },
+ "seagrass-lagoon:desktop": {
+  "hash": "61169b7b48ff",
+  "calls": 10,
+  "triangles": 53658,
+  "instances": 68,
+  "parts": "turtle-grass-bed:bark:10:6240 turtle-grass-bed:leaves:10:9600 turtle-grass:blades:40:6840 finger-coral:bark:3:12096 sea-pen:bark:4:380 sea-pen:leaves:4:4096 giant-clam:bark:1:1244 starfish:bark:3:3738 sea-urchin:bark:4:5704 pebbles:bark:3:3720"
+ },
+ "seagrass-lagoon:phone": {
+  "hash": "8dc59602c954",
+  "calls": 10,
+  "triangles": 17539,
+  "instances": 37,
+  "parts": "turtle-grass-bed:bark:5:810 turtle-grass-bed:leaves:5:2400 turtle-grass:blades:20:1860 finger-coral:bark:2:3120 sea-pen:bark:2:120 sea-pen:leaves:2:416 giant-clam:bark:1:961 starfish:bark:2:1380 sea-urchin:bark:2:2752 pebbles:bark:3:3720"
+ },
+ "temperate-forest:desktop": {
+  "hash": "d5bd20060e19",
+  "calls": 28,
+  "triangles": 288905,
+  "instances": 207,
+  "parts": "ivy-oak:bark:1:6864 ivy-oak:leaves:1:4096 beech:bark:3:7740 beech:leaves:3:8808 maple-autumn:bark:2:3342 maple-autumn:leaves:2:12816 young-birch:bark:4:1204 young-birch:leaves:4:1016 hazel:bark:3:5418 hazel:leaves:3:2784 hazel:petals:3:1710 holly:bark:2:952 holly:leaves:2:4064 bracken:bark:9:9234 bracken:leaves:9:14256 lady-fern:bark:7:5502 lady-fern:leaves:7:14784 bluebell:bark:30:44640 bluebell:leaves:30:5760 bluebell:petals:30:21600 moss-clump:blades:24:45216 oak-litter:leaves:1:8566 mossy-log:bark:1:834 mossy-log:leaves:1:854 mossy-log:petals:1:1198 mossy-boulder:bark:2:590 toadstool:petals:5:12230 lawn:ground:113:42827"
+ },
+ "temperate-forest:phone": {
+  "hash": "6ddb6d5273b2",
+  "calls": 27,
+  "triangles": 102652,
+  "instances": 127,
+  "parts": "ivy-oak:bark:1:4018 ivy-oak:leaves:1:1862 beech:bark:3:1503 beech:leaves:3:4368 maple-autumn:bark:2:3016 maple-autumn:leaves:2:6692 young-birch:bark:4:1000 young-birch:leaves:4:896 hazel:bark:3:3672 hazel:leaves:3:1332 hazel:petals:3:936 holly:bark:2:668 holly:leaves:2:2208 bracken:bark:7:1890 bracken:leaves:7:5544 lady-fern:bark:5:1050 lady-fern:leaves:5:5280 bluebell:bark:15:13410 bluebell:leaves:15:2880 bluebell:petals:15:5580 moss-clump:blades:12:11064 oak-litter:leaves:1:5140 mossy-log:bark:1:469 mossy-log:petals:1:668 mossy-boulder:bark:2:148 toadstool:petals:3:3102 lawn:ground:66:14256"
+ },
+ "tide-pool:desktop": {
+  "hash": "b5b605589082",
+  "calls": 21,
+  "triangles": 60202,
+  "instances": 61,
+  "parts": "boulder:bark:2:2436 boulder:bark:2:2424 sea-anemone:bark:5:18675 sea-lettuce:bark:4:440 sea-lettuce:leaves:4:2880 dulse:bark:3:600 dulse:leaves:3:1584 coralline-crust:bark:4:2064 starfish:bark:2:2772 sea-urchin:bark:3:5364 :stain:1:4860 :belt:1:2403 coralline-crust:bark:5:930 bladderwrack:bark:9:4365 bladderwrack:leaves:9:2160 sea-lettuce:bark:11:715 sea-lettuce:leaves:11:880 mussel-bed:bark:5:1050 barnacles:bark:3:648 sea-anemone:bark:3:1224 :water:1:1728"
+ },
+ "tide-pool:phone": {
+  "hash": "c872aa09c833",
+  "calls": 19,
+  "triangles": 23350,
+  "instances": 37,
+  "parts": "boulder:bark:4:1228 sea-anemone:bark:3:6642 sea-lettuce:bark:2:160 sea-lettuce:leaves:2:1120 dulse:bark:2:340 dulse:leaves:2:720 coralline-crust:bark:2:628 starfish:bark:1:924 sea-urchin:bark:2:2768 :stain:1:1228 :belt:1:771 coralline-crust:bark:2:372 bladderwrack:bark:4:1940 bladderwrack:leaves:4:960 sea-lettuce:bark:9:585 sea-lettuce:leaves:9:720 mussel-bed:bark:2:420 barnacles:bark:4:864 :water:1:960"
+ },
+ "tropical:desktop": {
+  "hash": "4bf4aa9667c7",
+  "calls": 19,
+  "triangles": 152880,
+  "instances": 139,
+  "parts": "coconut-palm:bark:1:3588 coconut-palm:leaves:1:4048 coconut-palm:petals:1:640 jungle-tree:bark:1:11782 jungle-tree:leaves:1:6476 coconut-palm:bark:2:1014 coconut-palm:leaves:2:4224 coconut-palm:petals:2:400 fan-palm:bark:4:2660 fan-palm:leaves:4:4224 bamboo:bark:2:11188 bamboo:leaves:2:5904 tree-fern:bark:3:1878 tree-fern:leaves:3:6552 young-palm:bark:14:2310 young-palm:leaves:14:9072 harts-tongue:bark:20:5400 harts-tongue:leaves:20:8960 moss-clump:ground:92:62560"
+ },
+ "tropical:phone": {
+  "hash": "87fb52270c06",
+  "calls": 19,
+  "triangles": 64225,
+  "instances": 77,
+  "parts": "coconut-palm:bark:1:507 coconut-palm:leaves:1:2112 coconut-palm:petals:1:200 jungle-tree:bark:1:7646 jungle-tree:leaves:1:3402 coconut-palm:bark:1:313 coconut-palm:leaves:1:1056 coconut-palm:petals:1:200 fan-palm:bark:2:1246 fan-palm:leaves:2:1152 bamboo:bark:1:3380 bamboo:leaves:1:1968 tree-fern:bark:2:1252 tree-fern:leaves:2:3696 young-palm:bark:7:1155 young-palm:leaves:7:2268 harts-tongue:bark:15:4050 harts-tongue:leaves:15:6720 moss-clump:ground:47:21902"
+ },
+ "wetland:desktop": {
+  "hash": "bb023bff73d5",
+  "calls": 12,
+  "triangles": 157136,
+  "instances": 154,
+  "parts": "willow:bark:1:3451 willow:leaves:1:12462 reeds:blades:6:13176 pampas:blades:3:19953 ostrich-fern:bark:4:552 ostrich-fern:leaves:4:8448 sedge:blades:13:19461 water-lily:bark:12:900 water-lily:leaves:12:2400 water-lily:petals:12:31020 lawn:ground:115:43585 :water:1:1728"
+ },
+ "wetland:phone": {
+  "hash": "f3b7d576451c",
+  "calls": 12,
+  "triangles": 59595,
+  "instances": 81,
+  "parts": "willow:bark:1:1832 willow:leaves:1:5626 reeds:blades:5:7425 pampas:blades:2:7572 ostrich-fern:bark:2:276 ostrich-fern:leaves:2:2304 sedge:blades:7:5334 water-lily:bark:6:450 water-lily:leaves:6:1200 water-lily:petals:6:14088 lawn:ground:58:12528 :water:1:960"
+ },
+ "wheat-field:desktop": {
+  "hash": "8527e788472c",
+  "calls": 10,
+  "triangles": 243921,
+  "instances": 317,
+  "parts": "poplar:bark:5:22135 poplar:leaves:5:27020 wheat:blades:82:64780 poppy:bark:13:3510 poppy:leaves:13:12584 poppy:petals:13:29822 cornflower:bark:14:4830 cornflower:leaves:14:7840 cornflower:petals:14:34454 dry-tuft:ground:203:36946"
+ },
+ "wheat-field:phone": {
+  "hash": "30aff1d6cb77",
+  "calls": 10,
+  "triangles": 100501,
+  "instances": 183,
+  "parts": "poplar:bark:5:21030 poplar:leaves:5:13760 wheat:blades:45:19845 poppy:bark:9:2160 poppy:leaves:9:6624 poppy:petals:9:7920 cornflower:bark:7:1365 cornflower:leaves:7:1680 cornflower:petals:7:9737 dry-tuft:ground:117:16380"
+ },
+ "winter:desktop": {
+  "hash": "6ad264d4c89e",
+  "calls": 17,
+  "triangles": 90096,
+  "instances": 218,
+  "parts": "oak-winter:bark:1:4734 oak-winter:leaves:1:240 birch:bark:3:5349 birch:leaves:3:264 beech:bark:2:9208 beech:leaves:2:104 conifer:bark:3:5337 conifer:leaves:3:7788 dead-snag:bark:1:1512 dry-tuft:blades:34:16354 leaf-scatter:leaves:1:3836 stump:bark:2:840 stump:petals:2:1134 boulder:bark:2:614 log-pile:bark:1:1758 log-pile:petals:1:1288 dry-tuft:ground:168:29736"
+ },
+ "winter:phone": {
+  "hash": "8b403d393916",
+  "calls": 17,
+  "triangles": 43500,
+  "instances": 127,
+  "parts": "oak-winter:bark:1:2536 oak-winter:leaves:1:120 birch:bark:3:4362 birch:leaves:3:132 beech:bark:2:5132 beech:leaves:2:76 conifer:bark:3:4140 conifer:leaves:3:3792 dead-snag:bark:1:820 dry-tuft:blades:17:4964 leaf-scatter:leaves:1:2316 stump:bark:2:392 stump:petals:2:588 boulder:bark:2:156 log-pile:bark:1:944 log-pile:petals:1:434 dry-tuft:ground:94:12596"
+ },
+ "woodland-edge:desktop": {
+  "hash": "df93d1df8ba7",
+  "calls": 18,
+  "triangles": 230758,
+  "instances": 76,
+  "parts": "birch:bark:1:2159 birch:leaves:1:10272 conifer:bark:2:5206 conifer:leaves:2:12880 lady-fern:bark:5:4290 lady-fern:leaves:5:21120 lady-fern:bark:1:858 lady-fern:leaves:1:4224 sword-fern:bark:3:990 sword-fern:leaves:3:6720 bluebell:bark:10:14700 bluebell:leaves:10:1920 bluebell:petals:10:7080 bluebell:bark:8:11904 bluebell:leaves:8:1536 bluebell:petals:8:5760 meadow:blades:5:16475 lawn:ground:41:102664"
+ },
+ "woodland-edge:phone": {
+  "hash": "4ad880c2dd0e",
+  "calls": 13,
+  "triangles": 86819,
+  "instances": 44,
+  "parts": "birch:bark:1:1605 birch:leaves:1:5236 conifer:bark:2:3448 conifer:leaves:2:4920 lady-fern:bark:5:3570 lady-fern:leaves:5:10560 sword-fern:bark:2:660 sword-fern:leaves:2:2400 bluebell:bark:9:9612 bluebell:leaves:9:1728 bluebell:petals:9:4104 meadow:blades:3:5250 lawn:ground:22:33726"
+ }
+}

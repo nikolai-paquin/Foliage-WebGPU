@@ -1,0 +1,98 @@
+{
+ "version": 1,
+ "id": "moor",
+ "name": "Moor",
+ "group": "Open land",
+ "span": 8,
+ "seed": 107,
+ "floor": {
+  "litter": [
+   {
+    "id": "bog-floor",
+    "share": 0.45
+   },
+   {
+    "id": "heath-floor",
+    "share": 0.5
+   },
+   {
+    "id": "sphagnum",
+    "share": 0.05
+   }
+  ],
+  "soil": "#2a221a",
+  "bare": 0.08,
+  "patch": 4,
+  "macro": 0.15,
+  "world": [
+   {
+    "colours": [
+     "#5a5a3a",
+     "#64603e"
+    ],
+    "share": 0.3,
+    "scale": 8,
+    "soft": 1
+   },
+   {
+    "colours": [
+     "#7a6a3a",
+     "#6e5e34"
+    ],
+    "share": 0.06,
+    "scale": 4,
+    "soft": 0.8
+   },
+   {
+    "colours": [
+     "#4a5a30",
+     "#56643a"
+    ],
+    "share": 0.06,
+    "scale": 3,
+    "soft": 0.7,
+    "flat": 0.4
+   }
+  ],
+  "clump": 0.9,
+  "drift": {
+   "amount": 0.9
+  }
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "sedge",
+    "share": 0.5
+   },
+   {
+    "id": "cotton-grass",
+    "share": 0.2
+   },
+   {
+    "id": "dry-tuft",
+    "share": 0.3
+   }
+  ],
+  "density": 0.6,
+  "amount": 0.5,
+  "patchiness": 0.8,
+  "scale": 5
+ },
+ "stood": [
+  {
+   "id": "heather",
+   "density": 0.3,
+   "size": [
+    0.3,
+    0.6
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.5,
+    "scale": 10
+   }
+  }
+ ],
+ "sky": "#b8c0c8"
+}

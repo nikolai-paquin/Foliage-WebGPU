@@ -1,0 +1,42 @@
+{
+ "version": 1,
+ "id": "rosebay-willowherb",
+ "name": "Rosebay willowherb",
+ "kind": "flower",
+ "seed": 2831,
+ "structure": {
+  "leafScale": 0.6,
+  "stems": 7,
+  "stemHeight": 1.2,
+  "headType": "bell",
+  "petalCount": 4,
+  "petalLength": 0.018,
+  "petalWidth": 0.014,
+  "petalCurl": 0.2,
+  "headSize": 0.008,
+  "basalLeaves": 0,
+  "flowers": 30,
+  "spire": 1,
+  "stemRadius": 0.004,
+  "spacing": 0.09,
+  "buds": 0.35,
+  "seedHeads": 0.15,
+  "leafRise": 0.2,
+  "stemLeaves": 16,
+  "leafTaper": 0.7
+ },
+ "foliage": {
+  "leafShape": "lanceolate",
+  "leafAspect": 0.18,
+  "leafSize": 0.11,
+  "petiole": 0,
+  "leafUp": 0.4,
+  "leafDroop": 0.3
+ },
+ "surface": {
+  "bark": "#6a5048",
+  "leaf": "#4e7a3c",
+  "petal": "#d0508c",
+  "centre": "#e8a0c0"
+ }
+}

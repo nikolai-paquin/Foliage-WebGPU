@@ -1,0 +1,129 @@
+{
+ "version": 1,
+ "id": "seagrass-bed",
+ "name": "Seagrass bed",
+ "group": "Under water",
+ "span": 5,
+ "seed": 71,
+ "sky": "#2a7a80",
+ "deep": 14,
+ "floor": {
+  "litter": [],
+  "soil": "#b8a880",
+  "bare": 0.5,
+  "patch": 1.5,
+  "macro": 0.12,
+  "relief": {
+   "ripples": {
+    "length": 0.15,
+    "height": 0.008,
+    "angle": 30,
+    "wander": 0.6
+   },
+   "bumps": 0.02,
+   "bumpScale": 1
+  },
+  "world": [
+   {
+    "colours": [
+     "#8a8a60",
+     "#929268"
+    ],
+    "share": 0.2,
+    "scale": 6,
+    "soft": 0.8,
+    "flat": 0.4
+   },
+   {
+    "colours": [
+     "#c4b890",
+     "#ccc098"
+    ],
+    "share": 0.15,
+    "scale": 8,
+    "soft": 1
+   },
+   {
+    "colours": [
+     "#4a5a2a",
+     "#56662e"
+    ],
+    "share": 0.2,
+    "scale": 2.5,
+    "soft": 0.6,
+    "flat": 0.5
+   }
+  ]
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "eelgrass",
+    "share": 0.6
+   },
+   {
+    "id": "turtle-grass",
+    "share": 0.4
+   }
+  ],
+  "density": 0.9,
+  "radius": 45,
+  "amount": 0.7,
+  "patchiness": 0.8,
+  "scale": 6
+ },
+ "stood": [
+  {
+   "id": "turtle-grass-bed",
+   "density": 0.01,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.4,
+    "scale": 12
+   },
+   "reach": 30
+  },
+  {
+   "id": "shell-scatter",
+   "density": 0.04,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.4,
+   "where": {
+    "patches": 0.3,
+    "scale": 8
+   },
+   "reach": 15
+  },
+  {
+   "id": "starfish",
+   "density": 0.006,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.3,
+   "reach": 15
+  },
+  {
+   "id": "sea-urchin",
+   "density": 0.01,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.2,
+    "scale": 8
+   },
+   "reach": 15
+  }
+ ]
+}

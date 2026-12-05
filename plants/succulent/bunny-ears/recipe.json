@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "bunny-ears",
+  "name": "Bunny ears cactus",
+  "kind": "succulent",
+  "seed": 2105,
+  "structure": {
+    "form": "pads",
+    "height": 0.1,
+    "radius": 0.045,
+    "stems": 3,
+    "arms": 2,
+    "leafThick": 0.35,
+    "spines": 1,
+    "spineLength": 0.006,
+    "spineCount": 3,
+    "spineSpread": 1,
+    "glochids": 0.8,
+    "wool": 0.6
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafAspect": 0.3
+  },
+  "surface": {
+    "bark": "#5f8a4a",
+    "barkType": "smooth",
+    "barkRough": 0.08,
+    "barkDeep": "#3c5a30",
+    "barkAccent": "#5f8a4a",
+    "leaf": "#e8c050"
+  }
+}

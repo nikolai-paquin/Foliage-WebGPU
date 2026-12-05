@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "millet",
+  "name": "Foxtail millet",
+  "kind": "grass",
+  "seed": 2501,
+  "structure": {"patchRadius": 0.3, "density": 110, "height": 0.85, "heightVary": 0.25, "width": 0.028, "lean": 0.3, "curl": 0.45, "clumping": 0.6, "seedHeads": 12, "dryness": 0.04, "spikeletSize": 1.3, "plume": 0.85, "head": "millet", "culmLeaves": 5},
+  "surface": {"leaf": "#5d7c38", "straw": "#c2a462", "headColour": "#bf9a4c"}
+}

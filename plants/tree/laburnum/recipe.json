@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "laburnum",
+  "name": "Laburnum",
+  "kind": "tree",
+  "seed": 805,
+  "structure": {
+    "height": 4,
+    "trunkRadius": 0.12,
+    "bareTrunk": 0.4,
+    "fork": 0.7,
+    "shape": 7,
+    "branches": 10,
+    "branchAngle": 45,
+    "branchLength": 0.6,
+    "sideBranches": 6,
+    "twigs": 5,
+    "droop": 0.5,
+    "curveBack": 30
+  },
+  "foliage": {
+    "leafShape": "trifoliate",
+    "leafSize": 0.12,
+    "leafAspect": 0.8,
+    "edge": "smooth",
+    "leavesPerBranch": 7,
+    "cluster": 0.4,
+    "panicles": 280,
+    "panicleLength": 0.3,
+    "panicleWidth": 0.14,
+    "panicleFlowers": 26,
+    "panicleHang": 0.95
+  },
+  "surface": {
+    "bark": "#6e6a52",
+    "barkType": "smooth",
+    "barkPack": "smooth",
+    "barkDeep": "#3a3828",
+    "barkAccent": "#8e8a6c",
+    "leaf": "#5a7a36",
+    "petal": "#f0cc1a"
+  }
+}

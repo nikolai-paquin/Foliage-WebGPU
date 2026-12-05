@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "pillar-coral", "name": "Pillar coral", "kind": "aquatic", "seed": 53,
+  "structure": {"form": "coral-branch", "variant": "pillar", "height": 1.0, "spread": 0.7, "stems": 11, "radius": 0.05, "forks": 0, "polyp": 0.008, "tips": 0.5},
+  "surface": {"bark": "#9a8250", "barkRough": 0.9, "barkAccent": "#d0c49a", "barkDeep": "#4a4028"},
+  "motion": {"stiffness": 1, "sway": 0, "flutter": 0}
+}

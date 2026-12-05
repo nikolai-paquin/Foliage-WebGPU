@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "id": "lodgepole-pine",
+  "name": "Lodgepole pine",
+  "kind": "tree",
+  "seed": 3104,
+  "structure": {
+    "height": 24,
+    "trunkRadius": 0.22,
+    "flare": 0.3,
+    "wander": 0.08,
+    "bareTrunk": 0.6,
+    "fork": 0,
+    "shape": 4,
+    "branches": 28,
+    "branchAngle": 62,
+    "angleVary": 20,
+    "branchLength": 0.15,
+    "sideBranches": 5,
+    "sideAngle": 45,
+    "sideLength": 0.5,
+    "levels": 2,
+    "curve": 8,
+    "curveBack": 15,
+    "curveVary": 25,
+    "droop": 0.1,
+    "lightPull": 0.6,
+    "thinning": 1,
+    "bole": 0.9
+  },
+  "foliage": {
+    "leafShape": "pine",
+    "fold": 0,
+    "petiole": 0,
+    "evergreen": true,
+    "newGrowth": 0.5,
+    "newGrowthColour": "#b2ca5e",
+    "leafSize": 0.55,
+    "leafAspect": 0.4,
+    "leavesPerBranch": 40,
+    "cluster": 0.95,
+    "clusterSize": 7,
+    "tufts": 2.6,
+    "needleShoots": 0.5
+  },
+  "surface": {
+    "leaf": "#4a7042",
+    "bark": "#6a4a38",
+    "barkType": "plated",
+    "barkPack": "plated",
+    "barkDeep": "#2a1a12",
+    "barkAccent": "#9a7a5a",
+    "barkScale": 0.2,
+    "barkRough": 0.5
+  },
+  "motion": {
+    "sway": 0.3,
+    "stiffness": 0.6
+  }
+}

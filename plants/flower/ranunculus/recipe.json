@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "ranunculus",
+  "name": "Ranunculus",
+  "kind": "flower",
+  "seed": 2709,
+  "structure": {
+    "stems": 4,
+    "stemHeight": 0.35,
+    "headType": "cup",
+    "petalCount": 70,
+    "petalLength": 0.03,
+    "petalWidth": 0.034,
+    "petalCurl": 0,
+    "headSize": 0.012,
+    "basalLeaves": 4,
+    "leafScale": 0.6,
+    "whorls": 1,
+    "stemRadius": 0.0025,
+    "bend": 0.3,
+    "fill": 0.55,
+    "leafRise": -0.3,
+    "stemLeaves": 4,
+    "buds": 0.3,
+    "ruffle": 0.35,
+    "globe": 0.3,
+    "blotch": 0.07,
+    "leafDivide": 2
+  },
+  "foliage": {
+    "leafShape": "trifoliate",
+    "leafAspect": 0.8,
+    "serration": 0.4,
+    "leafSize": 0.07
+  },
+  "surface": {
+    "bark": "#5a7a3a",
+    "leaf": "#3e6a32",
+    "petal": "#ff4a0a",
+    "centre": "#2a3a18"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "lady-fern",
+  "name": "Lady fern",
+  "kind": "fern",
+  "seed": 4,
+  "structure": { "fronds": 12, "frondLength": 0.7, "arch": 0.5, "pinnaePairs": 22, "pinnaLength": 0.16, "pinnaAngle": 70, "taper": 0.75, "bipinnate": 1, "unfurl": 1, "spread": 0.6, "seasonal": true, "pinnaDroop": 0.35 },
+  "foliage": { "leafShape": 0, "leafAspect": 0.6, "fold": 0.2, "serration": 0.6 },
+  "surface": { "leaf": "#78b048", "bark": "#7a8a40" }
+}

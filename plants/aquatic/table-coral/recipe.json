@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "table-coral", "name": "Table coral", "kind": "aquatic", "seed": 17,
+  "structure": { "form": "coral-branch", "height": 0.5, "stems": 10, "radius": 0.013, "forks": 4, "plate": 1, "spread": 1.4 },
+  "surface": { "bark": "#b8a888", "barkRough": 0.9 },
+  "motion": { "stiffness": 1, "sway": 0, "flutter": 0 }
+}

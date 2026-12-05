@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "quaking-grass",
+  "name": "Quaking grass",
+  "kind": "grass",
+  "seed": 2310,
+  "structure": {
+    "patchRadius": 0.25,
+    "density": 500,
+    "height": 0.35,
+    "heightVary": 0.2,
+    "width": 0.004,
+    "lean": 0.15,
+    "curl": 0.3,
+    "clumping": 0.6,
+    "seedHeads": 35,
+    "spike": 0,
+    "spikeletSize": 0.8,
+    "plume": 0.5,
+    "dryness": 0.1,
+    "culmLeaves": 1,
+    "locket": 1
+  },
+  "surface": {
+    "leaf": "#7a9a50",
+    "straw": "#b8a868"
+  }
+}

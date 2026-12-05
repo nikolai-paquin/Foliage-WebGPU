@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "sapling",
+  "name": "Sapling",
+  "kind": "tree",
+  "seed": 1,
+  "structure": {
+    "height": 2.4,
+    "trunkRadius": 0.035,
+    "flare": 0.2,
+    "fork": 0.1,
+    "bareTrunk": 0.35,
+    "branches": 7,
+    "branchLength": 0.4,
+    "sideBranches": 6,
+    "levels": 2
+  },
+  "foliage": {
+    "leafSize": 0.11,
+    "leavesPerBranch": 12,
+    "leafAspect": 0.55,
+    "serration": 0.2,
+    "leafShape": "ovate",
+    "edge": "serrate"
+  },
+  "surface": {
+    "leaf": "#5d8a36",
+    "bark": "#6a5a48",
+    "barkType": "smooth",
+    "barkPack": "smooth",
+    "barkDeep": "#3a2f26",
+    "barkAccent": "#857a68",
+    "autumn": "#c8641e"
+  }
+}

@@ -1,0 +1,77 @@
+{
+ "version": 1,
+ "id": "wheat-field",
+ "name": "Wheat field",
+ "group": "Fields",
+ "span": 4,
+ "seed": 104,
+ "floor": {
+  "litter": [
+   {
+    "id": "dry-turf",
+    "share": 1
+   }
+  ],
+  "soil": "#6a5438",
+  "bare": 0.1,
+  "patch": 2,
+  "cover": 0.9,
+  "macro": 0.1,
+  "world": [
+   {
+    "colours": [
+     "#8a7e4c",
+     "#8e8250"
+    ],
+    "share": 0.25,
+    "scale": 12,
+    "soft": 1
+   }
+  ],
+  "relief": {
+   "ripples": {
+    "length": 0.18,
+    "height": 0.025,
+    "angle": 90,
+    "wander": 0.05
+   },
+   "bumps": 0.01,
+   "bumpScale": 0.06
+  },
+  "graze": {
+   "colour": "#a48646"
+  }
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "wheat",
+    "share": 1
+   }
+  ],
+  "density": 1.0,
+  "patchiness": 0,
+  "rows": {
+   "spacing": 0.18,
+   "angle": 0
+  },
+  "heads": 0.6
+ },
+ "stood": [
+  {
+   "id": "poppy",
+   "density": 0.04,
+   "clump": 0.6,
+   "where": {
+    "patches": 0.3,
+    "scale": 15
+   }
+  },
+  {
+   "id": "cornflower",
+   "density": 0.02,
+   "clump": 0.5
+  }
+ ],
+ "sky": "#cbd8e4"
+}

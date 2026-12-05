@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "coralline-crust", "name": "Coralline crust", "kind": "aquatic", "seed": 62,
+  "structure": {"form": "sponge", "variant": "crust", "height": 0.02, "spread": 0.35, "radius": 0.006, "crinkle": 0.8, "tips": 0.7},
+  "surface": {"bark": "#b0708a", "barkRough": 0.9, "barkAccent": "#e8d0dc", "barkDeep": "#5a3040"},
+  "motion": {"stiffness": 1, "sway": 0, "flutter": 0}
+}

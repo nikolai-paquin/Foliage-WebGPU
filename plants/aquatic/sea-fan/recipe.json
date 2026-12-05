@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "sea-fan", "name": "Sea fan", "kind": "aquatic", "seed": 19,
+  "structure": { "form": "coral-fan", "variant": "fan", "height": 0.9, "stems": 6, "radius": 0.0025, "forks": 5, "spread": 0.9 },
+  "surface": { "bark": "#7a2a6a", "barkRough": 0.8 },
+  "motion": { "stiffness": 0.4, "sway": 0.25, "flutter": 0 }
+}

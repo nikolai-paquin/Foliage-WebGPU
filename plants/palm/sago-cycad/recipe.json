@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "sago-cycad",
+  "name": "Sago cycad",
+  "kind": "palm",
+  "seed": 182,
+  "structure": {
+    "height": 0.55,
+    "trunkRadius": 0.2,
+    "lean": 0,
+    "curve": 0,
+    "swell": 0.4,
+    "rings": 1,
+    "fronds": 30,
+    "frondLength": 1.1,
+    "leaflets": 80,
+    "leafletLength": 0.15,
+    "leafletAngle": 70,
+    "arch": 0.35,
+    "spread": 1,
+    "petiole": 0.15
+  },
+  "foliage": {
+    "gloss": 0.85,
+    "leafShape": "lanceolate",
+    "leafAspect": 0.14,
+    "fold": 0.2,
+    "edge": "smooth",
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#5a4a3a",
+    "barkType": "plated",
+    "barkScale": 0.08,
+    "barkDeep": "#2e241a",
+    "barkAccent": "#7a6a52",
+    "leaf": "#2e5a22"
+  },
+  "motion": {
+    "sway": 0.1,
+    "stiffness": 0.9,
+    "flutter": 0.15
+  }
+}

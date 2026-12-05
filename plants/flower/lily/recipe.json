@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "lily",
+  "name": "Lily",
+  "kind": "flower",
+  "seed": 36,
+  "structure": {
+    "stems": 6,
+    "stemHeight": 0.9,
+    "stemRadius": 0.005,
+    "bend": 0.3,
+    "headType": "cup",
+    "petalCount": 6,
+    "petalLength": 0.1,
+    "petalWidth": 0.028,
+    "petalCurl": 1.2,
+    "headSize": 0.006,
+    "nod": 70,
+    "stamens": 6,
+    "branches": 2,
+    "buds": 0.3,
+    "basalLeaves": 0,
+    "stemLeaves": 30,
+    "leafTaper": 0.4
+  },
+  "foliage": {
+    "leafShape": "lanceolate",
+    "leafAspect": 0.25,
+    "serration": 0,
+    "leafSize": 0.14,
+    "petiole": 0,
+    "leafUp": 0.6,
+    "leafDroop": 0.3
+  },
+  "surface": {
+    "bark": "#5f8a3e",
+    "leaf": "#4f8a3a",
+    "petal": "#f49a72",
+    "centre": "#d8701a"
+  }
+}

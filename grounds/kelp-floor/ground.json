@@ -1,0 +1,173 @@
+{
+ "version": 1,
+ "id": "kelp-floor",
+ "name": "Kelp forest floor",
+ "group": "Under water",
+ "span": 5,
+ "seed": 72,
+ "sky": "#2a6a5e",
+ "deep": 10,
+ "floor": {
+  "litter": [],
+  "soil": "#5a5a50",
+  "bare": 0.4,
+  "patch": 1.3,
+  "macro": 0.14,
+  "stones": {
+   "share": 0.3,
+   "colours": [
+    "#6a6a62",
+    "#5a5850",
+    "#7a786e",
+    "#4a4842"
+   ],
+   "size": [
+    0.02,
+    0.08
+   ]
+  },
+  "relief": {
+   "bumps": 0.03,
+   "bumpScale": 1.5
+  },
+  "world": [
+   {
+    "colours": [
+     "#3a4a2a",
+     "#425230"
+    ],
+    "share": 0.3,
+    "scale": 3,
+    "soft": 1
+   },
+   {
+    "colours": [
+     "#a87080",
+     "#b07a8a"
+    ],
+    "share": 0.06,
+    "scale": 1.5,
+    "soft": 1
+   },
+   {
+    "colours": [
+     "#4e5e2c",
+     "#56662e"
+    ],
+    "share": 0.2,
+    "scale": 6,
+    "soft": 0.8
+   }
+  ]
+ },
+ "stood": [
+  {
+   "id": "giant-kelp",
+   "density": 0.016,
+   "size": [
+    0.5,
+    0.85
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.5,
+    "scale": 14
+   },
+   "reach": 45
+  },
+  {
+   "id": "bull-kelp",
+   "density": 0.006,
+   "size": [
+    0.4,
+    0.7
+   ],
+   "clump": 0.5,
+   "where": {
+    "patches": 0.4,
+    "scale": 12
+   },
+   "reach": 45
+  },
+  {
+   "id": "dulse",
+   "density": 0.15,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.4,
+    "scale": 6
+   },
+   "reach": 20
+  },
+  {
+   "id": "sea-lettuce",
+   "density": 0.1,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.3,
+    "scale": 6
+   },
+   "reach": 20
+  },
+  {
+   "id": "coralline-crust",
+   "density": 0.1,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.4,
+    "scale": 5
+   },
+   "reach": 20
+  },
+  {
+   "id": "sea-urchin",
+   "density": 0.06,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.3,
+    "scale": 6
+   },
+   "reach": 18
+  },
+  {
+   "id": "starfish",
+   "density": 0.01,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.3,
+   "reach": 15
+  },
+  {
+   "id": "sea-anemone",
+   "density": 0.03,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.3,
+    "scale": 6
+   },
+   "reach": 18
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "version": 1,
+ "id": "reed-bed",
+ "name": "Reed bed",
+ "group": "Wet",
+ "span": 10,
+ "seed": 42,
+ "sky": "#c4d0d8",
+ "floor": {
+  "litter": [
+   {
+    "id": "algae-mat",
+    "share": 0.4
+   },
+   {
+    "id": "bog-floor",
+    "share": 0.35
+   },
+   {
+    "id": "duckweed",
+    "share": 0.25
+   }
+  ],
+  "soil": "#1a1e16",
+  "bare": 0.6,
+  "patch": 1.6,
+  "macro": 0.1,
+  "world": [
+   {
+    "colours": [
+     "#101410",
+     "#141812"
+    ],
+    "share": 0.35,
+    "scale": 6,
+    "soft": 0.9,
+    "flat": 1
+   },
+   {
+    "colours": [
+     "#2e3a20",
+     "#36421e"
+    ],
+    "share": 0.1,
+    "scale": 4,
+    "soft": 0.8,
+    "flat": 0.6
+   }
+  ],
+  "clump": 0.8,
+  "drift": {
+   "amount": 0.8
+  }
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "sedge",
+    "share": 1
+   }
+  ],
+  "density": 0.7,
+  "radius": 50,
+  "amount": 0.3,
+  "patchiness": 0.9,
+  "scale": 4
+ },
+ "stood": [
+  {
+   "id": "reeds",
+   "density": 0.25,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.9,
+   "where": {
+    "patches": 0.55,
+    "scale": 14
+   },
+   "reach": 28
+  },
+  {
+   "id": "cattail",
+   "density": 0.15,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.85,
+   "where": {
+    "patches": 0.35,
+    "scale": 10
+   },
+   "reach": 50
+  },
+  {
+   "id": "club-rush",
+   "density": 0.1,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.3,
+    "scale": 8
+   },
+   "reach": 40
+  },
+  {
+   "id": "yellow-flag",
+   "density": 0.06,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.3,
+    "scale": 10
+   }
+  },
+  {
+   "id": "marsh-marigold",
+   "density": 0.1,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.3,
+    "scale": 8,
+    "mask": "wet"
+   }
+  },
+  {
+   "id": "water-lily",
+   "density": 0.05,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.2,
+    "scale": 8,
+    "mask": "hollow"
+   }
+  },
+  {
+   "id": "pondweed",
+   "density": 0.08,
+   "clump": 0.6,
+   "where": {
+    "patches": 0.2,
+    "scale": 8,
+    "mask": "hollow"
+   }
+  }
+ ]
+}

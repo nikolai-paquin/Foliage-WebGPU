@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "narcissus",
+  "name": "Pheasant's eye narcissus",
+  "kind": "flower",
+  "seed": 2701,
+  "structure": {"stems": 5, "stemHeight": 0.4, "headType": "cup", "petalCount": 6, "petalLength": 0.02, "petalWidth": 0.012, "petalCurl": 0.2, "headSize": 0.005, "basalLeaves": 3, "leafScale": 1.2, "nod": 75, "corona": 0.15, "tubeFlare": 0.4, "frill": 0.8, "stemRadius": 0.0025, "bend": 0.2, "buds": 0.15, "branches": 2},
+  "foliage": {"leafShape": "linear", "leafAspect": 0.3, "serration": 0},
+  "surface": {"bark": "#5a8a4a", "leaf": "#5a8a5a", "petal": "#f6f4ee", "centre": "#e07a20"}
+}

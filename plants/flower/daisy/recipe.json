@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "daisy",
+  "name": "Daisy",
+  "kind": "flower",
+  "seed": 1,
+  "structure": {"stems": 9, "stemHeight": 0.1, "headType": "daisy", "petalCount": 21, "basalLeaves": 4, "petalLength": 0.012, "headSize": 0.005, "bend": 0.4, "buds": 0.2, "leafRise": -0.5},
+  "foliage": {"leafShape": 0, "leafAspect": 0.5},
+  "surface": {"bark": "#5c7f34", "leaf": "#4d7a30", "petal": "#f6f3ec", "centre": "#f0b81c"}
+}

@@ -1,0 +1,4 @@
+{"version":1,"id":"periwinkle","name":"Periwinkle","kind":"bush","seed":3110,
+"structure":{"height":0.3,"stems":9,"spread":1,"envelope":"spreading","density":0.5,"droop":0.5,"canes":0,"stemRadius":0.0018},
+"foliage":{"leafShape":"elliptic","leafSize":0.05,"leafAspect":0.5,"leavesPerBranch":8,"edge":"smooth","serration":0,"arrangement":"opposite","gloss":0.85,"evergreen":true,"cluster":0.8,"clusterSize":6,"blossom":0.1},
+"surface":{"leaf":"#2c5a2a","bark":"#5a6a3a","petal":"#6a5ad0","leafVariation":0.15}}

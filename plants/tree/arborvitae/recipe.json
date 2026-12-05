@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "id": "arborvitae",
+  "name": "Arborvitae",
+  "kind": "tree",
+  "seed": 2307,
+  "structure": {
+    "height": 3.8,
+    "trunkRadius": 0.1,
+    "flare": 0.2,
+    "wander": 0.05,
+    "bareTrunk": 0,
+    "fork": 0,
+    "shape": 0,
+    "branches": 44,
+    "branchAngle": 40,
+    "angleVary": 8,
+    "branchLength": 0.3,
+    "sideBranches": 14,
+    "sideAngle": 35,
+    "sideLength": 0.55,
+    "levels": 2,
+    "curve": 10,
+    "curveBack": 0,
+    "curveVary": 10,
+    "droop": 0.05,
+    "lightPull": 0.5,
+    "branchDensity": 1.1
+  },
+  "foliage": {
+    "leafShape": "scale",
+    "fold": 0,
+    "petiole": 0,
+    "evergreen": true,
+    "leafSize": 0.28,
+    "leafAspect": 1,
+    "leavesPerBranch": 220,
+    "leafUp": 0.6,
+    "cluster": 0.95,
+    "clusterSize": 9,
+    "tufts": 3,
+    "gloss": 0.6
+  },
+  "surface": {
+    "bark": "#6a4a3a",
+    "leaf": "#3c7a2c",
+    "barkType": "stringy",
+    "barkPack": "stringy",
+    "barkDeep": "#2e2018",
+    "barkAccent": "#8a6a58",
+    "barkScale": 0.2,
+    "leafVariation": 0.15
+  },
+  "motion": {
+    "sway": 0.25
+  }
+}

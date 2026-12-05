@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "meadow",
+  "name": "Meadow grass",
+  "kind": "grass",
+  "seed": 3,
+  "structure": { "patchRadius": 0.6, "density": 5200, "height": 0.38, "heightVary": 0.55, "width": 0.005, "lean": 0.35, "curl": 0.3, "clumping": 0.5, "seedHeads": 14, "dryness": 0.12 },
+  "surface": { "leaf": "#4b7a2e" }
+}

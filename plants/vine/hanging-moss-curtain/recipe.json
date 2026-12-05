@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "hanging-moss-curtain", "name": "Hanging moss curtain", "kind": "vine", "seed": 7,
+  "structure": { "form": "curtain", "width": 2.2, "height": 2.8, "strands": 20, "length": 0.55, "vary": 0.6 },
+  "surface": { "bark": "#7d8169" },
+  "epiphytes": [{ "type": "hanging-moss", "amount": 0.8, "height": 3, "seed": 3, "colour": "#9aa486" }]
+}

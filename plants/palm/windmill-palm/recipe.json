@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "windmill-palm",
+  "name": "Windmill palm",
+  "kind": "palm",
+  "seed": 2501,
+  "structure": {
+    "height": 4.5,
+    "trunkRadius": 0.1,
+    "lean": 0.05,
+    "curve": 0.5,
+    "swell": 0,
+    "rings": 0,
+    "fibre": 1,
+    "frondType": "fan",
+    "fronds": 26,
+    "frondLength": 1.5,
+    "leaflets": 40,
+    "arch": 0.15,
+    "spread": 0.7,
+    "petiole": 0.5,
+    "skirt": 0,
+    "thatch": 0.12
+  },
+  "foliage": {
+    "leafShape": "lanceolate",
+    "leafAspect": 0.22,
+    "fold": 0.35,
+    "edge": "smooth",
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#4a3828",
+    "barkType": "stringy",
+    "barkRough": 0.9,
+    "barkDeep": "#24180f",
+    "barkAccent": "#6e5641",
+    "leaf": "#3f6a32"
+  },
+  "motion": {
+    "sway": 0.3,
+    "stiffness": 0.7,
+    "flutter": 0.3
+  }
+}

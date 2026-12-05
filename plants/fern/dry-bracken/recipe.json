@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "dry-bracken",
+  "name": "Dry bracken",
+  "kind": "fern",
+  "seed": 22,
+  "structure": { "fronds": 40, "frondLength": 1.15, "stipe": 0.4, "arch": 0.5, "pinnaePairs": 12, "pinnaLength": 0.32, "pinnaAngle": 62, "taper": 0.9, "bipinnate": 1, "spread": 0.6, "colony": 0.6, "dead": 0.7, "bladeTilt": 0.6, "pinnaDroop": 0.6 },
+  "foliage": { "leafShape": "lanceolate", "leafAspect": 0.75, "fold": 0.6, "serration": 0.5 },
+  "surface": { "leaf": "#b4743a", "bark": "#7a5030", "leafVariation": 0.8 }
+}

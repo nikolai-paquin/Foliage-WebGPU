@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "burnt-forest",
+  "name": "Burnt forest",
+  "kind": "biome",
+  "about": "A conifer forest after a fire: a stand of charred and snapped snags over grey-black ash, charred logs and stumps, sparse bright regrowth of fireweed, birch and pine seedlings, bracken and morels.",
+  "layers": {
+    "canopy": { "pick": 5, "detail": 0.3, "plants": [
+      {"plant":"burnt-tree","density":4,"scale":[0.6,0.9],"weight":4},
+      {"plant":"snapped-pine","density":3,"scale":[0.5,0.8],"weight":1.5},
+      {"plant":"dead-pine","density":2,"scale":[0.5,0.8],"weight":0.6},
+      {"plant":"ghost-pine","density":1,"scale":[0.5,0.8],"weight":0.3},
+      {"plant":"dead-spruce","density":2,"scale":[0.5,0.8]},
+      {"plant":"snag-stub","density":2.5,"scale":[0.6,1],"weight":3}
+    ]},
+    "understory": { "pick": 2, "detail": 0.2, "plants": [
+      {"plant":"young-birch","density":2,"scale":[0.6,1],"clumps":0.5,"spread":3},
+      {"plant":"young-pine","density":1.5,"scale":[0.5,0.9],"weight":0.6},
+      {"plant":"sapling","density":1.5,"scale":[0.6,1],"weight":0.5}
+    ]},
+    "ground": { "pick": 2, "detail": 0.1, "plants": [
+      {"plant":"bracken","density":6,"scale":[0.7,1.1],"clumps":0.5,"spread":2.5,"weight":1.5},
+      {"plant":"forest-grass","density":12,"scale":[1,1.5],"clumps":0.6,"spread":2,"weight":0.6}
+    ]},
+    "litter": { "pick": 4, "detail": 0.3, "plants": [
+      {"plant":"charred-log","density":2.5,"scale":[1,1.5],"sink":0.04,"weight":3},
+      {"plant":"burnt-stump","density":2.5,"scale":[0.8,1.2],"weight":2},
+      {"plant":"stick-scatter","density":4,"scale":[1,1.7],"weight":1.5},
+      {"plant":"fallen-limb","density":1,"scale":[1,1.4],"sink":0.03},
+      {"plant":"root-plate","density":0.1,"scale":[0.8,1.1],"sink":0.05,"weight":0.4},
+      {"plant":"brush-pile","density":0.1,"scale":[0.8,1.2],"weight":0.3},
+      {"plant":"fallen-pine","density":0.3,"scale":[0.5,0.7],"ring":[0,0.35],"weight":0.6}
+    ]},
+    "accents": { "pick": 1, "plants": [
+      {"plant":"morel","density":4,"scale":[2,3],"clumps":0.6,"spread":0.8}
+    ]}
+  },
+  "ground": {"plant":false,"pack":"soil"},
+  "floor": {"plant":"ash-floor","detail":0.03,"cover":2.8}
+}

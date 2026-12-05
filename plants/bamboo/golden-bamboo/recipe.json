@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "golden-bamboo",
+  "name": "Golden bamboo",
+  "kind": "bamboo",
+  "seed": 52,
+  "structure": {
+    "height": 6,
+    "culms": 34,
+    "radius": 0.022,
+    "arch": 0.8,
+    "nodes": 22,
+    "branchLength": 0.12,
+    "shoots": 8,
+    "branches": 0.8,
+    "grove": 1,
+    "spread": 0.9
+  },
+  "foliage": {
+    "leafSize": 0.28,
+    "leavesPerBranch": 11,
+    "leafShape": "lanceolate",
+    "leafAspect": 0.3,
+    "leafDroop": 0.8,
+    "fold": 0.2,
+    "edge": "smooth",
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#c9a83e",
+    "barkType": "smooth",
+    "barkRough": 0.1,
+    "barkDeep": "#7d6a26",
+    "barkAccent": "#8aa04a",
+    "leaf": "#6a9a34"
+  },
+  "motion": {
+    "sway": 0.6,
+    "stiffness": 0.3,
+    "flutter": 0.7
+  }
+}

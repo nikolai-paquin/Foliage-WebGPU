@@ -1,0 +1,72 @@
+{
+ "version": 1,
+ "id": "lawn",
+ "name": "Lawn",
+ "group": "Fields",
+ "span": 4,
+ "seed": 101,
+ "floor": {
+  "litter": [
+   {
+    "id": "meadow-turf",
+    "share": 1
+   }
+  ],
+  "soil": "#3e3222",
+  "bare": 0.05,
+  "patch": 1.5,
+  "cover": 1,
+  "macro": 0.05,
+  "world": [
+   {
+    "colours": [
+     "#4c5e2a",
+     "#50622c"
+    ],
+    "share": 0.2,
+    "scale": 5,
+    "soft": 1
+   },
+   {
+    "colours": [
+     "#566030",
+     "#5a6432"
+    ],
+    "share": 0.06,
+    "scale": 3,
+    "soft": 1
+   }
+  ]
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "lawn",
+    "share": 1
+   }
+  ],
+  "density": 1
+ },
+ "stood": [
+  {
+   "id": "daisy",
+   "density": 0.8,
+   "clump": 0.7,
+   "where": {
+    "patches": 0.4,
+    "scale": 6
+   }
+  },
+  {
+   "id": "clover",
+   "density": 0.15,
+   "clump": 0.6,
+   "where": {
+    "patches": 0.3,
+    "scale": 8
+   },
+   "far": "none"
+  }
+ ],
+ "sky": "#c4d4e2"
+}

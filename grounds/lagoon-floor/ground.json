@@ -1,0 +1,182 @@
+{
+ "version": 1,
+ "id": "lagoon-floor",
+ "name": "Lagoon floor",
+ "group": "Under water",
+ "span": 6,
+ "seed": 222,
+ "sky": "#40a0b0",
+ "deep": 10,
+ "floor": {
+  "litter": [],
+  "soil": "#d6cca8",
+  "bare": 0.7,
+  "patch": 1.5,
+  "macro": 0.12,
+  "relief": {
+   "ripples": {
+    "length": 0.14,
+    "height": 0.006,
+    "angle": 50,
+    "wander": 0.7
+   },
+   "bumps": 0.02,
+   "bumpScale": 1
+  },
+  "paint": [
+   {
+    "colours": [
+     "#efe6d2",
+     "#c8b8a0"
+    ],
+    "share": 0.08,
+    "scale": 1.5,
+    "dot": 0.01
+   }
+  ],
+  "world": [
+   {
+    "colours": [
+     "#8a9060",
+     "#929868"
+    ],
+    "share": 0.2,
+    "scale": 6,
+    "soft": 0.8,
+    "flat": 0.4
+   },
+   {
+    "colours": [
+     "#dcd2b2",
+     "#e2d8b8"
+    ],
+    "share": 0.15,
+    "scale": 8,
+    "soft": 1
+   },
+   {
+    "colours": [
+     "#566a30",
+     "#5e7234"
+    ],
+    "share": 0.15,
+    "scale": 2.5,
+    "soft": 0.6,
+    "flat": 0.5
+   }
+  ]
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "turtle-grass",
+    "share": 0.7
+   },
+   {
+    "id": "eelgrass",
+    "share": 0.3
+   }
+  ],
+  "density": 0.8,
+  "radius": 45,
+  "amount": 0.5,
+  "patchiness": 0.85,
+  "scale": 6
+ },
+ "stood": [
+  {
+   "id": "turtle-grass-bed",
+   "density": 0.01,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.4,
+    "scale": 12
+   },
+   "reach": 30
+  },
+  {
+   "id": "giant-clam",
+   "density": 0.003,
+   "size": [
+    0.7,
+    1
+   ],
+   "clump": 0.5,
+   "where": {
+    "patches": 0.2,
+    "scale": 14
+   },
+   "reach": 25
+  },
+  {
+   "id": "mushroom-coral",
+   "density": 0.01,
+   "size": [
+    0.7,
+    1.1
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.2,
+    "scale": 10
+   },
+   "reach": 20
+  },
+  {
+   "id": "finger-coral",
+   "density": 0.004,
+   "size": [
+    0.6,
+    1
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.2,
+    "scale": 14
+   },
+   "reach": 30
+  },
+  {
+   "id": "starfish",
+   "density": 0.008,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.3,
+   "reach": 15
+  },
+  {
+   "id": "sea-urchin",
+   "density": 0.004,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.2,
+    "scale": 8
+   },
+   "reach": 15
+  },
+  {
+   "id": "shell-scatter",
+   "density": 0.04,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.4,
+   "where": {
+    "patches": 0.3,
+    "scale": 8
+   },
+   "reach": 15
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+{"version":1,"id":"creeping-thyme","name":"Creeping thyme","kind":"bush","seed":3109,
+"structure":{"height":0.1,"stems":14,"spread":1,"envelope":"spreading","density":0.8,"droop":0.3,"stemRadius":0.0012},
+"foliage":{"leafShape":"elliptic","leafSize":0.012,"leavesPerBranch":10,"edge":"smooth","fold":0,"petiole":0,"evergreen":true,"cluster":0.5,"clusterSize":8,"panicles":90,"panicleLength":0.02,"panicleWidth":0.5,"panicleFlowers":8,"panicleShape":"dome","peduncle":0.01,"floretSize":0.5},
+"surface":{"leaf":"#3a6a30","bark":"#6a5a3a","petal":"#c868b8","leafVariation":0.2}}

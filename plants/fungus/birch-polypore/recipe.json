@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "birch-polypore",
+  "name": "Birch polypore",
+  "kind": "fungus",
+  "seed": 2507,
+  "structure": {
+    "form": "bracket",
+    "count": 2,
+    "capSize": 0.075,
+    "capDepth": 0.95,
+    "host": 0.09,
+    "ageVary": 0.4,
+    "rounded": 1,
+    "gills": 0
+  },
+  "surface": {
+    "cap": "#b08a62",
+    "stem": "#f0ebe2",
+    "gill": "#f4f1ea",
+    "wood": "#cdb58f",
+    "barkType": "papery",
+    "bark": "#e6e2d8",
+    "barkDeep": "#1c1a18",
+    "barkAccent": "#cdbba8",
+    "barkRough": 0.25,
+    "barkPack": "none",
+    "barkScale": 0.35
+  }
+}

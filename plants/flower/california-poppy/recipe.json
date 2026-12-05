@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "california-poppy",
+  "name": "California poppy",
+  "kind": "flower",
+  "seed": 2205,
+  "structure": {
+    "stems": 10,
+    "stemHeight": 0.25,
+    "stemRadius": 0.0016,
+    "bend": 0.4,
+    "spacing": 0.04,
+    "headType": "cup",
+    "petalCount": 4,
+    "petalLength": 0.03,
+    "petalWidth": 0.045,
+    "petalCurl": 0.7,
+    "headSize": 0.005,
+    "stamens": 20,
+    "buds": 0.3,
+    "basalLeaves": 5,
+    "leafRise": -0.3,
+    "leafScale": 0.6,
+    "stemLeaves": 3,
+    "leafTaper": 0.5,
+    "leafDivide": 4
+  },
+  "foliage": {
+    "leafShape": "pinnate",
+    "leafAspect": 0.3,
+    "leafSize": 0.08,
+    "petiole": 0.2,
+    "leafUp": 0.5
+  },
+  "surface": {
+    "bark": "#7a9a90",
+    "leaf": "#7e9c98",
+    "petal": "#f07a10",
+    "centre": "#f0a820"
+  }
+}

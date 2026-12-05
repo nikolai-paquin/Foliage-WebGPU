@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "boulder-field",
+  "name": "Boulder field",
+  "kind": "rock",
+  "seed": 312,
+  "structure": {
+    "form": "heap",
+    "count": 7,
+    "size": 2.4,
+    "spread": 2.6,
+    "sizeVary": 0.75,
+    "height": 0.7,
+    "elongation": 1.2,
+    "roughness": 0.5,
+    "smoothing": 0.15,
+    "facets": 4,
+    "cutDepth": 0.3,
+    "sink": 0.15,
+    "subdiv": 2,
+    "tintVary": 0.6,
+    "wear": 0.25
+  },
+  "surface": {
+    "barkPack": "granite",
+    "rock": "#9a978e",
+    "lichen": 0.3
+  }
+}

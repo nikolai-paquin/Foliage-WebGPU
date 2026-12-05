@@ -1,0 +1,126 @@
+{
+ "version": 1,
+ "id": "heath",
+ "name": "Heath",
+ "group": "Open land",
+ "span": 5,
+ "seed": 106,
+ "floor": {
+  "litter": [
+   {
+    "id": "heath-floor",
+    "share": 0.7
+   },
+   {
+    "id": "lichen-mat",
+    "share": 0.15
+   },
+   {
+    "id": "dry-turf",
+    "share": 0.15
+   }
+  ],
+  "soil": "#3a2e24",
+  "bare": 0.1,
+  "patch": 1.5,
+  "macro": 0.15,
+  "world": [
+   {
+    "colours": [
+     "#2e2620",
+     "#352b22"
+    ],
+    "share": 0.12,
+    "scale": 3,
+    "soft": 0.6,
+    "flat": 0.3
+   },
+   {
+    "colours": [
+     "#8a7a58",
+     "#7a6c4c"
+    ],
+    "share": 0.05,
+    "scale": 2,
+    "soft": 0.6
+   },
+   {
+    "colours": [
+     "#3e3430",
+     "#463a36"
+    ],
+    "share": 0.2,
+    "scale": 7,
+    "soft": 1
+   }
+  ],
+  "stones": {
+   "share": 0.02,
+   "colours": [
+    "#8a8478",
+    "#a09a8c",
+    "#6e6a60"
+   ],
+   "size": [
+    0.02,
+    0.09
+   ]
+  }
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "dry-tuft",
+    "share": 0.6
+   },
+   {
+    "id": "sedge",
+    "share": 0.4
+   }
+  ],
+  "density": 0.5,
+  "amount": 0.3,
+  "patchiness": 0.8,
+  "scale": 4
+ },
+ "stood": [
+  {
+   "id": "heather",
+   "density": 0.7,
+   "size": [
+    0.8,
+    1.5
+   ],
+   "clump": 0.6,
+   "reach": 14,
+   "where": {
+    "patches": 0.5,
+    "scale": 7
+   }
+  },
+  {
+   "id": "gorse",
+   "density": 0.006,
+   "size": [
+    0.5,
+    0.9
+   ],
+   "clump": 0.8,
+   "reach": 30,
+   "where": {
+    "patches": 0.25,
+    "scale": 18
+   }
+  },
+  {
+   "id": "bracken",
+   "density": 0.04,
+   "clump": 0.8,
+   "where": {
+    "patches": 0.2,
+    "scale": 15
+   }
+  }
+ ],
+ "sky": "#c4ccd4"
+}

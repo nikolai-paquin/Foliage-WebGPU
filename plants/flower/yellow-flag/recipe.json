@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "yellow-flag",
+  "name": "Yellow flag iris",
+  "kind": "flower",
+  "seed": 2304,
+  "structure": {
+    "stems": 7,
+    "stemHeight": 1.05,
+    "stemRadius": 0.005,
+    "bend": 0.12,
+    "spacing": 0.07,
+    "headType": "cup",
+    "petalCount": 6,
+    "petalLength": 0.075,
+    "petalWidth": 0.04,
+    "petalCurl": 1.3,
+    "headSize": 0.006,
+    "blotch": 0.25,
+    "falls": 1,
+    "branches": 1,
+    "buds": 0.3,
+    "basalLeaves": 10,
+    "leafScale": 1.6
+  },
+  "foliage": {
+    "leafShape": "linear",
+    "leafAspect": 0.2,
+    "serration": 0,
+    "edge": "smooth"
+  },
+  "surface": {
+    "bark": "#567a4a",
+    "leaf": "#4e7a46",
+    "petal": "#f2d018",
+    "centre": "#8a5a12"
+  }
+}

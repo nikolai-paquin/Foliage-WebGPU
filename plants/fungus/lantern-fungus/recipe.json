@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "lantern-fungus",
+  "name": "Lantern fungus",
+  "kind": "fungus",
+  "seed": 404,
+  "structure": {
+    "capSize": 0.09,
+    "capShape": "globe",
+    "capDepth": 1,
+    "stemHeight": 0.9,
+    "stemWidth": 0.12,
+    "bulb": 0.4,
+    "gills": 0,
+    "hymenium": "smooth",
+    "count": 6,
+    "spread": 0.35,
+    "lean": 14,
+    "ageVary": 0.6,
+    "irregular": 0.15,
+    "stemSurface": "smooth"
+  },
+  "surface": {
+    "cap": "#e7c86a",
+    "stem": "#6f7a4a",
+    "gill": "#b8a050",
+    "glow": 0.9,
+    "glowColour": "#ffd36b",
+    "glowOn": "cap"
+  }
+}

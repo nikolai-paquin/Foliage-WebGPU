@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "id": "blewit",
+  "name": "Wood blewit",
+  "kind": "fungus",
+  "seed": 2208,
+  "structure": {
+    "capSize": 0.05,
+    "capShape": "convex",
+    "capDepth": 0.5,
+    "stemHeight": 0.06,
+    "stemWidth": 0.34,
+    "bulb": 0.1,
+    "gills": 10,
+    "count": 3,
+    "spread": 0.09,
+    "lean": 5,
+    "ageVary": 0.3,
+    "irregular": 0.3
+  },
+  "surface": {
+    "cap": "#b8a2b4",
+    "stem": "#9070b0",
+    "gill": "#b494c8"
+  }
+}

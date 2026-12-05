@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "hosta",
+  "name": "Hosta",
+  "kind": "flower",
+  "seed": 2204,
+  "structure": {
+    "stems": 4,
+    "stemHeight": 0.7,
+    "stemRadius": 0.003,
+    "bend": 0.15,
+    "spacing": 0.06,
+    "headType": "bell",
+    "spire": 0.5,
+    "flowers": 12,
+    "petalCount": 6,
+    "petalLength": 0.04,
+    "petalWidth": 0.012,
+    "petalCurl": 0.5,
+    "headSize": 0.006,
+    "tube": 0.4,
+    "tubeFlare": 0.5,
+    "buds": 0.3,
+    "basalLeaves": 8,
+    "leafScale": 1.8,
+    "leafRise": -0.25
+  },
+  "foliage": {
+    "leafShape": "elliptic",
+    "leafAspect": 0.72,
+    "serration": 0,
+    "edge": "smooth"
+  },
+  "surface": {
+    "bark": "#7a9a80",
+    "leaf": "#4e7a6a",
+    "petal": "#b098e0",
+    "centre": "#f0ecf8"
+  }
+}

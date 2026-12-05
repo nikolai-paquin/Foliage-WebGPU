@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "hens-and-chicks",
+  "name": "Hens and chicks",
+  "kind": "succulent",
+  "seed": 207,
+  "structure": {
+    "form": "rosette",
+    "height": 0.065,
+    "stems": 7,
+    "leaves": 28,
+    "leafWidth": 0.38,
+    "leafThick": 0.8,
+    "taper": 1,
+    "spread": 0.35,
+    "incurve": 0.6,
+    "spines": 0,
+    "edge": 0.3
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafAspect": 0.3
+  },
+  "surface": {
+    "bark": "#7a8a6a",
+    "barkType": "smooth",
+    "barkRough": 0.1,
+    "barkDeep": "#4a5a3e",
+    "barkAccent": "#b02020",
+    "leaf": "#5e8a58"
+  },
+  "motion": {
+    "sway": 0,
+    "flutter": 0,
+    "stiffness": 1
+  }
+}

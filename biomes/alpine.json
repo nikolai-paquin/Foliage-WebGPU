@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "alpine",
+  "name": "Alpine",
+  "kind": "biome",
+  "about": "Above the tree line in the Alps: short tough turf with stones showing through, cushion plants, drifts of gentian, edelweiss and thrift, lichen-crusted boulders, dwarf mountain pine and alpenrose at the edge.",
+  "layers": {
+    "understory": { "pick": 2, "detail": 0.2, "plants": [
+      {"plant":"mugo-pine","density":1,"scale":[0.7,1.1],"ring":[0.7,1],"weight":3},
+      {"plant":"rhododendron","density":0.6,"scale":[0.5,0.8],"ring":[0.6,1],"detail":0.1}
+    ]},
+    "ground": { "pick": 4, "detail": 0.1, "plants": [
+      {"plant":"gentian","density":18,"scale":[1.5,2],"clumps":1.2,"spread":3,"detail":0.2,"weight":3},
+      {"plant":"edelweiss","density":10,"scale":[1.5,2],"clumps":1,"spread":2.5,"weight":3},
+      {"plant":"thrift","density":8,"scale":[1.3,1.8],"clumps":1,"spread":3,"weight":3},
+      {"plant":"blue-fescue","density":12,"scale":[0.8,1.2],"weight":2},
+      {"plant":"crocus","density":10,"scale":[1.4,1.8],"clumps":0.8,"spread":3}
+    ]},
+    "litter": { "pick": 2, "detail": 0.2, "plants": [
+      {"plant":"cushion-plant","density":8,"scale":[1,1.6],"clumps":1.5,"spread":3},
+      {"plant":"lichen-mat","density":3,"scale":[0.8,1.2],"detail":0.1}
+    ]},
+    "accents": { "pick": 3, "plants": [
+      {"plant":"lichen-boulder","density":2.5,"scale":[0.5,1.3],"sink":0.15},
+      {"plant":"rock-pile","density":0.4,"scale":[0.8,1.2]},
+      {"plant":"slate-stack","density":0.15,"scale":[0.8,1.2]},
+      {"plant":"boulder-field","density":0.03,"scale":[0.8,1.2],"weight":0.5}
+    ]}
+  },
+  "ground": {"plant":false,"pack":"rocky"},
+  "floor": {"plant":"alpine-turf","detail":0.05,"cover":1.5}
+}

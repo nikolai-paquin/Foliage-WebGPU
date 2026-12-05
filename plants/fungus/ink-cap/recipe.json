@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "ink-cap",
+  "name": "Ink cap",
+  "kind": "fungus",
+  "seed": 2,
+  "structure": {
+    "capShape": "cylinder",
+    "capSize": 0.02,
+    "capDepth": 1,
+    "stemHeight": 0.035,
+    "stemWidth": 0.3,
+    "count": 2,
+    "spread": 0.04,
+    "ageVary": 0.6,
+    "irregular": 0.3,
+    "gills": 12,
+    "scales": 0.8,
+    "scaleSize": 0.26,
+    "scaleCurl": 1,
+    "scaleZone": 0.3,
+    "crown": 0.25,
+    "ageing": 0.35,
+    "hymenium": "ridges"
+  },
+  "surface": {
+    "cap": "#ebe6dc",
+    "spot": "#cbbba2",
+    "crown": "#8a6a48",
+    "aged": "#2a2420",
+    "stem": "#ece6dc",
+    "gill": "#6a5a56"
+  }
+}

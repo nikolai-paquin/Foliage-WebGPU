@@ -1,0 +1,7 @@
+{
+  "version": 1, "id": "hornwort", "name": "Hornwort", "kind": "aquatic", "seed": 72,
+  "structure": {"form": "weed", "variant": "milfoil", "height": 0.6, "stems": 8, "radius": 0.0015, "blades": 6, "bladeLength": 0.05, "current": 0.15, "spread": 0.12},
+  "foliage": {"leafShape": "fir", "leafAspect": 0.9},
+  "surface": {"bark": "#3a4a1e", "leaf": "#2e5a1e", "leafVariation": 0.3},
+  "motion": {"stiffness": 0.15, "sway": 0.85, "flutter": 0.12}
+}

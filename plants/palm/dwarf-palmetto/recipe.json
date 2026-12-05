@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "dwarf-palmetto",
+  "name": "Dwarf palmetto",
+  "kind": "palm",
+  "seed": 2102,
+  "structure": {
+    "height": 0,
+    "frondType": "fan",
+    "fronds": 18,
+    "frondLength": 1.3,
+    "leaflets": 80,
+    "arch": 0.1,
+    "spread": 0.6,
+    "petiole": 0.5
+  },
+  "foliage": {
+    "leafShape": "lanceolate",
+    "leafAspect": 0.18,
+    "fold": 0.5,
+    "edge": "smooth",
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#6e6a50",
+    "barkDeep": "#3a3628",
+    "leaf": "#5a7e72"
+  },
+  "motion": {
+    "sway": 0.15,
+    "stiffness": 0.8,
+    "flutter": 0.25
+  }
+}

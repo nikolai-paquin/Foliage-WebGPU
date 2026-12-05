@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "pansy",
+  "name": "Pansy",
+  "kind": "flower",
+  "seed": 1902,
+  "structure": {"stems": 9, "stemHeight": 0.12, "stemRadius": 0.0015, "bend": 0.3, "spacing": 0.025, "headType": "cup", "petalCount": 5, "petalLength": 0.025, "petalWidth": 0.03, "petalCurl": 1.8, "headSize": 0.003, "blotch": 0.4, "nod": 70, "buds": 0.15, "basalLeaves": 3, "leafRise": -0.3, "leafScale": 1.2, "stemLeaves": 2, "leafTaper": 0.3},
+  "foliage": {"leafShape": "ovate", "leafAspect": 0.6, "serration": 0.4, "edge": "wavy", "leafSize": 0.04, "petiole": 0.3},
+  "surface": {"bark": "#5a7a3a", "leaf": "#3e6a30", "petal": "#f0c820", "centre": "#2a0e3a"}
+}

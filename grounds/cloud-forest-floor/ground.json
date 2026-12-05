@@ -1,0 +1,186 @@
+{
+ "version": 1,
+ "id": "cloud-forest-floor",
+ "name": "Cloud forest floor",
+ "group": "Woods",
+ "span": 6,
+ "seed": 231,
+ "sky": "#b8c4c0",
+ "floor": {
+  "litter": [
+   {
+    "id": "moss-carpet",
+    "share": 0.45
+   },
+   {
+    "id": "green-litter",
+    "share": 0.25
+   },
+   {
+    "id": "old-leaf-litter",
+    "share": 0.3
+   }
+  ],
+  "soil": "#22201a",
+  "bare": 0,
+  "patch": 1.4,
+  "macro": 0.12,
+  "relief": {
+   "bumps": 0.03,
+   "bumpScale": 0.3
+  },
+  "world": [
+   {
+    "colours": [
+     "#2e4a1c",
+     "#34521e"
+    ],
+    "share": 0.25,
+    "scale": 6,
+    "soft": 0.9,
+    "flat": 0.4
+   },
+   {
+    "colours": [
+     "#3a3020",
+     "#40361e"
+    ],
+    "share": 0.12,
+    "scale": 4,
+    "soft": 0.8
+   }
+  ]
+ },
+ "stood": [
+  {
+   "id": "moss-clump",
+   "density": 0.4,
+   "size": [
+    0.9,
+    1.6
+   ],
+   "clump": 0.85,
+   "where": {
+    "patches": 0.3,
+    "scale": 6
+   },
+   "reach": 10
+  },
+  {
+   "id": "birds-nest-fern",
+   "density": 0.06,
+   "size": [
+    0.8,
+    1.3
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.3,
+    "scale": 10
+   },
+   "reach": 30
+  },
+  {
+   "id": "bromeliad",
+   "density": 0.04,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.3,
+    "scale": 8
+   },
+   "reach": 20
+  },
+  {
+   "id": "orchid",
+   "density": 0.02,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.2,
+    "scale": 8
+   },
+   "reach": 15
+  },
+  {
+   "id": "holly-fern",
+   "density": 0.12,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.6,
+    "scale": 10
+   },
+   "reach": 25
+  },
+  {
+   "id": "maidenhair",
+   "density": 0.08,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.3,
+    "scale": 8
+   },
+   "reach": 18
+  },
+  {
+   "id": "mossy-log",
+   "density": 0.006,
+   "size": [
+    0.7,
+    1.1
+   ],
+   "reach": 40
+  },
+  {
+   "id": "mossy-stump",
+   "density": 0.003,
+   "size": [
+    0.8,
+    1.1
+   ],
+   "reach": 35
+  },
+  {
+   "id": "lady-fern",
+   "density": 0.12,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.6,
+    "scale": 10
+   },
+   "reach": 25
+  }
+ ],
+ "trees": [
+  {
+   "id": "mossy-oak",
+   "density": 35
+  },
+  {
+   "id": "tree-fern",
+   "density": 50
+  },
+  {
+   "id": "jungle-tree",
+   "density": 10
+  }
+ ]
+}

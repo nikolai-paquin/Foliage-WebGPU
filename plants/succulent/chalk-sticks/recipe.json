@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "chalk-sticks",
+  "name": "Blue chalk sticks",
+  "kind": "succulent",
+  "seed": 8,
+  "structure": {
+    "form": "rosette",
+    "height": 0.07,
+    "stems": 12,
+    "leaves": 11,
+    "leafWidth": 0.12,
+    "leafThick": 1,
+    "spread": 0.3,
+    "incurve": 0.5,
+    "finger": 1,
+    "spines": 0
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafAspect": 0.3
+  },
+  "surface": {
+    "bark": "#6f9cb6",
+    "barkType": "smooth",
+    "barkDeep": "#5c8090",
+    "barkAccent": "#8cb2c2",
+    "leaf": "#8cb2c2"
+  },
+  "motion": {
+    "sway": 0,
+    "flutter": 0,
+    "stiffness": 1
+  }
+}

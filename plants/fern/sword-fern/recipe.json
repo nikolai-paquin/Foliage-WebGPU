@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "sword-fern",
+  "name": "Sword fern",
+  "kind": "fern",
+  "seed": 2,
+  "structure": { "fronds": 20, "frondLength": 0.8, "arch": 0.4, "pinnaePairs": 28, "pinnaLength": 0.12, "pinnaAngle": 75, "taper": 0.85, "bipinnate": 0, "unfurl": 1, "spread": 0.5, "pinnaDroop": 0.12 },
+  "foliage": { "leafShape": 1, "leafAspect": 0.75, "fold": 0.3, "serration": 0.3 },
+  "surface": { "leaf": "#2f5a26", "bark": "#4a5a2a" }
+}

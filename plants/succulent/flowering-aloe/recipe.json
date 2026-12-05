@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "flowering-aloe",
+  "name": "Flowering aloe",
+  "kind": "succulent",
+  "seed": 19,
+  "structure": {
+    "form": "rosette",
+    "height": 0.45,
+    "stems": 2,
+    "leaves": 24,
+    "leafWidth": 0.16,
+    "leafThick": 0.6,
+    "spread": 0.45,
+    "spines": 0.8,
+    "spineLength": 0.008,
+    "stalk": 2.4,
+    "mast": 4,
+    "spire": 1,
+    "flowers": 18
+  },
+  "surface": {
+    "bark": "#6e8a52",
+    "barkType": "smooth",
+    "barkRough": 0.05,
+    "barkDeep": "#4a6436",
+    "barkAccent": "#6e8a52",
+    "leaf": "#e8d8a8",
+    "petal": "#e8461e",
+    "centre": "#e8a030"
+  },
+  "motion": { "sway": 0, "flutter": 0, "stiffness": 1 }
+}

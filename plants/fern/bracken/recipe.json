@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "bracken",
+  "name": "Bracken",
+  "kind": "fern",
+  "seed": 21,
+  "structure": {
+    "fronds": 18,
+    "frondLength": 1.45,
+    "stipe": 0.52,
+    "arch": 0.12,
+    "pinnaePairs": 11,
+    "pinnaLength": 0.38,
+    "pinnaAngle": 66,
+    "taper": 0.9,
+    "bipinnate": 1,
+    "seasonal": true,
+    "spread": 0.3,
+    "colony": 0.45,
+    "bladeTilt": 0.2,
+    "pinnaDroop": 1
+  },
+  "foliage": {
+    "leafShape": "lanceolate",
+    "leafAspect": 0.9,
+    "fold": 0.3,
+    "serration": 0.3,
+    "underside": "#4a7030"
+  },
+  "surface": {
+    "leaf": "#30581e",
+    "bark": "#6a6a34"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "allium",
+  "name": "Allium",
+  "kind": "flower",
+  "seed": 2705,
+  "structure": {
+    "stems": 7,
+    "stemHeight": 0.85,
+    "headType": "umbel",
+    "petalCount": 6,
+    "petalLength": 0.013,
+    "petalWidth": 0.003,
+    "petalCurl": 0,
+    "headSize": 0.05,
+    "basalLeaves": 3,
+    "flowers": 60,
+    "spire": 1,
+    "leafScale": 0.45,
+    "stemRadius": 0.004,
+    "bend": 0.15,
+    "leafRise": -0.4
+  },
+  "foliage": {
+    "leafShape": "linear",
+    "leafAspect": 0.3,
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#6a8a50",
+    "leaf": "#5a8a5a",
+    "petal": "#9050c8",
+    "centre": "#7a3aa8"
+  }
+}

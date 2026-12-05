@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "winter",
+  "name": "Winter",
+  "kind": "scene",
+  "seed": 111,
+  "radius": 9,
+  "season": 1,
+  "items": [
+    {"plant":"oak-winter","count":1,"minScale":1.2,"variants":1,"at":[-0.15,-0.1],"detail":0.5},
+    {"plant":"birch","count":3,"minScale":0.5,"maxScale":0.7,"variants":1,"ring":[0.5,0.95],"arc":[-30,120],"detail":0.3},
+    {"plant":"beech","count":2,"minScale":0.9,"maxScale":1.1,"variants":1,"ring":[0.55,0.95],"arc":[150,280],"detail":0.3},
+    {"plant":"conifer","count":3,"minScale":0.3,"maxScale":0.45,"variants":1,"ring":[0.55,0.95],"arc":[-100,-20],"clumps":1,"spread":2,"detail":0.25},
+    {"plant":"dead-snag","count":1,"minScale":0.8,"variants":1,"at":[0.35,0.4],"detail":0.35},
+    {"plant":"dry-tuft","count":34,"minScale":2,"maxScale":3,"variants":1,"ring":[0.1,0.9],"clumps":5,"spread":1.4,"detail":0.25},
+    {"plant":{"from":"leaf-scatter","structure":{"radius":6,"leaves":5000,"brown":0.9,"clumping":0.85}},"count":1,"variants":1,"at":[-0.1,-0.1],"detail":0.35},
+    {"plant":"stump","count":2,"ring":[0.2,0.8],"variants":1,"detail":0.5},
+    {"plant":"boulder","count":2,"minScale":0.55,"maxScale":0.85,"ring":[0.3,0.95],"sink":0.1,"tilt":10,"variants":1,"detail":0.4},
+    {"plant":"log-pile","count":1,"ring":[0.4,0.7],"variants":1,"detail":0.5}
+  ],
+  "ground": { "pack": "snow","plant":"dry-tuft","detail":0.1,"spacing":1.1}
+}

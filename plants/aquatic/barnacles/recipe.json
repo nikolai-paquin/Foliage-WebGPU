@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "barnacles", "name": "Acorn barnacles", "kind": "aquatic", "seed": 29,
+  "structure": {"form": "shells", "variant": "barnacle", "spread": 0.16, "blades": 200, "bladeLength": 0.016, "polyp": 0.0012, "tips": 0.6},
+  "surface": {"bark": "#8a8070", "barkRough": 0.9, "barkAccent": "#5a6a3a", "barkDeep": "#2e2a22"},
+  "motion": {"stiffness": 1, "sway": 0, "flutter": 0}
+}

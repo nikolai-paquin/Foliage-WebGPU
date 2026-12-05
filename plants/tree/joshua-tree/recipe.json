@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "id": "joshua-tree",
+  "name": "Joshua tree",
+  "kind": "tree",
+  "seed": 808,
+  "structure": {
+    "height": 3.2,
+    "trunkRadius": 0.26,
+    "flare": 0.3,
+    "surfaceRoots": 0.3,
+    "wander": 0.4,
+    "bareTrunk": 0.45,
+    "fork": 0.6,
+    "shape": 3,
+    "branches": 6,
+    "branchAngle": 56,
+    "angleVary": 10,
+    "branchLength": 0.46,
+    "levels": 2,
+    "curve": 12,
+    "curveBack": 0,
+    "curveVary": 40,
+    "droop": 0,
+    "lightPull": 0.45,
+    "thinning": 0.3,
+    "taper": 0.5,
+    "sideBranches": 2,
+    "sideAngle": 35,
+    "sideLength": 0.45
+  },
+  "foliage": {
+    "leafShape": "linear",
+    "leafSize": 0.4,
+    "leafAspect": 0.2,
+    "edge": "serrate",
+    "serration": 0.2,
+    "leavesPerBranch": 1,
+    "rosette": 74,
+    "leafDroop": 0,
+    "fold": 0.3,
+    "evergreen": true,
+    "deadLeaves": 0.7
+  },
+  "surface": {
+    "bark": "#6e5e48",
+    "barkType": "stringy",
+    "barkPack": "stringy",
+    "barkDeep": "#3a3024",
+    "barkAccent": "#9a8a6e",
+    "leaf": "#526838"
+  }
+}

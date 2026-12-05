@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "fountain-grass",
+  "name": "Fountain grass",
+  "kind": "grass",
+  "seed": 115,
+  "structure": { "patchRadius": 0.45, "density": 3000, "height": 0.6, "heightVary": 0.3, "width": 0.005, "lean": 0.7, "curl": 0.8, "clumping": 0.95, "seedHeads": 40, "spike": 0.6, "spikeletSize": 1.6, "dryness": 0.1, "plume": 0.7, "head": "feathery" },
+  "surface": { "leaf": "#5c7c40", "straw": "#c4a49a" }
+}

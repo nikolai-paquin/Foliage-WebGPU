@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": "pampas",
+  "name": "Pampas grass",
+  "kind": "grass",
+  "seed": 13,
+  "structure": {
+    "patchRadius": 0.6,
+    "density": 2500,
+    "height": 1.1,
+    "heightVary": 0.3,
+    "width": 0.008,
+    "lean": 0.6,
+    "curl": 0.7,
+    "clumping": 0.9,
+    "seedHeads": 24,
+    "spike": 0.6,
+    "spikeletSize": 5,
+    "dryness": 0.15,
+    "head": "feathery",
+    "plume": 0.45
+  },
+  "surface": {
+    "leaf": "#6e8a5a",
+    "straw": "#c4b48c"
+  }
+}

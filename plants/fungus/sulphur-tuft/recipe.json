@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "sulphur-tuft",
+  "name": "Sulphur tuft",
+  "kind": "fungus",
+  "seed": 2206,
+  "structure": {
+    "habit": "tuft",
+    "count": 20,
+    "capSize": 0.02,
+    "capDepth": 0.35,
+    "capShape": "convex",
+    "stemHeight": 0.08,
+    "stemWidth": 0.18,
+    "lean": 45,
+    "ageVary": 0.5,
+    "irregular": 0.3,
+    "crown": 0.65,
+    "ring": 0,
+    "gills": 8
+  },
+  "surface": {
+    "cap": "#e4c82c",
+    "crown": "#c8742a",
+    "stem": "#d8c050",
+    "gill": "#9a9a38",
+    "spot": "#8a5a20"
+  }
+}

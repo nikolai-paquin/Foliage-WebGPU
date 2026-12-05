@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foliage element: the add-on chunk</title>
+<style>body { margin: 0; background: #08090a; } foliage-plant { display: inline-block; width: 300px; height: 300px; }</style>
+</head>
+<body>
+<!-- The add-on chunk, loaded on demand: a tree (a base kind) and, with `?addon` in the address, a toadstool (an add-on kind).
+     The gate loads the page both ways and watches the network: without `?addon` the chunk must never be requested, with it exactly once. -->
+<script type="module">
+  import '@foliage/element/define';
+  const recipes = [{ kind: 'tree', name: 'Oak', seed: 3, structure: { height: 4, trunkRadius: 0.16, branches: 14 } }];
+  if (new URLSearchParams(location.search).has('addon')) recipes.push({ kind: 'fungus', name: 'Toadstool', seed: 3 });
+  for (const r of recipes) {
+    const e = document.createElement('foliage-plant');
+    e.setAttribute('recipe', JSON.stringify(r));
+    e.setAttribute('wind', '0');
+    document.body.append(e);
+  }
+</script>
+</body>
+</html>

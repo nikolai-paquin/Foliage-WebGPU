@@ -1,0 +1,1050 @@
+[
+  {
+    "path": "assets/bark/furrowed/color-512.jpg",
+    "source": "https://polyhaven.com/a/bark_brown_02",
+    "asset": "bark_brown_02",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/bark-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); its knots covered by bark from the same column"
+  },
+  {
+    "path": "assets/bark/furrowed/color.webp",
+    "source": "https://polyhaven.com/a/bark_brown_02",
+    "asset": "bark_brown_02",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/bark-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); its knots covered by bark from the same column"
+  },
+  {
+    "path": "assets/bark/furrowed/data.jpg",
+    "source": "https://polyhaven.com/a/bark_brown_02",
+    "asset": "bark_brown_02",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/bark-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); its knots covered by bark from the same column"
+  },
+  {
+    "path": "assets/bark/furrowed/normal.jpg",
+    "source": "https://polyhaven.com/a/bark_brown_02",
+    "asset": "bark_brown_02",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/bark-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); its knots covered by bark from the same column"
+  },
+  {
+    "path": "assets/bark/furrowed/orm-512.jpg",
+    "source": "https://polyhaven.com/a/bark_brown_02",
+    "asset": "bark_brown_02",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/bark-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); its knots covered by bark from the same column"
+  },
+  {
+    "path": "assets/bark/plated/color-512.jpg",
+    "source": "https://polyhaven.com/a/pine_bark",
+    "asset": "pine_bark",
+    "site": "Poly Haven",
+    "author": "Dimitrios Savva",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/bark-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); height terraced"
+  },
+  {
+    "path": "assets/bark/plated/color.webp",
+    "source": "https://polyhaven.com/a/pine_bark",
+    "asset": "pine_bark",
+    "site": "Poly Haven",
+    "author": "Dimitrios Savva",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/bark-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); height terraced"
+  },
+  {
+    "path": "assets/bark/plated/data.jpg",
+    "source": "https://polyhaven.com/a/pine_bark",
+    "asset": "pine_bark",
+    "site": "Poly Haven",
+    "author": "Dimitrios Savva",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/bark-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); height terraced"
+  },
+  {
+    "path": "assets/bark/plated/normal.jpg",
+    "source": "https://polyhaven.com/a/pine_bark",
+    "asset": "pine_bark",
+    "site": "Poly Haven",
+    "author": "Dimitrios Savva",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/bark-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); height terraced"
+  },
+  {
+    "path": "assets/bark/plated/orm-512.jpg",
+    "source": "https://polyhaven.com/a/pine_bark",
+    "asset": "pine_bark",
+    "site": "Poly Haven",
+    "author": "Dimitrios Savva",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/bark-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); height terraced"
+  },
+  {
+    "path": "assets/bark/stringy/color-512.jpg",
+    "source": "https://polyhaven.com/a/bark_willow_02",
+    "asset": "bark_willow_02",
+    "site": "Poly Haven",
+    "author": "Charlotte Baglioni",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/bark-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO)"
+  },
+  {
+    "path": "assets/bark/stringy/color.webp",
+    "source": "https://polyhaven.com/a/bark_willow_02",
+    "asset": "bark_willow_02",
+    "site": "Poly Haven",
+    "author": "Charlotte Baglioni",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/bark-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO)"
+  },
+  {
+    "path": "assets/bark/stringy/data.jpg",
+    "source": "https://polyhaven.com/a/bark_willow_02",
+    "asset": "bark_willow_02",
+    "site": "Poly Haven",
+    "author": "Charlotte Baglioni",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/bark-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO)"
+  },
+  {
+    "path": "assets/bark/stringy/normal.jpg",
+    "source": "https://polyhaven.com/a/bark_willow_02",
+    "asset": "bark_willow_02",
+    "site": "Poly Haven",
+    "author": "Charlotte Baglioni",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/bark-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO)"
+  },
+  {
+    "path": "assets/bark/stringy/orm-512.jpg",
+    "source": "https://polyhaven.com/a/bark_willow_02",
+    "asset": "bark_willow_02",
+    "site": "Poly Haven",
+    "author": "Charlotte Baglioni",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/bark-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO)"
+  },
+  {
+    "path": "assets/bark/smooth/color-512.jpg",
+    "source": "https://polyhaven.com/a/chinese_hackberry_bark",
+    "asset": "chinese_hackberry_bark",
+    "site": "Poly Haven",
+    "author": "Charlotte Baglioni",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/bark-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO)"
+  },
+  {
+    "path": "assets/bark/smooth/color.webp",
+    "source": "https://polyhaven.com/a/chinese_hackberry_bark",
+    "asset": "chinese_hackberry_bark",
+    "site": "Poly Haven",
+    "author": "Charlotte Baglioni",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/bark-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO)"
+  },
+  {
+    "path": "assets/bark/smooth/data.jpg",
+    "source": "https://polyhaven.com/a/chinese_hackberry_bark",
+    "asset": "chinese_hackberry_bark",
+    "site": "Poly Haven",
+    "author": "Charlotte Baglioni",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/bark-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO)"
+  },
+  {
+    "path": "assets/bark/smooth/normal.jpg",
+    "source": "https://polyhaven.com/a/chinese_hackberry_bark",
+    "asset": "chinese_hackberry_bark",
+    "site": "Poly Haven",
+    "author": "Charlotte Baglioni",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/bark-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO)"
+  },
+  {
+    "path": "assets/bark/smooth/orm-512.jpg",
+    "source": "https://polyhaven.com/a/chinese_hackberry_bark",
+    "asset": "chinese_hackberry_bark",
+    "site": "Poly Haven",
+    "author": "Charlotte Baglioni",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/bark-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO)"
+  },
+  {
+    "path": "assets/ground/litter/color-512.jpg",
+    "source": "https://polyhaven.com/a/forest_leaves_02",
+    "asset": "forest_leaves_02",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for temperate forest, woodland edge, forest"
+  },
+  {
+    "path": "assets/ground/litter/color.webp",
+    "source": "https://polyhaven.com/a/forest_leaves_02",
+    "asset": "forest_leaves_02",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for temperate forest, woodland edge, forest"
+  },
+  {
+    "path": "assets/ground/litter/data.jpg",
+    "source": "https://polyhaven.com/a/forest_leaves_02",
+    "asset": "forest_leaves_02",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for temperate forest, woodland edge, forest"
+  },
+  {
+    "path": "assets/ground/litter/normal.jpg",
+    "source": "https://polyhaven.com/a/forest_leaves_02",
+    "asset": "forest_leaves_02",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for temperate forest, woodland edge, forest"
+  },
+  {
+    "path": "assets/ground/autumn/color-512.jpg",
+    "source": "https://polyhaven.com/a/dry_decay_leaves",
+    "asset": "dry_decay_leaves",
+    "site": "Poly Haven",
+    "author": "Amal Kumar",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for autumn wood"
+  },
+  {
+    "path": "assets/ground/autumn/color.webp",
+    "source": "https://polyhaven.com/a/dry_decay_leaves",
+    "asset": "dry_decay_leaves",
+    "site": "Poly Haven",
+    "author": "Amal Kumar",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for autumn wood"
+  },
+  {
+    "path": "assets/ground/autumn/data.jpg",
+    "source": "https://polyhaven.com/a/dry_decay_leaves",
+    "asset": "dry_decay_leaves",
+    "site": "Poly Haven",
+    "author": "Amal Kumar",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for autumn wood"
+  },
+  {
+    "path": "assets/ground/autumn/normal.jpg",
+    "source": "https://polyhaven.com/a/dry_decay_leaves",
+    "asset": "dry_decay_leaves",
+    "site": "Poly Haven",
+    "author": "Amal Kumar",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for autumn wood"
+  },
+  {
+    "path": "assets/ground/needles/color-512.jpg",
+    "source": "https://polyhaven.com/a/forest_ground_04",
+    "asset": "forest_ground_04",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel, Rico Cilliers",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for boreal, redwood grove"
+  },
+  {
+    "path": "assets/ground/needles/color.webp",
+    "source": "https://polyhaven.com/a/forest_ground_04",
+    "asset": "forest_ground_04",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel, Rico Cilliers",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for boreal, redwood grove"
+  },
+  {
+    "path": "assets/ground/needles/data.jpg",
+    "source": "https://polyhaven.com/a/forest_ground_04",
+    "asset": "forest_ground_04",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel, Rico Cilliers",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for boreal, redwood grove"
+  },
+  {
+    "path": "assets/ground/needles/normal.jpg",
+    "source": "https://polyhaven.com/a/forest_ground_04",
+    "asset": "forest_ground_04",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel, Rico Cilliers",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for boreal, redwood grove"
+  },
+  {
+    "path": "assets/ground/dry/color-512.jpg",
+    "source": "https://polyhaven.com/a/dry_ground_01",
+    "asset": "dry_ground_01",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for savanna"
+  },
+  {
+    "path": "assets/ground/dry/color.webp",
+    "source": "https://polyhaven.com/a/dry_ground_01",
+    "asset": "dry_ground_01",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for savanna"
+  },
+  {
+    "path": "assets/ground/dry/data.jpg",
+    "source": "https://polyhaven.com/a/dry_ground_01",
+    "asset": "dry_ground_01",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for savanna"
+  },
+  {
+    "path": "assets/ground/dry/normal.jpg",
+    "source": "https://polyhaven.com/a/dry_ground_01",
+    "asset": "dry_ground_01",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for savanna"
+  },
+  {
+    "path": "assets/ground/soil/color-512.jpg",
+    "source": "https://polyhaven.com/a/farm_soil",
+    "asset": "farm_soil",
+    "site": "Poly Haven",
+    "author": "Amal Kumar",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for wheat field, cottage garden, orchard, meadow"
+  },
+  {
+    "path": "assets/ground/soil/color.webp",
+    "source": "https://polyhaven.com/a/farm_soil",
+    "asset": "farm_soil",
+    "site": "Poly Haven",
+    "author": "Amal Kumar",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for wheat field, cottage garden, orchard, meadow"
+  },
+  {
+    "path": "assets/ground/soil/data.jpg",
+    "source": "https://polyhaven.com/a/farm_soil",
+    "asset": "farm_soil",
+    "site": "Poly Haven",
+    "author": "Amal Kumar",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for wheat field, cottage garden, orchard, meadow"
+  },
+  {
+    "path": "assets/ground/soil/normal.jpg",
+    "source": "https://polyhaven.com/a/farm_soil",
+    "asset": "farm_soil",
+    "site": "Poly Haven",
+    "author": "Amal Kumar",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for wheat field, cottage garden, orchard, meadow"
+  },
+  {
+    "path": "assets/ground/mud/color-512.jpg",
+    "source": "https://polyhaven.com/a/brown_mud_02",
+    "asset": "brown_mud_02",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for wetland"
+  },
+  {
+    "path": "assets/ground/mud/color.webp",
+    "source": "https://polyhaven.com/a/brown_mud_02",
+    "asset": "brown_mud_02",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for wetland"
+  },
+  {
+    "path": "assets/ground/mud/data.jpg",
+    "source": "https://polyhaven.com/a/brown_mud_02",
+    "asset": "brown_mud_02",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for wetland"
+  },
+  {
+    "path": "assets/ground/mud/normal.jpg",
+    "source": "https://polyhaven.com/a/brown_mud_02",
+    "asset": "brown_mud_02",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for wetland"
+  },
+  {
+    "path": "assets/ground/snow/color-512.jpg",
+    "source": "https://polyhaven.com/a/snow_02",
+    "asset": "snow_02",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for winter"
+  },
+  {
+    "path": "assets/ground/snow/color.webp",
+    "source": "https://polyhaven.com/a/snow_02",
+    "asset": "snow_02",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for winter"
+  },
+  {
+    "path": "assets/ground/snow/data.jpg",
+    "source": "https://polyhaven.com/a/snow_02",
+    "asset": "snow_02",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for winter"
+  },
+  {
+    "path": "assets/ground/snow/normal.jpg",
+    "source": "https://polyhaven.com/a/snow_02",
+    "asset": "snow_02",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for winter"
+  },
+  {
+    "path": "assets/ground/rocky/color-512.jpg",
+    "source": "https://polyhaven.com/a/rocks_ground_02",
+    "asset": "rocks_ground_02",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for alpine meadow"
+  },
+  {
+    "path": "assets/ground/rocky/color.webp",
+    "source": "https://polyhaven.com/a/rocks_ground_02",
+    "asset": "rocks_ground_02",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for alpine meadow"
+  },
+  {
+    "path": "assets/ground/rocky/data.jpg",
+    "source": "https://polyhaven.com/a/rocks_ground_02",
+    "asset": "rocks_ground_02",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for alpine meadow"
+  },
+  {
+    "path": "assets/ground/rocky/normal.jpg",
+    "source": "https://polyhaven.com/a/rocks_ground_02",
+    "asset": "rocks_ground_02",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for alpine meadow"
+  },
+  {
+    "path": "assets/ground/stony/color-512.jpg",
+    "source": "https://polyhaven.com/a/dry_ground_rocks",
+    "asset": "dry_ground_rocks",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for mediterranean hillside"
+  },
+  {
+    "path": "assets/ground/stony/color.webp",
+    "source": "https://polyhaven.com/a/dry_ground_rocks",
+    "asset": "dry_ground_rocks",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for mediterranean hillside"
+  },
+  {
+    "path": "assets/ground/stony/data.jpg",
+    "source": "https://polyhaven.com/a/dry_ground_rocks",
+    "asset": "dry_ground_rocks",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for mediterranean hillside"
+  },
+  {
+    "path": "assets/ground/stony/normal.jpg",
+    "source": "https://polyhaven.com/a/dry_ground_rocks",
+    "asset": "dry_ground_rocks",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for mediterranean hillside"
+  },
+  {
+    "path": "assets/leaf/maple/color-512.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet010",
+    "asset": "LeafSet010",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); PBR approximated from a scan; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/maple/color.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet010",
+    "asset": "LeafSet010",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); PBR approximated from a scan; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/maple/data-512.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet010",
+    "asset": "LeafSet010",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); PBR approximated from a scan; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/maple/data.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet010",
+    "asset": "LeafSet010",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); PBR approximated from a scan; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/maple/glb-color.png",
+    "source": "https://ambientcg.com/view?id=LeafSet010",
+    "asset": "LeafSet010",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); PBR approximated from a scan; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/maple/glb-normal.png",
+    "source": "https://ambientcg.com/view?id=LeafSet010",
+    "asset": "LeafSet010",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); PBR approximated from a scan; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/maple/normal.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet010",
+    "asset": "LeafSet010",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); PBR approximated from a scan; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/oak/color-512.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet016",
+    "asset": "LeafSet016",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); photogrammetry; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/oak/color.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet016",
+    "asset": "LeafSet016",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); photogrammetry; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/oak/data-512.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet016",
+    "asset": "LeafSet016",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); photogrammetry; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/oak/data.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet016",
+    "asset": "LeafSet016",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); photogrammetry; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/oak/glb-color.png",
+    "source": "https://ambientcg.com/view?id=LeafSet016",
+    "asset": "LeafSet016",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); photogrammetry; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/oak/glb-normal.png",
+    "source": "https://ambientcg.com/view?id=LeafSet016",
+    "asset": "LeafSet016",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); photogrammetry; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/oak/normal.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet016",
+    "asset": "LeafSet016",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); photogrammetry; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/birch/color-512.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet023",
+    "asset": "LeafSet023",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL, scattering); photogrammetry; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/birch/color.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet023",
+    "asset": "LeafSet023",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL, scattering); photogrammetry; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/birch/data-512.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet023",
+    "asset": "LeafSet023",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL, scattering); photogrammetry; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/birch/data.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet023",
+    "asset": "LeafSet023",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL, scattering); photogrammetry; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/birch/glb-color.png",
+    "source": "https://ambientcg.com/view?id=LeafSet023",
+    "asset": "LeafSet023",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL, scattering); photogrammetry; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/birch/glb-normal.png",
+    "source": "https://ambientcg.com/view?id=LeafSet023",
+    "asset": "LeafSet023",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL, scattering); photogrammetry; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/birch/normal.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet023",
+    "asset": "LeafSet023",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL, scattering); photogrammetry; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/beech/color-512.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet014",
+    "asset": "LeafSet014",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); photogrammetry; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/beech/color.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet014",
+    "asset": "LeafSet014",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); photogrammetry; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/beech/data-512.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet014",
+    "asset": "LeafSet014",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); photogrammetry; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/beech/data.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet014",
+    "asset": "LeafSet014",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); photogrammetry; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/beech/glb-color.png",
+    "source": "https://ambientcg.com/view?id=LeafSet014",
+    "asset": "LeafSet014",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); photogrammetry; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/beech/glb-normal.png",
+    "source": "https://ambientcg.com/view?id=LeafSet014",
+    "asset": "LeafSet014",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); photogrammetry; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/beech/normal.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet014",
+    "asset": "LeafSet014",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); photogrammetry; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/willow/color-512.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet013",
+    "asset": "LeafSet013",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); PBR procedural (from a photograph); twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/willow/color.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet013",
+    "asset": "LeafSet013",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); PBR procedural (from a photograph); twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/willow/data-512.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet013",
+    "asset": "LeafSet013",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); PBR procedural (from a photograph); twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/willow/data.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet013",
+    "asset": "LeafSet013",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); PBR procedural (from a photograph); twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/willow/glb-color.png",
+    "source": "https://ambientcg.com/view?id=LeafSet013",
+    "asset": "LeafSet013",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); PBR procedural (from a photograph); twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/willow/glb-normal.png",
+    "source": "https://ambientcg.com/view?id=LeafSet013",
+    "asset": "LeafSet013",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); PBR procedural (from a photograph); twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/willow/normal.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet013",
+    "asset": "LeafSet013",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL); PBR procedural (from a photograph); twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/broadleaf/color-512.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet022",
+    "asset": "LeafSet022",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL, scattering); multi-angle photographs; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/broadleaf/color.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet022",
+    "asset": "LeafSet022",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL, scattering); multi-angle photographs; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/broadleaf/data-512.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet022",
+    "asset": "LeafSet022",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL, scattering); multi-angle photographs; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/broadleaf/data.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet022",
+    "asset": "LeafSet022",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL, scattering); multi-angle photographs; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/broadleaf/glb-color.png",
+    "source": "https://ambientcg.com/view?id=LeafSet022",
+    "asset": "LeafSet022",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL, scattering); multi-angle photographs; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/broadleaf/glb-normal.png",
+    "source": "https://ambientcg.com/view?id=LeafSet022",
+    "asset": "LeafSet022",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL, scattering); multi-angle photographs; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/leaf/broadleaf/normal.webp",
+    "source": "https://ambientcg.com/view?id=LeafSet022",
+    "asset": "LeafSet022",
+    "site": "ambientCG",
+    "author": "Lennart Demes (ambientCG)",
+    "licence": "CC0 1.0",
+    "notes": "Cut and laid out to the 4x4 leaf atlas by scripts/leaf-pack.mjs from the 1K-JPG maps (colour, opacity, normal GL, scattering); multi-angle photographs; twig in the cluster cells painted in code"
+  },
+  {
+    "path": "assets/rock/granite/color-512.jpg",
+    "source": "https://polyhaven.com/a/rock_boulder_dry",
+    "asset": "rock_boulder_dry",
+    "site": "Poly Haven",
+    "author": "Dimitrios Savva, Rico Cilliers",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/rock-pack.mjs from the 2K maps (diffuse, displacement, rough, AO)"
+  },
+  {
+    "path": "assets/rock/granite/color.webp",
+    "source": "https://polyhaven.com/a/rock_boulder_dry",
+    "asset": "rock_boulder_dry",
+    "site": "Poly Haven",
+    "author": "Dimitrios Savva, Rico Cilliers",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/rock-pack.mjs from the 2K maps (diffuse, displacement, rough, AO)"
+  },
+  {
+    "path": "assets/rock/granite/data.jpg",
+    "source": "https://polyhaven.com/a/rock_boulder_dry",
+    "asset": "rock_boulder_dry",
+    "site": "Poly Haven",
+    "author": "Dimitrios Savva, Rico Cilliers",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/rock-pack.mjs from the 2K maps (diffuse, displacement, rough, AO)"
+  },
+  {
+    "path": "assets/rock/slate/color-512.jpg",
+    "source": "https://polyhaven.com/a/rock_face_03",
+    "asset": "rock_face_03",
+    "site": "Poly Haven",
+    "author": "Dario Barresi, Rico Cilliers",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/rock-pack.mjs from the 2K maps (diffuse, displacement, rough, AO)"
+  },
+  {
+    "path": "assets/rock/slate/color.webp",
+    "source": "https://polyhaven.com/a/rock_face_03",
+    "asset": "rock_face_03",
+    "site": "Poly Haven",
+    "author": "Dario Barresi, Rico Cilliers",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/rock-pack.mjs from the 2K maps (diffuse, displacement, rough, AO)"
+  },
+  {
+    "path": "assets/rock/slate/data.jpg",
+    "source": "https://polyhaven.com/a/rock_face_03",
+    "asset": "rock_face_03",
+    "site": "Poly Haven",
+    "author": "Dario Barresi, Rico Cilliers",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/rock-pack.mjs from the 2K maps (diffuse, displacement, rough, AO)"
+  },
+  {
+    "path": "assets/rock/mossy/color-512.jpg",
+    "source": "https://polyhaven.com/a/mossy_rock",
+    "asset": "mossy_rock",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/rock-pack.mjs from the 2K maps (diffuse, displacement, rough, AO)"
+  },
+  {
+    "path": "assets/rock/mossy/color.webp",
+    "source": "https://polyhaven.com/a/mossy_rock",
+    "asset": "mossy_rock",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/rock-pack.mjs from the 2K maps (diffuse, displacement, rough, AO)"
+  },
+  {
+    "path": "assets/rock/mossy/data.jpg",
+    "source": "https://polyhaven.com/a/mossy_rock",
+    "asset": "mossy_rock",
+    "site": "Poly Haven",
+    "author": "Rob Tuytel",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/rock-pack.mjs from the 2K maps (diffuse, displacement, rough, AO)"
+  },
+  {
+    "path": "assets/mesh/driftwood/driftwood.glb",
+    "source": "scripts/blender/driftwood.py",
+    "author": "Foliage project",
+    "licence": "original work (MIT, the repository's licence)",
+    "notes": "Made in Blender 5.1 by the script (distance-field model, Cycles-baked colour, normal and occlusion maps), from fixed seeds; T-919"
+  },
+  {
+    "path": "assets/mesh/driftwood/driftwood-2.glb",
+    "source": "scripts/blender/driftwood.py",
+    "author": "Foliage project",
+    "licence": "original work (MIT, the repository's licence)",
+    "notes": "Made in Blender 5.1 by the script (distance-field model, Cycles-baked colour, normal and occlusion maps), from fixed seeds; T-919"
+  },
+  {
+    "path": "assets/mesh/driftwood/driftwood-branch.glb",
+    "source": "scripts/blender/driftwood.py",
+    "author": "Foliage project",
+    "licence": "original work (MIT, the repository's licence)",
+    "notes": "Made in Blender 5.1 by the script (distance-field model, Cycles-baked colour, normal and occlusion maps), from fixed seeds; T-919"
+  },
+  {
+    "path": "assets/mesh/driftwood/driftwood-branch-2.glb",
+    "source": "scripts/blender/driftwood.py",
+    "author": "Foliage project",
+    "licence": "original work (MIT, the repository's licence)",
+    "notes": "Made in Blender 5.1 by the script (distance-field model, Cycles-baked colour, normal and occlusion maps), from fixed seeds; T-919"
+  },
+  {
+    "path": "assets/mesh/driftwood/driftwood-root.glb",
+    "source": "scripts/blender/driftwood.py",
+    "author": "Foliage project",
+    "licence": "original work (MIT, the repository's licence)",
+    "notes": "Made in Blender 5.1 by the script (distance-field model, Cycles-baked colour, normal and occlusion maps), from fixed seeds; T-919"
+  },
+  {
+    "path": "assets/mesh/driftwood/driftwood-root-2.glb",
+    "source": "scripts/blender/driftwood.py",
+    "author": "Foliage project",
+    "licence": "original work (MIT, the repository's licence)",
+    "notes": "Made in Blender 5.1 by the script (distance-field model, Cycles-baked colour, normal and occlusion maps), from fixed seeds; T-919"
+  },
+  {
+    "path": "assets/mesh/driftwood/driftwood-pile.glb",
+    "source": "scripts/blender/driftwood.py",
+    "author": "Foliage project",
+    "licence": "original work (MIT, the repository's licence)",
+    "notes": "Made in Blender 5.1 by the script (distance-field model, Cycles-baked colour, normal and occlusion maps), from fixed seeds; T-919"
+  },
+  {
+    "path": "assets/ground/sand/color-512.jpg",
+    "source": "https://polyhaven.com/a/dense_sand",
+    "asset": "dense_sand",
+    "site": "Poly Haven",
+    "author": "Dimitrios Savva",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for coastal dunes, seabed; T-923"
+  },
+  {
+    "path": "assets/ground/sand/color.webp",
+    "source": "https://polyhaven.com/a/dense_sand",
+    "asset": "dense_sand",
+    "site": "Poly Haven",
+    "author": "Dimitrios Savva",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for coastal dunes, seabed; T-923"
+  },
+  {
+    "path": "assets/ground/sand/data.jpg",
+    "source": "https://polyhaven.com/a/dense_sand",
+    "asset": "dense_sand",
+    "site": "Poly Haven",
+    "author": "Dimitrios Savva",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for coastal dunes, seabed; T-923"
+  },
+  {
+    "path": "assets/ground/sand/normal.jpg",
+    "source": "https://polyhaven.com/a/dense_sand",
+    "asset": "dense_sand",
+    "site": "Poly Haven",
+    "author": "Dimitrios Savva",
+    "licence": "CC0 1.0",
+    "notes": "Processed by scripts/texture-pack.mjs from the 2K maps (diffuse, nor_gl, displacement, rough, AO); ground for coastal dunes, seabed; T-923"
+  }
+]

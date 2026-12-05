@@ -1,0 +1,1 @@
+{ "extends": "../../tsconfig.base.json", "compilerOptions": { "types": ["node"], "declaration": true, "emitDeclarationOnly": true, "outDir": "dist/types", "rootDir": "..", "noEmit": false, "paths": { "@foliage/core/extras": ["../core/dist/extras.d.ts"], "@foliage/core": ["../core/dist/index.d.ts"] } }, "include": ["src"] }

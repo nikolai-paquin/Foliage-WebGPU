@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "blueberry",
+  "name": "Blueberry",
+  "kind": "bush",
+  "seed": 188,
+  "structure": {"height":1.5,"stems":12,"spread":0.55,"envelope":"upright","density":0.6,"droop":0.2,"fineTwigs":0.4},
+  "foliage": {"leafShape":"elliptic","leafSize":0.045,"leafAspect":0.55,"edge":"smooth","serration":0,"leavesPerBranch":17,"fold":0.15,"cluster":0.9,"clusterSize":7,"gloss":0.4,"fruit":110,"fruitSize":0.0125,"fruitCluster":6,"fruitDroop":0.85},
+  "surface": {"leaf":"#3a5a3c","bark":"#7a4a38","barkType":"smooth","barkPack":"smooth","barkDeep":"#3e2418","barkAccent":"#9a6a52","autumn":"#b0242a","centre":"#34406a","leafVariation":0.2}
+}

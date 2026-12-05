@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "royal-fern",
+  "name": "Royal fern",
+  "kind": "fern",
+  "seed": 117,
+  "structure": { "fronds": 10, "frondLength": 1.4, "arch": 0.25, "spread": 0.4, "pinnaePairs": 9, "pinnaLength": 0.28, "pinnaAngle": 70, "taper": 0.5, "bipinnate": 1, "stipe": 0.25, "seasonal": true, "fertile": 0.22, "pinnaDroop": 0.3 },
+  "foliage": { "leafShape": "lanceolate", "leafAspect": 0.4, "serration": 0, "edge": "smooth", "fold": 0.2 },
+  "surface": { "leaf": "#6a9a3e", "bark": "#8a6a3a" }
+}

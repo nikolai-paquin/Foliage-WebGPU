@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "mussel-bed", "name": "Mussel bed", "kind": "aquatic", "seed": 28,
+  "structure": {"form": "shells", "variant": "mussel", "spread": 0.32, "blades": 200, "bladeLength": 0.055, "crinkle": 0.5, "polyp": 0.004, "tips": 0.8},
+  "surface": {"bark": "#383a52", "leaf": "#5a5a70", "barkRough": 0.35, "barkAccent": "#c8c0cc", "barkDeep": "#141420"},
+  "motion": {"stiffness": 1, "sway": 0, "flutter": 0}
+}

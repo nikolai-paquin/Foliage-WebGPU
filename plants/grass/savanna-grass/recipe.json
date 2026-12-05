@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "savanna-grass",
+  "name": "Savanna grass",
+  "kind": "grass",
+  "seed": 15,
+  "structure": { "patchRadius": 0.6, "density": 2200, "height": 0.9, "heightVary": 0.5, "width": 0.005, "lean": 0.4, "curl": 0.45, "clumping": 0.8, "seedHeads": 30, "dryness": 0.75 },
+  "surface": { "leaf": "#9a9a50", "straw": "#c8a860" }
+}

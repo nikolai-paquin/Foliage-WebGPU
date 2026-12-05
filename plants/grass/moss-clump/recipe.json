@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "moss-clump",
+  "name": "Moss clump",
+  "kind": "grass",
+  "seed": 19,
+  "structure": { "patchRadius": 0.07, "density": 8000, "height": 0.024, "heightVary": 0.4, "width": 0.0014, "lean": 0.35, "curl": 0, "clumping": 0, "dryness": 0, "cushion": 0.7 },
+  "surface": { "leaf": "#5f8a2a", "straw": "#7a5a2c" }
+}

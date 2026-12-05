@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "encrusting-sponge", "name": "Encrusting sponge", "kind": "aquatic", "seed": 63,
+  "structure": {"form": "sponge", "variant": "crust", "height": 0.02, "spread": 0.3, "radius": 0.012, "crinkle": 0.7, "polyp": 0.005, "tips": 0.3, "lobes": 0.8},
+  "surface": {"bark": "#a85c2c", "barkRough": 0.9, "barkAccent": "#c4844c", "barkDeep": "#4a2410"},
+  "motion": {"stiffness": 1, "sway": 0, "flutter": 0}
+}

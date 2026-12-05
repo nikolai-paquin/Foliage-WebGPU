@@ -1,0 +1,122 @@
+{
+ "version": 1,
+ "id": "dune",
+ "name": "Dune",
+ "group": "Shore",
+ "span": 6,
+ "seed": 31,
+ "floor": {
+  "litter": [],
+  "soil": "#d2bf96",
+  "bare": 1,
+  "stones": {
+   "share": 0.006,
+   "colours": [
+    "#e8dcc4",
+    "#9a8a72",
+    "#c8b8a0"
+   ],
+   "size": [
+    0.006,
+    0.02
+   ]
+  },
+  "paint": [
+   {
+    "colours": [
+     "#f2ece0",
+     "#ddd0bc",
+     "#b9a68e",
+     "#6a6058"
+    ],
+    "share": 0.12,
+    "scale": 1.5,
+    "dot": 0.014
+   }
+  ],
+  "relief": {
+   "ripples": {
+    "length": 0.1,
+    "height": 0.006,
+    "angle": 12,
+    "wander": 0.6
+   },
+   "bumps": 0.04,
+   "bumpScale": 1.5
+  },
+  "world": [
+   {
+    "colours": [
+     "#c2ae84",
+     "#b8a37a"
+    ],
+    "share": 0.3,
+    "scale": 4,
+    "soft": 0.8
+   },
+   {
+    "colours": [
+     "#d8c8a2",
+     "#dccca6"
+    ],
+    "share": 0.15,
+    "scale": 7,
+    "soft": 1
+   }
+  ],
+  "macro": 0.1
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "marram",
+    "share": 1
+   }
+  ],
+  "density": 0.8,
+  "radius": 60,
+  "amount": 0.3,
+  "patchiness": 0.9,
+  "scale": 2.2
+ },
+ "stood": [
+  {
+   "id": "sea-holly",
+   "density": 0.05,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.6,
+   "far": "none",
+   "where": {
+    "patches": 0.6,
+    "scale": 9
+   }
+  },
+  {
+   "id": "tide-wrack",
+   "density": 0.3,
+   "size": [
+    0.6,
+    1.2
+   ],
+   "clump": 0.5,
+   "where": {
+    "mask": "shore"
+   }
+  },
+  {
+   "id": "driftwood-branch",
+   "density": 0.01,
+   "size": [
+    0.7,
+    1.1
+   ],
+   "where": {
+    "mask": "shore"
+   }
+  }
+ ],
+ "sky": "#cfdbe6"
+}

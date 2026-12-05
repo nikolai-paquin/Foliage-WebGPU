@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "fairy-ring",
+  "name": "Fairy ring",
+  "kind": "fungus",
+  "seed": 209,
+  "structure": {
+    "count": 14,
+    "capSize": 0.022,
+    "capDepth": 0.4,
+    "capShape": "convex",
+    "stemHeight": 0.07,
+    "stemWidth": 0.14,
+    "spread": 0.6,
+    "lean": 8,
+    "ageVary": 0,
+    "irregular": 0.2,
+    "gills": 14,
+    "crown": 0.3,
+    "circle": 0.4
+  },
+  "surface": {
+    "cap": "#d4bc94",
+    "crown": "#a88a5e",
+    "stem": "#e0d0b4",
+    "gill": "#e8dcc4"
+  }
+}

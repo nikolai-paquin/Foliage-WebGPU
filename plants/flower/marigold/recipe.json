@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "marigold",
+  "name": "African marigold",
+  "kind": "flower",
+  "seed": 2708,
+  "structure": {
+    "stems": 6,
+    "stemHeight": 0.3,
+    "petalCount": 60,
+    "petalLength": 0.022,
+    "petalWidth": 0.016,
+    "petalCurl": 0.1,
+    "headSize": 0.012,
+    "basalLeaves": 0,
+    "whorls": 1,
+    "stemRadius": 0.004,
+    "branches": 0,
+    "fill": 1,
+    "stemLeaves": 12,
+    "buds": 0.25,
+    "spacing": 0.035,
+    "leafTaper": 0.5,
+    "ruffle": 0.8,
+    "globe": 1
+  },
+  "foliage": {
+    "leafShape": "pinnate",
+    "leafAspect": 0.5,
+    "arrangement": "opposite",
+    "leafSize": 0.1,
+    "petiole": 0
+  },
+  "surface": {
+    "bark": "#4a6a30",
+    "leaf": "#3a6028",
+    "petal": "#f27a12",
+    "centre": "#e0801a"
+  }
+}

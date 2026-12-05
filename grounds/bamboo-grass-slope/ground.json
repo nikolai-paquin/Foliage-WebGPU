@@ -1,0 +1,138 @@
+{
+ "version": 1,
+ "id": "bamboo-grass-slope",
+ "name": "Bamboo grass slope",
+ "group": "Open land",
+ "span": 6,
+ "seed": 215,
+ "sky": "#c0d0dc",
+ "floor": {
+  "litter": [
+   {
+    "id": "old-leaf-litter",
+    "share": 0.4
+   },
+   {
+    "id": "green-litter",
+    "share": 0.3
+   },
+   {
+    "id": "dry-turf",
+    "share": 0.3
+   }
+  ],
+  "soil": "#3a3020",
+  "bare": 0.1,
+  "patch": 1.4,
+  "macro": 0.12,
+  "world": [
+   {
+    "colours": [
+     "#4a5a2a",
+     "#52622e"
+    ],
+    "share": 0.3,
+    "scale": 8,
+    "soft": 1
+   },
+   {
+    "colours": [
+     "#6a5a36",
+     "#72603a"
+    ],
+    "share": 0.12,
+    "scale": 4,
+    "soft": 0.8
+   }
+  ],
+  "graze": {
+   "colour": "#5f672b",
+   "amount": 0.8
+  }
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "forest-grass",
+    "share": 0.6
+   },
+   {
+    "id": "tall-fescue",
+    "share": 0.4
+   }
+  ],
+  "density": 0.7,
+  "radius": 55,
+  "amount": 0.6,
+  "patchiness": 0.8,
+  "scale": 5
+ },
+ "stood": [
+  {
+   "id": "dwarf-bamboo",
+   "density": 0.12,
+   "size": [
+    0.6,
+    0.9
+   ],
+   "clump": 0.85,
+   "where": {
+    "patches": 0.6,
+    "scale": 10
+   },
+   "reach": 25
+  },
+  {
+   "id": "azalea",
+   "density": 0.008,
+   "size": [
+    0.6,
+    1
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.25,
+    "scale": 14
+   },
+   "reach": 35
+  },
+  {
+   "id": "bracken",
+   "density": 0.05,
+   "size": [
+    0.7,
+    1.1
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.3,
+    "scale": 12
+   },
+   "reach": 30
+  },
+  {
+   "id": "dry-bracken",
+   "density": 0.02,
+   "size": [
+    0.7,
+    1
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.2,
+    "scale": 12
+   },
+   "reach": 25
+  }
+ ],
+ "trees": [
+  {
+   "id": "alder",
+   "density": 12
+  },
+  {
+   "id": "young-pine",
+   "density": 6
+  }
+ ]
+}

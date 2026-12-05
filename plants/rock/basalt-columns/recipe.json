@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": "basalt-columns",
+  "name": "Basalt columns",
+  "kind": "rock",
+  "seed": 193,
+  "structure": {
+    "form": "pillar",
+    "count": 12,
+    "size": 0.8,
+    "spread": 0.11,
+    "sizeVary": 0.08,
+    "height": 3,
+    "elongation": 1,
+    "facets": 0,
+    "cutDepth": 0.1,
+    "wear": 0.9,
+    "roughness": 0.04,
+    "sink": 0.05,
+    "tintVary": 0.5,
+    "prism": 1
+  },
+  "surface": {
+    "rock": "#3c3c3e",
+    "rockDark": "#1e1e20"
+  }
+}

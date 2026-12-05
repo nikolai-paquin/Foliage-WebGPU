@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "root-tangle",
+  "name": "Root tangle",
+  "kind": "log",
+  "seed": 44,
+  "structure": { "form": "roots", "length": 2.2, "radius": 0.07, "count": 12, "sink": 0 },
+  "surface": { "barkType": "smooth", "bark": "#5a4636", "woodDark": "#3a2a1c", "moss": 0.15 }
+}

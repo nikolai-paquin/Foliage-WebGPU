@@ -1,0 +1,91 @@
+{
+ "version": 1,
+ "id": "garden-lawn",
+ "name": "Garden lawn with daisies",
+ "group": "Gardens",
+ "span": 4,
+ "seed": 65,
+ "sky": "#c4d4e2",
+ "floor": {
+  "litter": [
+   {
+    "id": "meadow-turf",
+    "share": 1
+   }
+  ],
+  "soil": "#3e3222",
+  "bare": 0.03,
+  "patch": 1.5,
+  "cover": 1,
+  "macro": 0.05,
+  "world": [
+   {
+    "colours": [
+     "#4a6028",
+     "#4e642a"
+    ],
+    "share": 0.2,
+    "scale": 5,
+    "soft": 1
+   },
+   {
+    "colours": [
+     "#5a6a30",
+     "#5e6e32"
+    ],
+    "share": 0.08,
+    "scale": 3,
+    "soft": 1
+   }
+  ]
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "lawn",
+    "share": 1
+   }
+  ],
+  "density": 1.2
+ },
+ "stood": [
+  {
+   "id": "daisy",
+   "density": 1.5,
+   "clump": 0.8,
+   "where": {
+    "patches": 0.5,
+    "scale": 5
+   }
+  },
+  {
+   "id": "clover",
+   "density": 0.6,
+   "clump": 0.8,
+   "where": {
+    "patches": 0.5,
+    "scale": 4
+   },
+   "far": "none"
+  },
+  {
+   "id": "dandelion",
+   "density": 0.03,
+   "clump": 0.5,
+   "where": {
+    "patches": 0.3,
+    "scale": 8
+   }
+  },
+  {
+   "id": "plantain",
+   "density": 0.04,
+   "clump": 0.6,
+   "where": {
+    "patches": 0.3,
+    "scale": 6
+   },
+   "far": "none"
+  }
+ ]
+}

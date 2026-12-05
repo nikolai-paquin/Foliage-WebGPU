@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "grape-vine", "name": "Grape vine on a trellis", "kind": "vine", "seed": 9,
+  "structure": { "form": "trellis", "width": 3.6, "height": 1.8, "strands": 3, "posts": 3, "wires": 3, "woody": 0.8, "leafSize": 0.16, "fruit": 12, "fruitSize": 0.17 },
+  "surface": { "bark": "#6a5440", "barkType": "stringy", "centre": "#6a5aa0" },
+  "epiphytes": [{ "type": "ivy", "amount": 0.7, "height": 2, "seed": 4, "colour": "#4c6e2c" }]
+}

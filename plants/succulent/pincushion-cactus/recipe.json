@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "pincushion-cactus",
+  "name": "Pincushion cactus",
+  "kind": "succulent",
+  "seed": 21,
+  "structure": {
+    "form": "barrel",
+    "height": 0.12,
+    "radius": 0.065,
+    "ribs": 26,
+    "ribDepth": 0.6,
+    "tubercles": 1,
+    "stems": 1,
+    "spines": 1,
+    "spineLength": 0.01,
+    "spineCount": 22,
+    "spineSpread": 1,
+    "cover": 1,
+    "wool": 1,
+    "flowers": 16
+  },
+  "surface": {
+    "bark": "#6a8a54",
+    "barkType": "smooth",
+    "barkRough": 0.05,
+    "barkDeep": "#3e5a30",
+    "barkAccent": "#6a8a54",
+    "leaf": "#f4f2ec",
+    "petal": "#e04888",
+    "centre": "#f0d040"
+  },
+  "motion": {
+    "sway": 0,
+    "flutter": 0,
+    "stiffness": 1
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "yarrow",
+  "name": "Yarrow",
+  "kind": "flower",
+  "seed": 2203,
+  "structure": {
+    "stems": 6,
+    "stemHeight": 0.6,
+    "stemRadius": 0.003,
+    "bend": 0.08,
+    "spacing": 0.06,
+    "headType": "umbel",
+    "flowers": 26,
+    "umbellets": 12,
+    "spire": 0,
+    "petalCount": 5,
+    "petalLength": 0.0042,
+    "petalWidth": 0.0036,
+    "petalCurl": 0,
+    "headSize": 0.05,
+    "branches": 1,
+    "basalLeaves": 4,
+    "leafRise": -0.2,
+    "leafScale": 0.7,
+    "stemLeaves": 8,
+    "leafDivide": 6,
+    "leafTaper": 0.6
+  },
+  "foliage": {
+    "leafShape": "pinnate",
+    "leafAspect": 0.25,
+    "leafSize": 0.1,
+    "petiole": 0,
+    "leafUp": 0.5
+  },
+  "surface": {
+    "bark": "#6a8050",
+    "leaf": "#5a7a48",
+    "petal": "#e8c420",
+    "centre": "#d0a010"
+  }
+}

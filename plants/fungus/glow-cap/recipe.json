@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "glow-cap",
+  "name": "Glow cap",
+  "kind": "fungus",
+  "seed": 905,
+  "structure": {
+    "capSize": 0.011,
+    "capShape": "convex",
+    "capDepth": 0.6,
+    "stemHeight": 0.045,
+    "stemWidth": 0.12,
+    "bulb": 0,
+    "gills": 12,
+    "count": 9,
+    "habit": "scattered",
+    "spread": 0.04,
+    "lean": 24,
+    "ageVary": 0.7,
+    "irregular": 0.25,
+    "stemSurface": "smooth"
+  },
+  "surface": {
+    "cap": "#8fa08a",
+    "stem": "#c9d4c2",
+    "gill": "#dfe8d8",
+    "crown": "#6f7d66",
+    "glow": 0.7,
+    "glowColour": "#6dffc9",
+    "glowOn": "cap"
+  }
+}

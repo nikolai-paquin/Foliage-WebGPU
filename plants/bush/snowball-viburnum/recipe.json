@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "snowball-viburnum",
+  "name": "Snowball viburnum",
+  "kind": "bush",
+  "seed": 406,
+  "structure": {"height":3,"stems":10,"spread":0.7,"envelope":"round","density":0.7,"droop":0.25},
+  "foliage": {"leafShape":"palmate","lobes":3,"leafSize":0.09,"leafAspect":0.9,"serration":0.35,"leavesPerBranch":12,"arrangement":"opposite","fold":0.15,"cluster":0.85,"clusterSize":6,"panicles":60,"panicleLength":0.14,"panicleWidth":0.6,"panicleFlowers":30,"panicleHang":0.35,"panicleShape":"dome","floretSize":1.8},
+  "surface": {"leaf":"#3a6a2a","petal":"#f2f4e4","bark":"#7a6a58","barkType":"smooth","barkDeep":"#3e3428","barkAccent":"#9a8a76","autumn":"#a8302a"}
+}

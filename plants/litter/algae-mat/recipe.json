@@ -1,0 +1,1 @@
+{"version":1,"id":"algae-mat","name":"Algae mat","kind":"litter","seed":3122,"structure":{"form":"mat","radius":0.8,"leaves":600,"depth":0.004,"lumps":0.2,"edge":1,"holes":0.6,"islands":4,"cover":"lying","green":0.6,"brown":0.15},"foliage":{"leafShape":"needle","leafSize":0.12,"leafAspect":1,"sizeVary":0.5,"gloss":0.8},"surface":{"leaf":"#25461a","autumn":"#4a5a1c"}}

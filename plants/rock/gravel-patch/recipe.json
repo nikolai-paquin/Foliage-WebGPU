@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "gravel-patch",
+  "name": "Gravel patch",
+  "kind": "rock",
+  "seed": 5,
+  "structure": {
+    "form": "bed",
+    "count": 290,
+    "size": 0.04,
+    "spread": 0.2,
+    "sizeVary": 0.7,
+    "height": 0.5,
+    "facets": 4,
+    "cutDepth": 0.4,
+    "roughness": 0.4,
+    "sink": 0.5,
+    "subdiv": 1,
+    "tintVary": 1
+  },
+  "surface": {
+    "rock": "#a49a88",
+    "rockDark": "#5a544a"
+  }
+}

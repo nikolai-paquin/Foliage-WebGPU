@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "marsh-marigold",
+  "name": "Marsh marigold",
+  "kind": "flower",
+  "seed": 2307,
+  "structure": {
+    "stems": 10,
+    "stemHeight": 0.26,
+    "stemRadius": 0.003,
+    "bend": 0.6,
+    "spacing": 0.05,
+    "headType": "cup",
+    "petalCount": 5,
+    "petalLength": 0.024,
+    "petalWidth": 0.024,
+    "petalCurl": 1.3,
+    "headSize": 0.004,
+    "stamens": 30,
+    "branches": 2,
+    "buds": 0.15,
+    "basalLeaves": 0,
+    "stemLeaves": 3,
+    "leafTaper": 0.3
+  },
+  "foliage": {
+    "leafShape": "round",
+    "base": "heart",
+    "leafAspect": 1,
+    "edge": "serrate",
+    "serration": 0.15,
+    "leafSize": 0.08,
+    "petiole": 0.6,
+    "leafUp": 0.85,
+    "leafDroop": 0,
+    "cup": 0.3,
+    "gloss": 0.85,
+    "veins": "palmate",
+    "veinStrength": 0.6
+  },
+  "surface": {
+    "bark": "#4a6a2e",
+    "leaf": "#2f5a24",
+    "petal": "#f8c800",
+    "centre": "#e8a400"
+  }
+}

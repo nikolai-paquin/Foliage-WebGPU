@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "rhododendron",
+  "name": "Rhododendron",
+  "kind": "bush",
+  "seed": 21,
+  "structure": {
+    "height": 1.8,
+    "stems": 9,
+    "spread": 0.5,
+    "envelope": "round",
+    "density": 1
+  },
+  "foliage": {
+    "gloss": 0.9,
+    "leafShape": "elliptic",
+    "leafSize": 0.1,
+    "leafAspect": 0.55,
+    "serration": 0,
+    "leavesPerBranch": 22,
+    "leafUp": 0.3,
+    "fold": 0.15,
+    "cluster": 0.9,
+    "clusterSize": 6,
+    "evergreen": true,
+    "arrangement": "tufted",
+    "panicles": 90,
+    "panicleLength": 0.16,
+    "panicleWidth": 0.6,
+    "panicleFlowers": 26,
+    "panicleHang": 0,
+    "panicleShape": "dome",
+    "floretSize": 1.7
+  },
+  "surface": {
+    "leaf": "#243e20",
+    "petal": "#c86aa8",
+    "bark": "#6a5644",
+    "barkType": "smooth",
+    "barkPack": "smooth",
+    "barkDeep": "#3a2e22",
+    "barkAccent": "#8a7a64",
+    "leafVariation": 0.2
+  }
+}

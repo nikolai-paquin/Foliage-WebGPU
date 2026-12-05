@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "maple",
+  "name": "Norway maple",
+  "kind": "tree",
+  "seed": 2408,
+  "foliage": {
+    "leafPack": "maple",
+    "serration": 0.35,
+    "leafAspect": 0.95,
+    "leafShape": "palmate",
+    "leafSize": 0.2,
+    "leavesPerBranch": 70,
+    "cluster": 1,
+    "clusterSize": 6,
+    "arrangement": "opposite"
+  },
+  "surface": {
+    "bark": "#5b4636",
+    "leaf": "#3c6a26",
+    "barkType": "furrowed",
+    "barkPack": "furrowed",
+    "barkDeep": "#271f19",
+    "barkAccent": "#7f776a",
+    "lichen": 0.12,
+    "barkScale": 0.45,
+    "autumn": "#c42a14"
+  },
+  "structure": {
+    "bareTrunk": 0.18,
+    "branches": 18,
+    "height": 16,
+    "trunkRadius": 0.55,
+    "flare": 0.4,
+    "rootNet": 1,
+    "branchLength": 0.62,
+    "sideBranches": 9,
+    "twigs": 6,
+    "bole": 0.8,
+    "shape": 1,
+    "branchDensity": 1
+  }
+}

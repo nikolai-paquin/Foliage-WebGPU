@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "puffball",
+  "name": "Puffball",
+  "kind": "fungus",
+  "seed": 4,
+  "structure": {
+    "form": "puffball",
+    "capSize": 0.026,
+    "capDepth": 1,
+    "count": 6,
+    "spread": 0.02,
+    "lean": 6,
+    "ageVary": 0.85,
+    "irregular": 0.3,
+    "scales": 1,
+    "scaleSize": 0.07,
+    "scaleCurl": 0,
+    "scaleZone": -0.3,
+    "crown": 0.12,
+    "ageing": 0.5,
+    "spots": 0.55
+  },
+  "surface": {
+    "cap": "#cbbd9c",
+    "spot": "#b3a488",
+    "crown": "#5e4630",
+    "aged": "#b29a74"
+  }
+}

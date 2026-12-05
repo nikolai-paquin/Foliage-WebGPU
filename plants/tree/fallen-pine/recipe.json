@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "fallen-pine",
+  "name": "Fallen pine",
+  "kind": "tree",
+  "seed": 4101,
+  "structure": {
+    "height": 14,
+    "trunkRadius": 0.3,
+    "flare": 0.35,
+    "wander": 0.15,
+    "bareTrunk": 0.1,
+    "fork": 0,
+    "shape": 0,
+    "branches": 18,
+    "branchAngle": 78,
+    "angleVary": 30,
+    "branchLength": 0.15,
+    "sideBranches": 1,
+    "sideLength": 0.4,
+    "levels": 2,
+    "curve": -5,
+    "curveBack": -12,
+    "curveVary": 40,
+    "droop": 0.2,
+    "lightPull": 0.1,
+    "taper": 0.55,
+    "thinning": 0.9,
+    "gnarl": 0.3,
+    "bole": 0.85,
+    "ridge": 0.6,
+    "twigs": 0,
+    "fallen": 0.9,
+    "dieback": 1
+  },
+  "foliage": {
+    "leavesPerBranch": 0
+  },
+  "surface": {
+    "bark": "#a09a8e",
+    "barkType": "plated",
+    "barkPack": "plated",
+    "barkDeep": "#4a463e",
+    "barkAccent": "#d0ccc0",
+    "barkScale": 0.35,
+    "barkRough": 0.5,
+    "lichen": 0.25,
+    "petal": "#3a2a1c",
+    "moss": 0.3
+  },
+  "motion": {
+    "sway": 0.15,
+    "stiffness": 0.9
+  }
+}

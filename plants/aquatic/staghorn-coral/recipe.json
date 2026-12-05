@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "staghorn-coral", "name": "Staghorn coral", "kind": "aquatic", "seed": 16,
+  "structure": { "form": "coral-branch", "height": 0.6, "stems": 5, "radius": 0.012, "forks": 4, "plate": 0, "spread": 1 },
+  "surface": { "bark": "#c9b48a", "barkRough": 0.9 },
+  "motion": { "stiffness": 1, "sway": 0, "flutter": 0 }
+}

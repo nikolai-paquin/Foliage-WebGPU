@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "snowdrop",
+  "name": "Snowdrop",
+  "kind": "flower",
+  "seed": 41,
+  "structure": {"stems": 8, "stemHeight": 0.13, "headType": "bell", "petalCount": 3, "petalLength": 0.018, "petalWidth": 0.012, "petalCurl": 0.15, "headSize": 0.004, "basalLeaves": 2, "flowers": 1, "stemRadius": 0.0012, "bend": 0.3},
+  "foliage": {"leafShape": 1, "leafAspect": 0.15, "serration": 0},
+  "surface": {"bark": "#6a8a5a", "leaf": "#5a7a5a", "petal": "#f6f6f2", "centre": "#9ac850"}
+}

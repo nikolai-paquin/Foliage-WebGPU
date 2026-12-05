@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "id": "skyrocket-juniper",
+  "name": "Skyrocket juniper",
+  "kind": "tree",
+  "seed": 2306,
+  "structure": {
+    "height": 4.6,
+    "trunkRadius": 0.08,
+    "flare": 0.2,
+    "wander": 0.05,
+    "bareTrunk": 0.02,
+    "fork": 0,
+    "shape": 3,
+    "branches": 40,
+    "branchAngle": 8,
+    "angleVary": 4,
+    "branchLength": 0.36,
+    "sideBranches": 10,
+    "sideAngle": 15,
+    "sideLength": 0.6,
+    "levels": 2,
+    "curve": 2,
+    "curveBack": 0,
+    "curveVary": 6,
+    "droop": 0,
+    "lightPull": 0.7,
+    "start2": 0.01,
+    "branchDensity": 1.1
+  },
+  "foliage": {
+    "leafShape": "scale",
+    "fold": 0,
+    "petiole": 0,
+    "evergreen": true,
+    "leafSize": 0.15,
+    "leafAspect": 1,
+    "leavesPerBranch": 90,
+    "leafUp": 0.9,
+    "cluster": 0.95,
+    "clusterSize": 9,
+    "tufts": 2.5
+  },
+  "surface": {
+    "bark": "#6a5448",
+    "leaf": "#7894a0",
+    "barkType": "stringy",
+    "barkPack": "stringy",
+    "barkDeep": "#2e2420",
+    "barkAccent": "#8a786a",
+    "barkScale": 0.2,
+    "leafVariation": 0.15
+  },
+  "motion": {
+    "sway": 0.25
+  }
+}

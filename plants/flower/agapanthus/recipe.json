@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "agapanthus",
+  "name": "Agapanthus",
+  "kind": "flower",
+  "seed": 2002,
+  "structure": {"stems": 6, "stemHeight": 0.9, "stemRadius": 0.004, "bend": 0.15, "spacing": 0.05, "headType": "umbel", "flowers": 40, "spire": 1, "petalCount": 6, "petalLength": 0.03, "petalWidth": 0.007, "petalCurl": 0.1, "headSize": 0.06, "basalLeaves": 8, "leafScale": 2.2, "leafRise": -0.2},
+  "foliage": {"leafShape": "linear", "leafAspect": 0.1, "serration": 0, "edge": "smooth"},
+  "surface": {"bark": "#5a8a40", "leaf": "#3e7a34", "petal": "#4a68d8", "centre": "#2a3a9a"}
+}

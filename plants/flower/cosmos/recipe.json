@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "cosmos",
+  "name": "Cosmos",
+  "kind": "flower",
+  "seed": 1805,
+  "structure": {"stems": 6, "stemHeight": 0.95, "stemRadius": 0.003, "bend": 0.5, "headType": "daisy", "petalCount": 8, "petalLength": 0.035, "petalWidth": 0.022, "petalCurl": 0.05, "headSize": 0.007, "branches": 2, "buds": 0.25, "basalLeaves": 0, "stemLeaves": 14, "leafDivide": 7, "leafTaper": 0.4},
+  "foliage": {"leafShape": "linear", "leafAspect": 0.5, "leafSize": 0.11, "petiole": 0.1, "leafUp": 0.6, "leafDroop": 0.3, "divergence": 90, "leavesPerNode": 2},
+  "surface": {"bark": "#6a8a48", "leaf": "#5a8a3a", "petal": "#e07ab0", "centre": "#e8b020"}
+}

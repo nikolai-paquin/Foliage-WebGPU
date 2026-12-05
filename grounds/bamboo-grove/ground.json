@@ -1,0 +1,103 @@
+{
+ "version": 1,
+ "id": "bamboo-grove",
+ "name": "Bamboo grove",
+ "group": "Woods",
+ "span": 5,
+ "seed": 37,
+ "sky": "#aab8a0",
+ "floor": {
+  "litter": [
+   {
+    "id": "leaf-scatter",
+    "share": 0.3
+   },
+   {
+    "id": "old-leaf-litter",
+    "share": 0.4
+   },
+   {
+    "id": "green-litter",
+    "share": 0.3
+   }
+  ],
+  "soil": "#3a3020",
+  "bare": 0.05,
+  "patch": 1.2,
+  "macro": 0.1,
+  "tone": {
+   "saturation": 0.7
+  },
+  "world": [
+   {
+    "colours": [
+     "#5a5236",
+     "#625a3a"
+    ],
+    "share": 0.25,
+    "scale": 5,
+    "soft": 1
+   },
+   {
+    "colours": [
+     "#2c3a1c",
+     "#34421e"
+    ],
+    "share": 0.06,
+    "scale": 3,
+    "soft": 0.6,
+    "flat": 0.2
+   }
+  ]
+ },
+ "stood": [
+  {
+   "id": "dwarf-bamboo",
+   "density": 0.3,
+   "size": [
+    0.7,
+    1.1
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.4,
+    "scale": 8
+   },
+   "reach": 18
+  },
+  {
+   "id": "moss-clump",
+   "density": 0.2,
+   "size": [
+    0.8,
+    1.4
+   ],
+   "clump": 0.85,
+   "where": {
+    "patches": 0.1,
+    "scale": 5
+   },
+   "reach": 7
+  },
+  {
+   "id": "hosta",
+   "density": 0.05,
+   "clump": 0.7,
+   "where": {
+    "patches": 0.2,
+    "scale": 8
+   },
+   "reach": 20
+  }
+ ],
+ "trees": [
+  {
+   "id": "giant-bamboo",
+   "density": 250
+  },
+  {
+   "id": "bamboo",
+   "density": 350
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "tiger-lily",
+  "name": "Tiger lily",
+  "kind": "flower",
+  "seed": 2306,
+  "structure": {
+    "stems": 4,
+    "stemHeight": 1.15,
+    "stemRadius": 0.006,
+    "bend": 0.25,
+    "spacing": 0.08,
+    "headType": "cup",
+    "petalCount": 6,
+    "petalLength": 0.085,
+    "petalWidth": 0.026,
+    "petalCurl": 2,
+    "headSize": 0.005,
+    "nod": 110,
+    "stamens": 6,
+    "blotch": 0.3,
+    "branches": 3,
+    "buds": 0.2,
+    "basalLeaves": 0,
+    "stemLeaves": 30,
+    "leafTaper": 0.5
+  },
+  "foliage": {
+    "leafShape": "lanceolate",
+    "leafAspect": 0.15,
+    "serration": 0,
+    "leafSize": 0.13,
+    "petiole": 0,
+    "leafUp": 0.6,
+    "leafDroop": 0.3
+  },
+  "surface": {
+    "bark": "#4a5a34",
+    "leaf": "#3f6e30",
+    "petal": "#ea5512",
+    "centre": "#3a1a10"
+  }
+}

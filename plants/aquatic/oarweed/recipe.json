@@ -1,0 +1,7 @@
+{
+  "version": 1, "id": "oarweed", "name": "Oarweed", "kind": "aquatic", "seed": 58,
+  "structure": {"form": "kelp", "variant": "oar", "height": 1.5, "stems": 2, "radius": 0.018, "blades": 7, "bladeLength": 0.9, "bladeWidth": 0.45, "crinkle": 0.2, "current": 0.3, "spread": 0.3},
+  "foliage": {"leafShape": "lanceolate", "leafAspect": 0.4, "veinStrength": 0.1, "gloss": 0.55},
+  "surface": {"bark": "#3a2a10", "leaf": "#4a3814", "leafVariation": 0.25, "barkRough": 0.4},
+  "motion": {"stiffness": 0.08, "sway": 1, "flutter": 0.1}
+}

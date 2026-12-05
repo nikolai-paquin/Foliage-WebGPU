@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "feather-duster", "name": "Feather-duster worms", "kind": "aquatic", "seed": 67,
+  "structure": {"form": "anemone", "variant": "duster", "height": 0.08, "stems": 4, "radius": 0.005, "blades": 60, "bladeLength": 0.05, "bladeWidth": 0.0025, "spread": 0.05, "tips": 0.7},
+  "surface": {"bark": "#6a5a40", "leaf": "#8a5a3a", "barkRough": 0.7, "barkAccent": "#f0e8d8", "barkDeep": "#2a2010"},
+  "motion": {"stiffness": 0.3, "sway": 0.5, "flutter": 0}
+}

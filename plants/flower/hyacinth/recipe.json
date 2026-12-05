@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "hyacinth",
+  "name": "Hyacinth",
+  "kind": "flower",
+  "seed": 1808,
+  "structure": {"stems": 3, "stemHeight": 0.22, "stemRadius": 0.005, "spacing": 0.04, "headType": "bell", "petalCount": 6, "petalLength": 0.022, "petalWidth": 0.011, "petalCurl": 1.2, "headSize": 0.007, "flowers": 50, "spire": 1, "tube": 0.45, "tubeFlare": 0.3, "buds": 0.1, "basalLeaves": 5, "leafScale": 1.1},
+  "foliage": {"leafShape": "linear", "leafAspect": 1, "serration": 0, "edge": "smooth", "gloss": 0.7},
+  "surface": {"bark": "#5f8a4a", "leaf": "#4f8a40", "petal": "#5a5ad0", "centre": "#8a8ae8"}
+}

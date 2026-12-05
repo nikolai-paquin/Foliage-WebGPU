@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "id": "redwood-grove",
+  "name": "Redwood grove",
+  "kind": "scene",
+  "seed": 109,
+  "radius": 10,
+  "items": [
+    {"plant":{"from":"redwood","epiphytes":[{"type":"hanging-moss","amount":0.6,"height":30},{"type":"moss","amount":0.6,"height":4}]},"count":2,"minScale":0.3,"maxScale":0.4,"variants":1,"at":[-0.3,-0.2],"ring":[0.2,0.7],"detail":0.35},
+    {"plant":"redwood","count":2,"minScale":0.25,"maxScale":0.35,"variants":1,"ring":[0.6,0.95],"arc":[0,180],"detail":0.25},
+    {"plant":"tree-fern","count":3,"minScale":1,"maxScale":1.3,"variants":1,"ring":[0.2,0.75],"arc":[-20,100],"detail":0.4},
+    {"plant":"sword-fern","count":9,"minScale":1.2,"maxScale":1.6,"variants":1,"ring":[0.15,0.9],"clumps":3,"spread":1.2,"detail":0.3},
+    {"plant":"harts-tongue","count":8,"minScale":1.5,"maxScale":2,"variants":1,"ring":[0.15,0.85],"arc":[150,300],"clumps":2,"spread":1,"detail":0.3},
+    {"plant":"maidenhair","count":7,"minScale":1.4,"maxScale":1.9,"variants":1,"ring":[0.1,0.8],"clumps":2,"spread":1,"detail":0.3},
+    {"plant":"moss-clump","count":35,"minScale":2.5,"maxScale":3.5,"variants":1,"clumps":6,"spread":1.3,"detail":0.2},
+    {"plant":"hollow-log","count":1,"minScale":1.4,"ring":[0.25,0.6],"sink":0.05,"variants":1,"detail":0.5},
+    {"plant":"old-stump","count":1,"minScale":1.5,"ring":[0.3,0.8],"variants":1,"detail":0.5},
+    {"plant":"chanterelle","count":4,"minScale":2,"maxScale":2.5,"ring":[0.1,0.8],"clumps":2,"spread":0.5,"variants":1,"detail":0.5}
+  ],
+  "ground": { "pack": "needles","detail":0.03,"spacing":1.1}
+}

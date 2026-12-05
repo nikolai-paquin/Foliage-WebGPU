@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "id": "wisteria",
+  "name": "Wisteria standard",
+  "kind": "tree",
+  "seed": 804,
+  "structure": {
+    "height": 2.6,
+    "trunkRadius": 0.12,
+    "wander": 0.9,
+    "bareTrunk": 0.6,
+    "fork": 0.7,
+    "shape": 1,
+    "branches": 9,
+    "branchAngle": 70,
+    "branchLength": 0.8,
+    "sideBranches": 6,
+    "twigs": 5,
+    "curve": 20,
+    "curveBack": -20,
+    "curveVary": 70,
+    "droop": 0.4,
+    "weep": 0.6,
+    "twist": 0.8,
+    "gnarl": 0.5
+  },
+  "foliage": {
+    "leafShape": "pinnate",
+    "leaflets": 11,
+    "leafSize": 0.16,
+    "leafAspect": 0.6,
+    "edge": "smooth",
+    "leavesPerBranch": 5,
+    "cluster": 0.4,
+    "panicles": 220,
+    "panicleLength": 0.32,
+    "panicleWidth": 0.16,
+    "panicleFlowers": 28,
+    "panicleHang": 1
+  },
+  "surface": {
+    "bark": "#6a6258",
+    "barkType": "stringy",
+    "barkPack": "stringy",
+    "leaf": "#5a7a34",
+    "petal": "#9a86d0",
+    "autumn": "#c8a830"
+  }
+}

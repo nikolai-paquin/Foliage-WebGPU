@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "grape-hyacinth",
+  "name": "Grape hyacinth",
+  "kind": "flower",
+  "seed": 2405,
+  "structure": {
+    "stems": 5,
+    "stemHeight": 0.13,
+    "stemRadius": 0.0022,
+    "bend": 0.15,
+    "spacing": 0.02,
+    "headType": "bell",
+    "spire": 1,
+    "flowers": 20,
+    "petalCount": 6,
+    "petalLength": 0.007,
+    "petalWidth": 0.003,
+    "petalCurl": 0.2,
+    "headSize": 0.0036,
+    "tube": 0.1,
+    "tubeFlare": 0.3,
+    "ombre": 1,
+    "basalLeaves": 4,
+    "leafScale": 1.2,
+    "leafRise": -0.3
+  },
+  "foliage": {
+    "leafShape": "linear",
+    "leafAspect": 0.1,
+    "serration": 0,
+    "edge": "smooth",
+    "gloss": 0.5
+  },
+  "surface": {
+    "bark": "#5a8a4a",
+    "leaf": "#4f8240",
+    "petal": "#7a8ce0",
+    "centre": "#22309e"
+  }
+}

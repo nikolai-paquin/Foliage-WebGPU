@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "cow-parsley",
+  "name": "Cow parsley",
+  "kind": "flower",
+  "seed": 2702,
+  "structure": {
+    "stems": 7,
+    "stemHeight": 1.1,
+    "stemRadius": 0.0045,
+    "bend": 0.3,
+    "headType": "umbel",
+    "petalCount": 5,
+    "petalLength": 0.003,
+    "petalWidth": 0.002,
+    "petalCurl": 0,
+    "headSize": 0.03,
+    "flowers": 9,
+    "umbellets": 8,
+    "branches": 3,
+    "basalLeaves": 8,
+    "leafRise": -0.3,
+    "leafScale": 0.9,
+    "stemLeaves": 10,
+    "leafTaper": 0.6,
+    "leafDivide": 5
+  },
+  "foliage": {
+    "leafShape": "pinnate",
+    "leafAspect": 0.8,
+    "leafSize": 0.25,
+    "petiole": 0.3
+  },
+  "surface": {
+    "bark": "#6a8a48",
+    "leaf": "#4a7a34",
+    "petal": "#f2f2ea",
+    "centre": "#d8dcb0"
+  }
+}

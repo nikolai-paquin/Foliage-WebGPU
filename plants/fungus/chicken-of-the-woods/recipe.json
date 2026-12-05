@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": "chicken-of-the-woods",
+  "name": "Chicken of the woods",
+  "kind": "fungus",
+  "seed": 308,
+  "structure": {
+    "form": "bracket",
+    "count": 11,
+    "capSize": 0.15,
+    "capDepth": 0.2,
+    "host": 0.16,
+    "ageVary": 0.5,
+    "irregular": 0.8,
+    "lobing": 3,
+    "wavy": 0.5
+  },
+  "surface": {
+    "cap": "#e8792a",
+    "stem": "#f2c43c",
+    "gill": "#f4d84a",
+    "aged": "#f2d040",
+    "wood": "#a39580",
+    "barkPack": "furrowed",
+    "bark": "#6a5a48"
+  }
+}

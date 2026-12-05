@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "sagebrush",
+  "name": "Sagebrush",
+  "kind": "bush",
+  "seed": 25,
+  "structure": {
+    "height": 1.2,
+    "stems": 7,
+    "spread": 0.6,
+    "envelope": "round",
+    "density": 0.8,
+    "droop": 0.15
+  },
+  "foliage": {
+    "leafShape": 2,
+    "lobes": 3,
+    "leafSize": 0.04,
+    "leafAspect": 0.55,
+    "serration": 0,
+    "leavesPerBranch": 36,
+    "fold": 0,
+    "cluster": 0.9,
+    "clusterSize": 12,
+    "evergreen": true,
+    "fuzz": 0.6,
+    "panicles": 40,
+    "panicleLength": 0.15,
+    "panicleWidth": 0.2,
+    "panicleFlowers": 14
+  },
+  "surface": {
+    "leaf": "#a4ac98",
+    "bark": "#6a5e50",
+    "barkType": "stringy",
+    "barkPack": "stringy",
+    "barkDeep": "#2e2820",
+    "barkAccent": "#9a9080",
+    "leafVariation": 0.3,
+    "petal": "#b8a880"
+  }
+}

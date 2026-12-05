@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "cypress",
+  "name": "Italian cypress",
+  "kind": "tree",
+  "seed": 5,
+  "structure": {
+    "height": 15,
+    "trunkRadius": 0.25,
+    "flare": 0.3,
+    "wander": 0.15,
+    "bareTrunk": 0.04,
+    "fork": 0,
+    "shape": 7,
+    "branches": 40,
+    "branchAngle": 18,
+    "angleVary": 6,
+    "branchLength": 0.3,
+    "sideBranches": 8,
+    "sideAngle": 25,
+    "sideLength": 0.6,
+    "levels": 3,
+    "curve": 5,
+    "curveBack": 0,
+    "curveVary": 10,
+    "droop": 0.05,
+    "lightPull": 0.6,
+    "twigs": 4,
+    "twigLength": 0.5
+  },
+  "foliage": {
+    "leafShape": "scale",
+    "fold": 0,
+    "petiole": 0,
+    "evergreen": true,
+    "leafSize": 0.45,
+    "leafAspect": 1,
+    "leavesPerBranch": 130,
+    "leafUp": 0.9,
+    "cluster": 0.95,
+    "clusterSize": 9,
+    "tufts": 2.7
+  },
+  "surface": {
+    "bark": "#4e443c",
+    "leaf": "#26442e",
+    "barkType": "stringy",
+    "barkPack": "stringy",
+    "barkDeep": "#221c18",
+    "barkAccent": "#6e6258",
+    "barkScale": 0.3
+  },
+  "motion": {
+    "sway": 0.3
+  }
+}

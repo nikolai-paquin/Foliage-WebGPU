@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "amethyst-cluster",
+  "name": "Amethyst cluster",
+  "kind": "rock",
+  "seed": 2405,
+  "structure": {
+    "form": "druse",
+    "count": 150,
+    "size": 0.032,
+    "spread": 0.068,
+    "sizeVary": 0.65,
+    "height": 1,
+    "elongation": 1.2,
+    "roughness": 0.5,
+    "facets": 2,
+    "cutDepth": 0.12,
+    "smoothing": 0.3,
+    "sink": 0.25,
+    "subdiv": 2,
+    "matrix": 0.95,
+    "cover": 0.55,
+    "broken": 0.2
+  },
+  "surface": {
+    "rock": "#8a2cb4",
+    "rockDark": "#30073e",
+    "crystalFoot": "#9a50d0",
+    "matrixRock": "#4e4740",
+    "crystal": 0.9
+  }
+}

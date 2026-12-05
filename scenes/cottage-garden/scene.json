@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "id": "cottage-garden",
+  "name": "Cottage garden",
+  "kind": "scene",
+  "seed": 112,
+  "radius": 4.5,
+  "items": [
+    {"plant":"boxwood","count":7,"minScale":1,"maxScale":1.2,"variants":1,"ring":[0.82,0.97],"detail":0.35},
+    {"plant":"hydrangea","count":2,"minScale":1.1,"maxScale":1.3,"variants":1,"ring":[0.4,0.8],"arc":[190,290],"detail":0.4},
+    {"plant":"rose-bush","count":3,"minScale":1,"maxScale":1.3,"variants":1,"ring":[0.4,0.85],"arc":[-30,80],"detail":0.4},
+    {"plant":"sunflower","count":4,"minScale":1.3,"maxScale":1.6,"variants":1,"ring":[0.5,0.85],"arc":[100,190],"detail":0.4},
+    {"plant":"foxglove","count":7,"minScale":1.6,"maxScale":2,"variants":1,"ring":[0.3,0.8],"arc":[200,330],"clumps":2,"spread":0.6,"detail":0.35},
+    {"plant":"lavender","count":8,"minScale":1,"maxScale":1.4,"variants":1,"ring":[0.3,0.85],"arc":[20,150],"clumps":2,"spread":0.7,"detail":0.35},
+    {"plant":"lily","count":6,"minScale":1.6,"maxScale":2,"variants":1,"ring":[0.2,0.7],"clumps":2,"spread":0.6,"detail":0.35},
+    {"plant":"wildflower-mix","count":8,"minScale":1.5,"maxScale":2,"variants":1,"ring":[0.1,0.8],"clumps":2,"spread":0.8,"detail":0.3},
+    {"plant":"snowdrop","count":16,"minScale":2.5,"maxScale":3.2,"variants":1,"ring":[0.1,0.75],"clumps":3,"spread":0.6,"detail":0.4}
+  ],
+  "ground": { "pack": "soil","detail":0.03,"spacing":0.8}
+}

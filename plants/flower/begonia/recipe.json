@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "begonia",
+  "name": "Wax begonia",
+  "kind": "flower",
+  "seed": 2403,
+  "structure": {
+    "stems": 14,
+    "stemHeight": 0.14,
+    "stemRadius": 0.003,
+    "bend": 0.4,
+    "spacing": 0.04,
+    "headType": "cup",
+    "petalCount": 4,
+    "petalLength": 0.012,
+    "petalWidth": 0.012,
+    "petalCurl": 1.5,
+    "headSize": 0.003,
+    "stamens": 14,
+    "branches": 3,
+    "buds": 0.2,
+    "basalLeaves": 0,
+    "stemLeaves": 7,
+    "leafTaper": 0.4
+  },
+  "foliage": {
+    "leafShape": "round",
+    "leafAspect": 0.9,
+    "leafSize": 0.055,
+    "petiole": 0.15,
+    "leafUp": 0.25,
+    "leafDroop": 0.1,
+    "serration": 0.1,
+    "edge": "serrate",
+    "gloss": 0.95,
+    "cup": 0.4
+  },
+  "surface": {
+    "bark": "#9a3a30",
+    "leaf": "#5a2a22",
+    "petal": "#d81830",
+    "centre": "#f0d020"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "dying-tree",
+  "name": "Dying oak",
+  "kind": "tree",
+  "seed": 3110,
+  "season": 0.5,
+  "structure": {
+    "height": 10,
+    "trunkRadius": 0.5,
+    "flare": 0.4,
+    "wander": 0.7,
+    "bareTrunk": 0.25,
+    "fork": 0.5,
+    "shape": 7,
+    "branches": 14,
+    "branchAngle": 68,
+    "angleVary": 22,
+    "branchLength": 0.9,
+    "sideBranches": 7,
+    "sideLength": 0.55,
+    "curve": 20,
+    "curveBack": -8,
+    "curveVary": 90,
+    "droop": 0.12,
+    "lightPull": 0.2,
+    "thinning": 0.6,
+    "gnarl": 0.5,
+    "bole": 0.8,
+    "twigs": 4,
+    "levels": 2,
+    "taper": 0.7
+  },
+  "foliage": {
+    "leafShape": "white-oak",
+    "leafSize": 0.1,
+    "leafAspect": 0.75,
+    "serration": 0,
+    "leavesPerBranch": 9,
+    "cluster": 1,
+    "clusterSize": 20,
+    "clusterForm": "bunch"
+  },
+  "surface": {
+    "bark": "#5a5046",
+    "leaf": "#7a7a3c",
+    "leafVariation": 0.6,
+    "barkType": "furrowed",
+    "barkPack": "furrowed",
+    "barkDeep": "#1c1612",
+    "barkAccent": "#9b968a",
+    "barkScale": 0.5,
+    "barkRough": 0.9,
+    "lichen": 0.3,
+    "autumn": "#7a4a22"
+  },
+  "motion": {
+    "sway": 0.3,
+    "stiffness": 0.7
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "pumpkin", "name": "Pumpkin patch", "kind": "vine", "seed": 13,
+  "structure": { "form": "runner", "strands": 4, "spread": 1.8, "leafSize": 0.3, "stalk": 1.1, "fruit": 4, "fruitSize": 0.38, "ribs": 10 },
+  "surface": { "bark": "#7d8a4a", "barkType": "smooth", "petal": "#f2b51c", "centre": "#e0741a" },
+  "epiphytes": [{ "type": "flowering", "amount": 0.7, "height": 1, "seed": 3, "leaf": "ivy", "colour": "#3f6a2a" }]
+}

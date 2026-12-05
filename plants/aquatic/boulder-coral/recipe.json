@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "boulder-coral", "name": "Boulder coral", "kind": "aquatic", "seed": 22,
+  "structure": {"form": "coral-brain", "variant": "boulder", "height": 0.35, "spread": 0.55, "stems": 7, "crinkle": 1, "polyp": 0.008, "tips": 0.5},
+  "surface": {"bark": "#6a7a28", "barkRough": 0.9, "barkAccent": "#8a9a40", "barkDeep": "#34341a"},
+  "motion": {"stiffness": 1, "sway": 0, "flutter": 0}
+}

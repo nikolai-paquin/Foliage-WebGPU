@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "blossom-petals",
+  "name": "Blossom petals",
+  "kind": "litter",
+  "seed": 197,
+  "structure": {
+    "leaves": 3500,
+    "radius": 0.8,
+    "brown": 0,
+    "green": 0,
+    "curl": 0.3,
+    "tilt": 0.4,
+    "clumping": 0.6,
+    "edge": 0.8
+  },
+  "foliage": {
+    "leafShape": "round",
+    "leafSize": 0.016,
+    "leafAspect": 0.85,
+    "serration": 0,
+    "veinStrength": 0
+  },
+  "surface": {
+    "autumn": "#e2487a",
+    "leaf": "#e07090"
+  }
+}

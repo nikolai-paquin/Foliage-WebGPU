@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "date-palm",
+  "name": "Date palm",
+  "kind": "palm",
+  "seed": 42,
+  "structure": {
+    "height": 7,
+    "trunkRadius": 0.3,
+    "lean": 0.1,
+    "swell": 0.25,
+    "rings": 0.4,
+    "fronds": 34,
+    "frondLength": 3.6,
+    "leaflets": 50,
+    "leafletLength": 0.15,
+    "leafletAngle": 45,
+    "arch": 0.55,
+    "spread": 0.95,
+    "petiole": 0.2,
+    "skirt": 8
+  },
+  "foliage": {
+    "leafShape": "lanceolate",
+    "leafAspect": 0.3,
+    "fold": 0.5,
+    "edge": "smooth",
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#7a6046",
+    "barkType": "plated",
+    "barkScale": 0.15,
+    "barkDeep": "#3e2e20",
+    "leaf": "#6a8a62"
+  },
+  "motion": {
+    "sway": 0.4,
+    "stiffness": 0.5
+  }
+}

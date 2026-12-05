@@ -1,0 +1,97 @@
+{
+ "version": 1,
+ "id": "lavender-field",
+ "name": "Lavender field",
+ "group": "Fields",
+ "span": 4,
+ "seed": 234,
+ "sky": "#c8d6e4",
+ "floor": {
+  "litter": [],
+  "soil": "#8a7458",
+  "bare": 1,
+  "paint": [
+   {
+    "colours": [
+     "#5a4a8a",
+     "#6a5a9a",
+     "#4e5a3a"
+    ],
+    "share": 0.85,
+    "scale": 3,
+    "dot": 0.12
+   }
+  ],
+  "patch": 2,
+  "macro": 0.1,
+  "stones": {
+   "share": 0.04,
+   "colours": [
+    "#b0a08a",
+    "#8e7e68"
+   ],
+   "size": [
+    0.01,
+    0.04
+   ]
+  },
+  "relief": {
+   "ripples": {
+    "length": 1.5,
+    "height": 0.05,
+    "angle": 90,
+    "wander": 0.02
+   },
+   "bumps": 0.01,
+   "bumpScale": 0.1
+  },
+  "world": [
+   {
+    "colours": [
+     "#7a6a50",
+     "#826e54"
+    ],
+    "share": 0.25,
+    "scale": 10,
+    "soft": 1
+   }
+  ],
+  "graze": {
+   "colour": "#4a3e4c",
+   "amount": 0.8
+  }
+ },
+ "stood": [
+  {
+   "id": "lavender",
+   "density": 0.65,
+   "size": [
+    1.6,
+    1.9
+   ],
+   "clump": 0,
+   "reach": 15,
+   "line": {
+    "width": 0.06,
+    "angle": 0,
+    "every": 1.5,
+    "turn": 40
+   }
+  }
+ ],
+ "cover": {
+  "grass": [
+   {
+    "id": "lawn",
+    "share": 1
+   }
+  ],
+  "amount": 0.02,
+  "density": 0.3,
+  "radius": 20,
+  "rows": {
+   "spacing": 1.5,
+   "angle": 0
+  }
+ }
+}

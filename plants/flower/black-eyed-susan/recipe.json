@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "black-eyed-susan",
+  "name": "Black-eyed Susan",
+  "kind": "flower",
+  "seed": 1905,
+  "structure": {"stems": 9, "stemHeight": 0.6, "stemRadius": 0.003, "bend": 0.2, "headType": "daisy", "petalCount": 14, "petalLength": 0.035, "petalWidth": 0.012, "petalCurl": 0.5, "headSize": 0.008, "cone": 0.6, "branches": 1, "buds": 0.15, "basalLeaves": 3, "leafRise": -0.2, "stemLeaves": 5, "leafTaper": 0.6},
+  "foliage": {"leafShape": "lanceolate", "leafAspect": 0.35, "serration": 0.2, "leafSize": 0.09, "petiole": 0.1, "leafUp": 0.5},
+  "surface": {"bark": "#4f6e30", "leaf": "#3f6428", "petal": "#f2b20a", "centre": "#2a1408"}
+}

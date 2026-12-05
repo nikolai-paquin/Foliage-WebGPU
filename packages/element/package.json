@@ -1,0 +1,48 @@
+{
+  "name": "@foliage/element",
+  "version": "0.1.0",
+  "description": "The <foliage-plant> web component: one plant, no interface, in any page. three.js is a peer dependency.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nikolai-paquin/WebGPU-Foliage-Generator.git",
+    "directory": "packages/element"
+  },
+  "homepage": "https://github.com/nikolai-paquin/WebGPU-Foliage-Generator#readme",
+  "bugs": "https://github.com/nikolai-paquin/WebGPU-Foliage-Generator/issues",
+  "private": true,
+  "type": "module",
+  "sideEffects": [
+    "./dist/define.js"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./define": {
+      "types": "./dist/define.d.ts",
+      "import": "./dist/define.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "vite build && tsc -p tsconfig.build.json"
+  },
+  "devDependencies": {
+    "@foliage/core": "*",
+    "@foliage/three": "*"
+  },
+  "peerDependencies": {
+    "three": ">=0.170.0 <0.200.0"
+  },
+  "dependencies": {
+    "@foliage/core": "^0.1.0",
+    "@foliage/three": "^0.1.0"
+  }
+}

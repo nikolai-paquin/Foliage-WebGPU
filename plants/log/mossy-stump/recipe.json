@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "mossy-stump",
+  "name": "Mossy stump",
+  "kind": "log",
+  "seed": 2406,
+  "structure": {
+    "form": "stump",
+    "length": 0.35,
+    "radius": 0.34,
+    "flare": 0.5,
+    "endB": "sawn",
+    "hollow": 0,
+    "peel": 0,
+    "brackets": 3,
+    "stubs": 0
+  },
+  "surface": {
+    "barkPack": "plated",
+    "moss": 1,
+    "mossTone": 0.35,
+    "mossHeight": 1,
+    "cap": "#a8642a"
+  },
+  "epiphytes": [
+    {
+      "type": "moss",
+      "amount": 1,
+      "height": 1,
+      "seed": 5
+    }
+  ]
+}

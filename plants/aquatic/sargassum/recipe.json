@@ -1,0 +1,7 @@
+{
+  "version": 1, "id": "sargassum", "name": "Sargassum", "kind": "aquatic", "seed": 61,
+  "structure": {"form": "weed", "variant": "sargassum", "height": 0.6, "stems": 3, "radius": 0.0018, "blades": 60, "bladeLength": 0.03, "bladeWidth": 0.012, "forks": 3, "bulb": 0.6, "current": 0.3, "spread": 0.08},
+  "foliage": {"leafShape": "lanceolate", "leafAspect": 0.3, "veinStrength": 0.4, "gloss": 0.4},
+  "surface": {"bark": "#5a4416", "leaf": "#8a6a1e", "leafVariation": 0.25, "barkRough": 0.4},
+  "motion": {"stiffness": 0.15, "sway": 0.85, "flutter": 0.12}
+}

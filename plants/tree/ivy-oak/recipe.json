@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "id": "ivy-oak",
+  "name": "Ivy-clad oak",
+  "kind": "tree",
+  "seed": 2,
+  "structure": {
+    "height": 11,
+    "trunkRadius": 0.5,
+    "flare": 0.4,
+    "wander": 0.8,
+    "bareTrunk": 0.22,
+    "fork": 0.85,
+    "shape": 1,
+    "branches": 18,
+    "branchAngle": 72,
+    "angleVary": 12,
+    "branchLength": 0.9,
+    "sideBranches": 14,
+    "sideLength": 0.5,
+    "curve": 18,
+    "curveBack": -8,
+    "curveVary": 75,
+    "droop": 0.1,
+    "lightPull": 0.2,
+    "thinning": 0.85,
+    "twist": 0.05,
+    "flute": 0.3,
+    "gnarl": 0.35,
+    "twigs": 9,
+    "levels": 4,
+    "twigs4": 6,
+    "branchDensity": 1,
+    "bole": 0.8,
+    "twigCards": 1
+  },
+  "foliage": {
+    "leafPack": "none",
+    "leafShape": "white-oak",
+    "leafSize": 0.105,
+    "leafAspect": 0.75,
+    "serration": 0,
+    "leavesPerBranch": 22,
+    "cluster": 1,
+    "clusterSize": 30,
+    "clusterForm": "bunch"
+  },
+  "surface": {
+    "bark": "#625548",
+    "leaf": "#3f6a2a",
+    "barkRough": 0.9,
+    "barkType": "furrowed",
+    "barkPack": "furrowed",
+    "barkDeep": "#191310",
+    "barkAccent": "#9b968a",
+    "lichen": 0.3,
+    "barkTwist": 0.04,
+    "barkScale": 0.55,
+    "autumn": "#94441a"
+  },
+  "epiphytes": [
+    {
+      "type": "ivy",
+      "amount": 1,
+      "height": 14,
+      "seed": 3,
+      "colour": "#1f3818",
+      "mass": 1
+    }
+  ]
+}

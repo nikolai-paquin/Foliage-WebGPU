@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "death-cap",
+  "name": "Death cap",
+  "kind": "fungus",
+  "seed": 2106,
+  "structure": {
+    "capSize": 0.05,
+    "capDepth": 0.45,
+    "stemHeight": 0.11,
+    "stemWidth": 0.22,
+    "bulb": 1,
+    "ring": 0.85,
+    "spots": 0,
+    "count": 2,
+    "spread": 0.05,
+    "ageVary": 0.5,
+    "irregular": 0.15,
+    "stemSurface": "smooth",
+    "gills": 20
+  },
+  "surface": {
+    "cap": "#a8ac7a",
+    "stem": "#f0eee4",
+    "gill": "#f4f2ea",
+    "crown": "#7e8456"
+  }
+}

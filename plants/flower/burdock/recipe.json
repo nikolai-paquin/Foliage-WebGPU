@@ -1,0 +1,4 @@
+{"version":1,"id":"burdock","name":"Burdock","kind":"flower","seed":3105,
+"structure":{"stems":1,"stemHeight":1.4,"stemRadius":0.008,"bend":0.15,"spacing":0.12,"headType":"umbel","spire":1,"florets":200,"petalCount":3,"petalLength":0.008,"petalWidth":0.002,"headSize":0.05,"spiky":1,"branches":5,"stemLeaves":6,"leafTaper":0.7,"basalLeaves":5,"leafScale":1.0,"leafStalk":0.5,"leafRise":-0.15},
+"foliage":{"leafShape":"cordate","leafSize":0.4,"leafAspect":0.85,"edge":"wavy","serration":0.2,"leafUp":0.4,"leafDroop":0.4,"fuzz":0.4},
+"surface":{"bark":"#6a7a48","leaf":"#4a7034","petal":"#7a8a4a","centre":"#6a7a3a"}}

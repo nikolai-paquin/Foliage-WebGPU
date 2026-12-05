@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "lava-rock",
+  "name": "Lava rock",
+  "kind": "rock",
+  "seed": 2502,
+  "structure": {
+    "size": 0.55,
+    "height": 0.7,
+    "elongation": 1.3,
+    "roughness": 0.9,
+    "facets": 3,
+    "cutDepth": 0.15,
+    "smoothing": 0.1,
+    "sink": 0.15,
+    "subdiv": 4
+  },
+  "surface": {
+    "rock": "#5c3024",
+    "rockDark": "#22120d",
+    "pits": 1
+  }
+}

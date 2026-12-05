@@ -1,0 +1,1 @@
+{"version":1,"id":"old-leaf-litter","name":"Old leaf litter","kind":"litter","seed":4107,"structure":{"leaves":2600,"radius":1.0,"brown":0.95,"green":0,"curl":0.45,"clumping":0.5,"edge":0.8,"twigs":10},"foliage":{"leafShape":"elliptic","leafSize":0.08,"leafAspect":0.62,"sizeVary":0.4},"surface":{"autumn":"#86715a","leaf":"#5e5a40"}}

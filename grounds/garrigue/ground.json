@@ -1,0 +1,163 @@
+{
+ "version": 1,
+ "id": "garrigue",
+ "name": "Garrigue",
+ "group": "Open land",
+ "span": 4,
+ "seed": 55,
+ "sky": "#d4dce4",
+ "floor": {
+  "litter": [
+   {
+    "id": "dry-turf",
+    "share": 0.6
+   },
+   {
+    "id": "lichen-mat",
+    "share": 0.4
+   }
+  ],
+  "soil": "#b0a088",
+  "bare": 0.5,
+  "patch": 1.1,
+  "macro": 0.12,
+  "stones": {
+   "share": 0.3,
+   "colours": [
+    "#d8d0c0",
+    "#c4b8a4",
+    "#a89c88",
+    "#e4dccc"
+   ],
+   "size": [
+    0.02,
+    0.09
+   ]
+  },
+  "relief": {
+   "bumps": 0.03,
+   "bumpScale": 0.5
+  },
+  "world": [
+   {
+    "colours": [
+     "#c8bca4",
+     "#d0c4ac"
+    ],
+    "share": 0.2,
+    "scale": 6,
+    "soft": 0.9
+   },
+   {
+    "colours": [
+     "#7a7a4a",
+     "#828250"
+    ],
+    "share": 0.12,
+    "scale": 5,
+    "soft": 0.8
+   }
+  ]
+ },
+ "stood": [
+  {
+   "id": "creeping-thyme",
+   "density": 0.3,
+   "size": [
+    0.7,
+    1.2
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.4,
+    "scale": 6
+   },
+   "reach": 20
+  },
+  {
+   "id": "rosemary",
+   "density": 0.05,
+   "size": [
+    0.6,
+    1
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.4,
+    "scale": 10
+   },
+   "reach": 35
+  },
+  {
+   "id": "lavender",
+   "density": 0.06,
+   "size": [
+    0.6,
+    1
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.4,
+    "scale": 10
+   },
+   "reach": 35
+  },
+  {
+   "id": "cistus",
+   "density": 0.06,
+   "size": [
+    0.6,
+    1
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.4,
+    "scale": 10
+   },
+   "reach": 35
+  },
+  {
+   "id": "juniper",
+   "density": 0.006,
+   "size": [
+    0.4,
+    0.7
+   ],
+   "clump": 0.5,
+   "reach": 45
+  },
+  {
+   "id": "dry-tuft",
+   "density": 0.1,
+   "size": [
+    0.6,
+    1
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.4,
+    "scale": 6
+   },
+   "reach": 25
+  },
+  {
+   "id": "rock-pile",
+   "density": 0.002,
+   "size": [
+    0.4,
+    0.8
+   ],
+   "reach": 45
+  }
+ ],
+ "trees": [
+  {
+   "id": "olive",
+   "density": 4
+  },
+  {
+   "id": "stone-pine",
+   "density": 2
+  }
+ ]
+}

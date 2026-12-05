@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "autumn-mix",
+  "name": "Autumn leaf mix",
+  "kind": "litter",
+  "seed": 316,
+  "structure": {
+    "radius": 1.1,
+    "leaves": 2800,
+    "brown": 0.75,
+    "green": 0.1,
+    "curl": 0.25,
+    "clumping": 0.55,
+    "edge": 0.8,
+    "tilt": 0.35
+  },
+  "foliage": {
+    "leafShape": "palmate",
+    "leafPack": "broadleaf",
+    "leafSize": 0.1,
+    "leafAspect": 0.8,
+    "sizeVary": 0.4,
+    "serration": 0.3
+  },
+  "surface": {
+    "autumn": "#b02810",
+    "leaf": "#c8b030"
+  }
+}

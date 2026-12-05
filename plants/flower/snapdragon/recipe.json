@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "snapdragon",
+  "name": "Snapdragon",
+  "kind": "flower",
+  "seed": 1907,
+  "structure": {"stems": 7, "stemHeight": 0.7, "stemRadius": 0.004, "bend": 0.1, "spacing": 0.05, "headType": "bell", "spire": 1, "flowers": 16, "petalCount": 5, "petalLength": 0.03, "petalWidth": 0.014, "petalCurl": 0.1, "headSize": 0.008, "tube": 0.45, "tubeFlare": 0.25, "lip": 0.8, "fill": 1, "colours": 3, "buds": 0.3, "basalLeaves": 0, "stemLeaves": 10, "leafTaper": 0.5},
+  "foliage": {"leafShape": "lanceolate", "leafAspect": 0.3, "leafSize": 0.06, "leafUp": 0.5},
+  "surface": {"bark": "#4a6e30", "leaf": "#3e6a30", "petal": "#e84a8a", "centre": "#f2d040"}
+}

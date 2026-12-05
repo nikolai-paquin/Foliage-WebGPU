@@ -1,0 +1,1 @@
+{"version":1,"id":"wood-melick","name":"Wood melick","kind":"grass","seed":4106,"structure":{"patchRadius":0.3,"density":1400,"height":0.32,"heightVary":0.35,"width":0.0035,"lean":0.55,"curl":0.45,"clumping":0.5,"seedHeads":3,"dryness":0.03},"surface":{"leaf":"#3e5f2a","straw":"#8a7a52"}}

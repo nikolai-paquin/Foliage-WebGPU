@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "shaggy-parasol",
+  "name": "Shaggy parasol",
+  "kind": "fungus",
+  "seed": 118,
+  "structure": {
+    "capShape": "convex",
+    "capSize": 0.07,
+    "capDepth": 0.45,
+    "stemHeight": 0.18,
+    "stemWidth": 0.13,
+    "bulb": 0.7,
+    "ring": 0.85,
+    "irregular": 0.4,
+    "count": 2,
+    "spread": 0.08,
+    "ageVary": 0.6,
+    "scales": 0.62,
+    "scaleSize": 0.12,
+    "scaleCurl": 0.8,
+    "scaleZone": 0.2,
+    "crown": 0.45,
+    "stemSurface": "scales",
+    "gills": 14,
+    "spots": 0.9
+  },
+  "surface": {
+    "cap": "#cfb48c",
+    "spot": "#7a5232",
+    "crown": "#6a4428",
+    "stem": "#e0d2bc",
+    "gill": "#f0e8dc"
+  }
+}

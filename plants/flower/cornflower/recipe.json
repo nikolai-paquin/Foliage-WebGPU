@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "cornflower",
+  "name": "Cornflower",
+  "kind": "flower",
+  "seed": 38,
+  "structure": {
+    "stems": 12,
+    "stemHeight": 0.6,
+    "petalCount": 10,
+    "petalLength": 0.016,
+    "petalWidth": 0.009,
+    "petalCurl": 0,
+    "headSize": 0.006,
+    "basalLeaves": 4,
+    "leafRise": -0.3,
+    "stemRadius": 0.002,
+    "bend": 0.4,
+    "branches": 2,
+    "leafScale": 0.6,
+    "stemLeaves": 14,
+    "buds": 0.3
+  },
+  "foliage": {
+    "leafShape": 1,
+    "leafAspect": 0.15,
+    "serration": 0,
+    "leafSize": 0.07,
+    "petiole": 0
+  },
+  "surface": {
+    "bark": "#6a8a5a",
+    "leaf": "#6a8a5a",
+    "petal": "#2f5ee8",
+    "centre": "#2a2a6a"
+  }
+}

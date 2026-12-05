@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "id": "jungle-tree-monstera",
+  "name": "Jungle tree with monstera",
+  "kind": "tree",
+  "seed": 41,
+  "structure": {
+    "height": 16.5,
+    "trunkRadius": 0.6,
+    "flare": 1,
+    "wander": 0.5,
+    "bareTrunk": 0.55,
+    "fork": 0.6,
+    "shape": 7,
+    "branches": 18,
+    "branchAngle": 62,
+    "branchLength": 0.55,
+    "sideBranches": 12,
+    "sideLength": 0.5,
+    "curve": 12,
+    "curveBack": -6,
+    "droop": 0.15,
+    "lightPull": 0.3,
+    "thinning": 0.7,
+    "flute": 0.8,
+    "gnarl": 0.1,
+    "flatTop": 0.2,
+    "bole": 0.9,
+    "levels": 4,
+    "twigs": 9,
+    "twigs4": 5,
+    "flatTwigs": 1,
+    "twigCards": 1
+  },
+  "foliage": {
+    "leafShape": "elliptic",
+    "leafSize": 0.175,
+    "leafAspect": 0.55,
+    "serration": 0,
+    "gloss": 0.7,
+    "leavesPerBranch": 26,
+    "evergreen": true,
+    "cluster": 1,
+    "clusterSize": 12
+  },
+  "surface": {
+    "bark": "#857c6c",
+    "leaf": "#33582a",
+    "barkType": "smooth",
+    "barkDeep": "#3a342b",
+    "barkAccent": "#a39d8d",
+    "lichen": 0.35,
+    "barkScale": 0.5,
+    "moss": 0.45,
+    "mossHeight": 5,
+    "mossTone": 0.3
+  },
+  "epiphytes": [
+    {
+      "type": "liana",
+      "leaf": "split",
+      "amount": 0.45,
+      "height": 8,
+      "seed": 4,
+      "colour": "#2c5226"
+    },
+    {
+      "type": "hanging-moss",
+      "amount": 0.5,
+      "height": 13,
+      "seed": 4,
+      "colour": "#7d8c5c"
+    }
+  ]
+}

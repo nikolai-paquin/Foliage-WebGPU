@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "fresh-fallen-limb",
+  "name": "Fresh-fallen limb",
+  "kind": "log",
+  "seed": 17,
+  "structure": { "form": "limb", "length": 2.6, "radius": 0.055, "forks": 3, "leafy": 0.8, "sink": 0 },
+  "surface": { "barkType": "smooth", "bark": "#6b6157", "leaf": "#8a5a2c" }
+}

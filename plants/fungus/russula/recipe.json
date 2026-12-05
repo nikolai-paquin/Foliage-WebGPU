@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "russula",
+  "name": "Russula (sickener)",
+  "kind": "fungus",
+  "seed": 2305,
+  "structure": {
+    "capSize": 0.045,
+    "capShape": "convex",
+    "capDepth": 0.15,
+    "stemHeight": 0.06,
+    "stemWidth": 0.15,
+    "bulb": 0,
+    "ring": 0,
+    "spots": 0,
+    "count": 4,
+    "spread": 0.1,
+    "ageVary": 0.8,
+    "irregular": 0.9,
+    "stemSurface": "smooth",
+    "gills": 10,
+    "club": 0.15,
+    "lean": 18,
+    "lobing": 5,
+    "crown": 0.35
+  },
+  "surface": {
+    "cap": "#b8142a",
+    "stem": "#f6f4ee",
+    "gill": "#f6f2e6",
+    "crown": "#7a0c18"
+  }
+}

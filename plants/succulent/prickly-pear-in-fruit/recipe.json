@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "prickly-pear-in-fruit",
+  "name": "Prickly pear in fruit",
+  "kind": "succulent",
+  "seed": 2303,
+  "structure": {
+    "form": "pads",
+    "height": 0.3,
+    "radius": 0.12,
+    "stems": 4,
+    "arms": 3,
+    "leafThick": 0.35,
+    "spines": 0.55,
+    "spineLength": 0.02,
+    "spineCount": 2,
+    "spineSpread": 0.3,
+    "glochids": 0.8,
+    "wool": 0.6,
+    "flowers": 0,
+    "fruit": 24
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafAspect": 0.3
+  },
+  "surface": {
+    "bark": "#5f8250",
+    "barkType": "smooth",
+    "barkRough": 0.1,
+    "barkDeep": "#3e5a36",
+    "barkAccent": "#5f8250",
+    "leaf": "#e6dcc0",
+    "petal": "#e8c040",
+    "centre": "#c01848"
+  }
+}

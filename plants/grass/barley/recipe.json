@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "barley",
+  "name": "Barley",
+  "kind": "grass",
+  "seed": 2714,
+  "structure": { "patchRadius": 0.45, "density": 1200, "height": 0.55, "heightVary": 0.15, "width": 0.009, "lean": 0.1, "curl": 0.25, "clumping": 0.3, "seedHeads": 150, "spike": 1, "spikeletSize": 0.8, "dryness": 0.25, "plume": 0.45, "head": "ear", "awns": 1.8, "culmLeaves": 2 },
+  "surface": { "leaf": "#8ea048", "straw": "#c8b070" }
+}

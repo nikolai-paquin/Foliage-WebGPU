@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "paddle-plant",
+  "name": "Paddle plant",
+  "kind": "succulent",
+  "seed": 12,
+  "structure": {
+    "form": "rosette",
+    "height": 0.14,
+    "stems": 2,
+    "leaves": 12,
+    "leafWidth": 0.42,
+    "leafThick": 0.1,
+    "spread": 0.7,
+    "paddle": 1,
+    "upright": 0.65,
+    "spines": 0,
+    "edge": 0.75
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafAspect": 0.3
+  },
+  "surface": {
+    "bark": "#7f9a78",
+    "barkType": "smooth",
+    "barkDeep": "#5e6e54",
+    "barkAccent": "#b83a36",
+    "leaf": "#90a284",
+    "barkRough": 0.03
+  },
+  "motion": {
+    "sway": 0,
+    "flutter": 0,
+    "stiffness": 1
+  }
+}

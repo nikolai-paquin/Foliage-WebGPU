@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "elkhorn-coral", "name": "Elkhorn coral", "kind": "aquatic", "seed": 51,
+  "structure": {"form": "coral-branch", "variant": "elkhorn", "height": 0.9, "spread": 1.4, "stems": 4, "radius": 0.065, "forks": 3, "polyp": 0.003, "tips": 0.6},
+  "surface": {"bark": "#9a7040", "barkRough": 0.85, "barkAccent": "#d8c090", "barkDeep": "#3a2a14"},
+  "motion": {"stiffness": 1, "sway": 0, "flutter": 0}
+}

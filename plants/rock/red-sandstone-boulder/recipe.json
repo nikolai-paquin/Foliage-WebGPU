@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "red-sandstone-boulder",
+  "name": "Red sandstone boulder",
+  "kind": "rock",
+  "seed": 2503,
+  "structure": {
+    "size": 2.4,
+    "height": 0.7,
+    "elongation": 1.5,
+    "roughness": 0.4,
+    "facets": 6,
+    "cutDepth": 0.25,
+    "smoothing": 0.25,
+    "sink": 0.15,
+    "fracture": 3
+  },
+  "surface": {
+    "rock": "#c0663a",
+    "rockDark": "#8a3322",
+    "band": "#d2a078",
+    "bands": 0.4
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "turkey-tail",
+  "name": "Turkey tail",
+  "kind": "fungus",
+  "seed": 2506,
+  "structure": {"form": "bracket", "count": 14, "capSize": 0.05, "capDepth": 0.05, "host": 0.11, "ageVary": 0.5, "wavy": 1, "rosette": 0.6, "zones": 1, "gills": 0},
+  "surface": {"cap": "#5a4634", "crown": "#8c8a86", "aged": "#3a3532", "spot": "#c9b48c", "stem": "#ece4d0", "gill": "#e6dcc6", "wood": "#a39580", "barkPack": "furrowed", "bark": "#5a4a3a"}
+}

@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "scarlet-elf-cup",
+  "name": "Scarlet elf cup",
+  "kind": "fungus",
+  "seed": 2107,
+  "structure": {
+    "capShape": "funnel",
+    "capSize": 0.022,
+    "capDepth": 1,
+    "stemHeight": 0.006,
+    "stemWidth": 0.3,
+    "bulb": 0,
+    "count": 6,
+    "spread": 0.06,
+    "lean": 25,
+    "ageVary": 0.5,
+    "irregular": 0.4,
+    "lobing": 0,
+    "hymenium": "smooth",
+    "gills": 0
+  },
+  "surface": {
+    "cap": "#d0121a",
+    "stem": "#f0c8c0",
+    "gill": "#f2d0c8"
+  }
+}

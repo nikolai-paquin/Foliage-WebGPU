@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": "ginkgo-litter",
+  "name": "Ginkgo litter",
+  "kind": "litter",
+  "seed": 217,
+  "structure": {
+    "radius": 1.0,
+    "leaves": 2000,
+    "brown": 0.05,
+    "green": 0,
+    "curl": 0.15,
+    "tilt": 0.25,
+    "clumping": 0.5,
+    "edge": 0.8
+  },
+  "foliage": {
+    "leafShape": "ginkgo",
+    "leafSize": 0.085,
+    "leafAspect": 1,
+    "serration": 0
+  },
+  "surface": {
+    "autumn": "#e0a000",
+    "leaf": "#8aa030"
+  }
+}

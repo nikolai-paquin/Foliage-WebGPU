@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "giant-bamboo",
+  "name": "Giant bamboo",
+  "kind": "bamboo",
+  "seed": 409,
+  "structure": {"height":15,"culms":11,"radius":0.075,"arch":0.5,"nodes":26,"branches":0.5,"branchLength":0.15,"shoots":2,"spread":0.7},
+  "foliage": {"leafSize":0.28,"leavesPerBranch":14,"leafShape":"lanceolate","leafAspect":0.25,"leafDroop":0.8,"fold":0.2,"edge":"smooth","serration":0},
+  "surface": {"bark":"#4e7a2e","barkType":"smooth","barkRough":0.08,"barkDeep":"#2e4a1a","barkAccent":"#b8c090","leaf":"#5a8a30"},
+  "motion": {"sway":0.4,"stiffness":0.6,"flutter":0.7}
+}

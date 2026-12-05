@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "peony",
+  "name": "Peony",
+  "kind": "flower",
+  "seed": 114,
+  "structure": {
+    "stems": 5,
+    "stemHeight": 0.65,
+    "stemRadius": 0.004,
+    "bend": 0.4,
+    "spacing": 0.05,
+    "headType": "cup",
+    "petalCount": 90,
+    "petalLength": 0.07,
+    "petalWidth": 0.06,
+    "petalCurl": 0.15,
+    "headSize": 0.024,
+    "whorls": 1,
+    "fill": 1,
+    "nod": 15,
+    "buds": 0.25,
+    "basalLeaves": 0,
+    "stemLeaves": 8,
+    "leafTaper": 0.6,
+    "ruffle": 0.8,
+    "leafDivide": 2,
+    "globe": 0.8
+  },
+  "foliage": {
+    "leafShape": "lanceolate",
+    "leafAspect": 0.5,
+    "serration": 0,
+    "edge": "smooth",
+    "leafSize": 0.24,
+    "petiole": 0.25,
+    "leafUp": 0.4,
+    "leafDroop": 0.5
+  },
+  "surface": {
+    "bark": "#5a7a3a",
+    "leaf": "#3e6a32",
+    "petal": "#d42a7c",
+    "centre": "#f2d048"
+  }
+}

@@ -1,0 +1,1 @@
+{"version":1,"id":"tide-wrack","name":"Tide wrack","kind":"litter","seed":3110,"structure":{"form":"drift","radius":1.5,"stretch":6,"height":0.25,"leaves":2500,"twigs":20,"clumping":0.7,"tilt":0.3,"curl":0.6,"green":0,"brown":1},"foliage":{"leafShape":"lanceolate","leafSize":0.1,"leafAspect":0.25},"surface":{"leaf":"#3a3020","autumn":"#241c10"}}

@@ -1,0 +1,181 @@
+{
+ "version": 1,
+ "id": "river-bank",
+ "name": "River bank",
+ "group": "Wet",
+ "span": 10,
+ "seed": 43,
+ "sky": "#c4d4e0",
+ "floor": {
+  "litter": [
+   {
+    "id": "algae-mat",
+    "share": 0.3
+   },
+   {
+    "id": "meadow-turf",
+    "share": 0.4
+   },
+   {
+    "id": "dry-turf",
+    "share": 0.3
+   }
+  ],
+  "soil": "#5a4c3a",
+  "bare": 0.5,
+  "patch": 1.2,
+  "macro": 0.12,
+  "stones": {
+   "share": 0.35,
+   "colours": [
+    "#8a8478",
+    "#6e6a62",
+    "#a49a88",
+    "#5a5650"
+   ],
+   "size": [
+    0.015,
+    0.07
+   ]
+  },
+  "relief": {
+   "bumps": 0.02,
+   "bumpScale": 0.2
+  },
+  "world": [
+   {
+    "colours": [
+     "#3a3226",
+     "#40372a"
+    ],
+    "share": 0.25,
+    "scale": 6,
+    "soft": 0.8,
+    "flat": 1
+   },
+   {
+    "colours": [
+     "#7a7468",
+     "#8a8274"
+    ],
+    "share": 0.2,
+    "scale": 5,
+    "soft": 0.7
+   }
+  ]
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "sedge",
+    "share": 0.5
+   },
+   {
+    "id": "meadow",
+    "share": 0.5
+   }
+  ],
+  "density": 0.8,
+  "radius": 50,
+  "amount": 0.45,
+  "patchiness": 0.9,
+  "scale": 4
+ },
+ "stood": [
+  {
+   "id": "club-rush",
+   "density": 0.08,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.3,
+    "scale": 9,
+    "mask": "wet"
+   },
+   "reach": 40
+  },
+  {
+   "id": "rosebay-willowherb",
+   "density": 0.12,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.35,
+    "scale": 10
+   },
+   "reach": 35
+  },
+  {
+   "id": "yellow-flag",
+   "density": 0.04,
+   "size": [
+    0.8,
+    1.1
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.2,
+    "scale": 10,
+    "mask": "wet"
+   }
+  },
+  {
+   "id": "marsh-marigold",
+   "density": 0.08,
+   "clump": 0.7,
+   "where": {
+    "patches": 0.25,
+    "scale": 8,
+    "mask": "wet"
+   }
+  },
+  {
+   "id": "horsetail",
+   "density": 0.1,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.3,
+    "scale": 8
+   }
+  },
+  {
+   "id": "river-stones",
+   "density": 0.02,
+   "size": [
+    0.7,
+    1.2
+   ],
+   "clump": 0.5,
+   "reach": 30
+  },
+  {
+   "id": "pebbles",
+   "density": 0.05,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.4,
+   "reach": 20
+  },
+  {
+   "id": "driftwood-branch",
+   "density": 0.003,
+   "size": [
+    0.7,
+    1
+   ],
+   "reach": 30
+  }
+ ]
+}

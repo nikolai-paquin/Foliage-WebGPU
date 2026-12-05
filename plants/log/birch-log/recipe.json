@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "birch-log",
+  "name": "Birch log",
+  "kind": "log",
+  "seed": 8,
+  "structure": {
+    "length": 2.6,
+    "radius": 0.13,
+    "endB": "sawn",
+    "peel": 0.15,
+    "stubs": 3,
+    "taper": 0.15
+  },
+  "surface": {
+    "barkType": "papery",
+    "bark": "#ddd8cc",
+    "barkDeep": "#1c1a18",
+    "barkRough": 0.3,
+    "barkAccent": "#cdbba8",
+    "wood": "#cdb58f",
+    "heart": 0.12,
+    "lichen": 0.25
+  }
+}

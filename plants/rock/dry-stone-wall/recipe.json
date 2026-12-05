@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": "dry-stone-wall",
+  "name": "Dry stone wall",
+  "kind": "rock",
+  "seed": 313,
+  "structure": {
+    "form": "wall",
+    "size": 1.2,
+    "height": 1.1,
+    "elongation": 3,
+    "beds": 5,
+    "joints": 4,
+    "roughness": 0.3,
+    "wear": 0.2,
+    "facets": 3,
+    "cutDepth": 0.15,
+    "sink": 0.05,
+    "tintVary": 0.8,
+    "count": 1,
+    "subdiv": 2
+  },
+  "surface": {
+    "barkPack": "slate",
+    "rock": "#8a857c"
+  }
+}

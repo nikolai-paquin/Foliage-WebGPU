@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "barberry",
+  "name": "Barberry",
+  "kind": "bush",
+  "seed": 501,
+  "structure": {"height":1.2,"stems":14,"spread":0.7,"envelope":"round","density":1,"droop":0.3,"thorns":10,"stemRadius":0.008},
+  "foliage": {"leafShape":"elliptic","leafSize":0.03,"leafAspect":0.6,"edge":"smooth","serration":0,"leavesPerBranch":30,"arrangement":"tufted","fold":0.1,"gloss":0.5,"cluster":0.9,"clusterSize":8,"fruit":60,"fruitSize":0.006,"fruitCluster":2,"fruitDroop":0.9},
+  "surface": {"leaf":"#4a1424","leafVariation":0.3,"centre":"#e0201a","bark":"#6a3a2a","barkType":"smooth","barkDeep":"#3a1e16","barkAccent":"#8a5a42","autumn":"#c0301a"}
+}

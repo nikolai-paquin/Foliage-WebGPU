@@ -1,0 +1,77 @@
+{
+ "version": 1,
+ "id": "barley-field",
+ "name": "Barley field",
+ "group": "Fields",
+ "span": 4,
+ "seed": 62,
+ "sky": "#cbd8e4",
+ "floor": {
+  "litter": [
+   {
+    "id": "dry-turf",
+    "share": 1
+   }
+  ],
+  "soil": "#6a5438",
+  "bare": 0.1,
+  "patch": 2,
+  "cover": 0.9,
+  "macro": 0.1,
+  "graze": {
+   "colour": "#8a8144"
+  },
+  "world": [
+   {
+    "colours": [
+     "#8a8450",
+     "#8e8854"
+    ],
+    "share": 0.25,
+    "scale": 12,
+    "soft": 1
+   }
+  ],
+  "relief": {
+   "ripples": {
+    "length": 0.17,
+    "height": 0.02,
+    "angle": 90,
+    "wander": 0.05
+   },
+   "bumps": 0.01,
+   "bumpScale": 0.06
+  }
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "barley",
+    "share": 1
+   }
+  ],
+  "density": 1,
+  "patchiness": 0,
+  "rows": {
+   "spacing": 0.17,
+   "angle": 0
+  },
+  "heads": 0.45
+ },
+ "stood": [
+  {
+   "id": "poppy",
+   "density": 0.03,
+   "clump": 0.6,
+   "where": {
+    "patches": 0.3,
+    "scale": 15
+   }
+  },
+  {
+   "id": "cornflower",
+   "density": 0.01,
+   "clump": 0.5
+  }
+ ]
+}

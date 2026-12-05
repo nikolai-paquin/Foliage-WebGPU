@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "stalagmites",
+  "name": "Stalagmites",
+  "kind": "rock",
+  "seed": 311,
+  "structure": {
+    "form": "pillar",
+    "count": 7,
+    "size": 0.64,
+    "spread": 1.6,
+    "sizeVary": 0.6,
+    "height": 3,
+    "elongation": 1,
+    "facets": 0,
+    "wear": 1,
+    "roughness": 0.05,
+    "sink": 0.1,
+    "point": 0.8,
+    "tintVary": 0.5,
+    "subdiv": 4,
+    "lean": 0
+  },
+  "surface": {
+    "rock": "#e8dcc0",
+    "rockDark": "#b8a888"
+  }
+}

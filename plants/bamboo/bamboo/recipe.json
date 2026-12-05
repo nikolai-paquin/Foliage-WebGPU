@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "bamboo",
+  "name": "Bamboo",
+  "kind": "bamboo",
+  "seed": 51,
+  "structure": {
+    "height": 8,
+    "culms": 34,
+    "radius": 0.026,
+    "arch": 0.8,
+    "nodes": 26,
+    "branchLength": 0.12,
+    "shoots": 8,
+    "branches": 0.8,
+    "grove": 1,
+    "spread": 0.9
+  },
+  "foliage": {
+    "leafSize": 0.3,
+    "leavesPerBranch": 11,
+    "leafShape": "lanceolate",
+    "leafAspect": 0.3,
+    "leafDroop": 0.8,
+    "fold": 0.2,
+    "edge": "smooth",
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#6e8a3a",
+    "barkType": "smooth",
+    "barkRough": 0.1,
+    "barkDeep": "#3f5520",
+    "barkAccent": "#a8b878",
+    "leaf": "#5a8a30"
+  },
+  "motion": {
+    "sway": 0.6,
+    "stiffness": 0.3,
+    "flutter": 0.7
+  }
+}

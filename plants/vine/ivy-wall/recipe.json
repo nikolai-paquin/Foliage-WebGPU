@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "ivy-wall", "name": "Ivy on a wall", "kind": "vine", "seed": 3,
+  "structure": { "form": "patch", "width": 3, "height": 2.4, "woody": 0.5 },
+  "surface": { "bark": "#5b4a38" },
+  "epiphytes": [{ "type": "ivy", "amount": 0.85, "height": 3, "seed": 4, "mass": 0.5 }]
+}

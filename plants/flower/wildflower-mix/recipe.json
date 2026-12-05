@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "wildflower-mix",
+  "name": "Wildflower mix",
+  "kind": "flower",
+  "seed": 42,
+  "structure": {
+    "stems": 20,
+    "stemHeight": 0.4,
+    "petalCount": 13,
+    "petalLength": 0.022,
+    "petalWidth": 0.007,
+    "petalCurl": 0.1,
+    "headSize": 0.006,
+    "basalLeaves": 4,
+    "colours": 3,
+    "stemRadius": 0.0016,
+    "bend": 0.5,
+    "branches": 0,
+    "stemLeaves": 10,
+    "buds": 0.25,
+    "seedHeads": 0.1
+  },
+  "foliage": {
+    "leafShape": 1,
+    "leafAspect": 0.25,
+    "serration": 0,
+    "leafSize": 0.04,
+    "petiole": 0
+  },
+  "surface": {
+    "bark": "#5c7f34",
+    "leaf": "#4d7a30",
+    "petal": "#f07a28",
+    "centre": "#e89a20"
+  }
+}

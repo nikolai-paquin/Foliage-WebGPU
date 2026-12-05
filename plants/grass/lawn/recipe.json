@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "lawn",
+  "name": "Lawn",
+  "kind": "grass",
+  "seed": 1,
+  "structure": { "patchRadius": 0.6, "density": 7800, "height": 0.09, "heightVary": 0.25, "width": 0.003, "lean": 0.2, "curl": 0.1, "clumping": 0.15, "dryness": 0.03 },
+  "surface": { "leaf": "#4f8a32" }
+}

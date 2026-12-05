@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "birch-litter",
+  "name": "Birch litter",
+  "kind": "litter",
+  "seed": 814,
+  "structure": { "leaves": 2000, "brown": 0.2, "green": 0.12, "curl": 0.15, "radius": 0.6, "edge": 0.8, "clumping": 0.7 },
+  "foliage": { "leafShape": "birch", "leafPack": "birch", "leafSize": 0.065, "leafAspect": 0.75, "serration": 0.6, "edge": "double" },
+  "surface": { "autumn": "#dcae1e", "leaf": "#55803a" }
+}

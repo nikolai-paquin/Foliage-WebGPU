@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "cattail",
+  "name": "Cattail",
+  "kind": "grass",
+  "seed": 1811,
+  "structure": {"patchRadius": 0.3, "density": 200, "height": 1.25, "heightVary": 0.25, "width": 0.022, "lean": 0.05, "curl": 0.1, "clumping": 0.7, "seedHeads": 9, "spike": 0, "spikeletSize": 2.4, "dryness": 0, "head": "club", "velvet": 1},
+  "surface": {"leaf": "#56703c", "straw": "#66402a"}
+}

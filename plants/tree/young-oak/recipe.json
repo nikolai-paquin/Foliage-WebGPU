@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "id": "young-oak",
+  "name": "Young oak",
+  "kind": "tree",
+  "seed": 2410,
+  "structure": {
+    "height": 5,
+    "trunkRadius": 0.08,
+    "flare": 0.25,
+    "wander": 0.25,
+    "bareTrunk": 0.25,
+    "fork": 0.1,
+    "shape": 1,
+    "branches": 12,
+    "branchAngle": 55,
+    "angleVary": 26,
+    "branchLength": 0.45,
+    "sideBranches": 5,
+    "sideLength": 0.5,
+    "twigs": 5,
+    "twigLength": 0.5,
+    "curve": 15,
+    "curveBack": -5,
+    "curveVary": 80,
+    "droop": 0.15,
+    "lightPull": 0.3,
+    "thinning": 0.8,
+    "crook2": 12,
+    "crook3": 14
+  },
+  "foliage": {
+    "leafShape": "white-oak",
+    "leafSize": 0.1,
+    "leafAspect": 0.75,
+    "serration": 0,
+    "leavesPerBranch": 30,
+    "cluster": 1,
+    "clusterSize": 10,
+    "clusterForm": "twig"
+  },
+  "surface": {
+    "bark": "#6a6258",
+    "barkType": "furrowed",
+    "barkPack": "furrowed",
+    "barkDeep": "#2e2822",
+    "barkAccent": "#8e8778",
+    "barkScale": 0.15,
+    "barkRough": 0.45,
+    "leaf": "#3e6a22",
+    "autumn": "#94441a"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "jsx": "react-jsx", "types": ["node"], "paths": { "@foliage/core/extras": ["../core/src/extras.ts"], "@foliage/core": ["../core/src/index.ts"], "@foliage/three/extras": ["../three/src/extras.ts"], "@foliage/three": ["../three/src/index.ts"] } },
+  "include": ["src", "test"]
+}

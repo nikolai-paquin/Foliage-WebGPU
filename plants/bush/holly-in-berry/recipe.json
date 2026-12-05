@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "holly-in-berry",
+  "name": "Holly in berry",
+  "kind": "bush",
+  "seed": 824,
+  "structure": {
+    "height": 2.4,
+    "stems": 6,
+    "spread": 0.5,
+    "envelope": "upright",
+    "density": 1
+  },
+  "foliage": {
+    "thickness": 0.6,
+    "gloss": 0.9,
+    "edge": "spiny",
+    "leafShape": "holly",
+    "lobes": 4,
+    "leafSize": 0.065,
+    "leafAspect": 0.85,
+    "serration": 1,
+    "leavesPerBranch": 36,
+    "fold": 0.4,
+    "cluster": 0.9,
+    "clusterSize": 7,
+    "evergreen": true,
+    "fruit": 160,
+    "fruitSize": 0.0085,
+    "fruitCluster": 9,
+    "fruitDroop": 0.55
+  },
+  "surface": {
+    "leaf": "#28482a",
+    "bark": "#6e6a5a",
+    "barkType": "smooth",
+    "barkPack": "smooth",
+    "barkDeep": "#3a3628",
+    "barkAccent": "#8e8a78",
+    "leafVariation": 0.15,
+    "centre": "#e8180c"
+  }
+}

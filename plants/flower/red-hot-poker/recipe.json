@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "red-hot-poker",
+  "name": "Red-hot poker",
+  "kind": "flower",
+  "seed": 2003,
+  "structure": {"stems": 4, "stemHeight": 1.0, "stemRadius": 0.006, "bend": 0.1, "spacing": 0.06, "headType": "bell", "spire": 1, "flowers": 45, "petalCount": 3, "petalLength": 0.035, "petalWidth": 0.01, "petalCurl": 0.2, "headSize": 0.005, "tube": 0.15, "tubeFlare": 0.15, "basalLeaves": 8, "leafScale": 1.6, "ombre": 0.8},
+  "foliage": {"leafShape": "linear", "leafAspect": 0.1, "serration": 0, "edge": "smooth"},
+  "surface": {"bark": "#5a8a40", "leaf": "#4a7a3a", "petal": "#e0300f", "centre": "#f2d030"}
+}

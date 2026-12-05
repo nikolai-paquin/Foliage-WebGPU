@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "bay-standard",
+  "name": "Bay standard",
+  "kind": "bush",
+  "seed": 2504,
+  "structure": {
+    "height": 2.0,
+    "stems": 1,
+    "spread": 0.4,
+    "envelope": "ball",
+    "density": 0.8,
+    "shear": 1,
+    "standard": 1.2,
+    "stemRadius": 0.022
+  },
+  "foliage": {
+    "leafShape": "elliptic",
+    "leafSize": 0.045,
+    "leafAspect": 0.38,
+    "serration": 0,
+    "edge": "wavy",
+    "fold": 0,
+    "gloss": 0.8,
+    "leavesPerBranch": 36,
+    "evergreen": true,
+    "cluster": 1,
+    "clusterSize": 8,
+    "leafUp": 0.3,
+    "leafScatter": 0.2
+  },
+  "surface": {
+    "leaf": "#22401c",
+    "bark": "#4e463a",
+    "barkType": "smooth",
+    "barkPack": "smooth",
+    "barkDeep": "#2a241c",
+    "barkAccent": "#6e6656"
+  }
+}

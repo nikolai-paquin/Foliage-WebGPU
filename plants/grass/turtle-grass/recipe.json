@@ -1,0 +1,1 @@
+{"version":1,"id":"turtle-grass","name":"Turtle grass","kind":"grass","seed":3107,"structure":{"patchRadius":0.35,"density":900,"height":0.3,"heightVary":0.35,"width":0.014,"lean":0.15,"curl":0.25,"clumping":0.6,"flow":0.2,"dryness":0},"surface":{"leaf":"#41692e"}}

@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "tropical",
+  "name": "Tropical rainforest",
+  "kind": "biome",
+  "about": "Lowland rainforest: emergent kapok and fig over palms, a closed understory of bananas, tree ferns and big-leaved aroids, on dark wet leaf litter.",
+  "layers": {
+    "canopy": { "pick": 3, "detail": 0.2, "plants": [
+      {"plant":"jungle-tree","density":0.5,"scale":[0.6,0.9],"weight":2},
+      {"plant":"kapok","density":0.2,"scale":[0.5,0.7],"ring":[0,0.75],"weight":0.8},
+      {"plant":"banyan","density":0.15,"scale":[0.5,0.7],"ring":[0,0.55],"weight":0.6},
+      {"plant":"areca-palm","density":0.6,"scale":[0.8,1.2],"weight":1.2},
+      {"plant":"jungle-tree-monstera","density":0.4,"scale":[0.6,0.9],"weight":1.2}
+    ]},
+    "understory": { "pick": 3, "detail": 0.3, "plants": [
+      {"plant":"banana","density":4,"detail":0.1,"scale":[0.8,1.1],"clumps":1,"spread":2.5,"weight":1.2},
+      {"plant":"tree-fern","density":4,"detail":0.05,"scale":[0.9,1.3],"clumps":0.8,"spread":3,"weight":1.2},
+      {"plant":"heliconia","density":10,"detail":0.2,"scale":[0.8,1.2],"clumps":1,"spread":2},
+      {"plant":"pandanus","density":2,"scale":[0.7,1],"weight":0.5},
+      {"plant":"young-palm","density":5,"scale":[0.7,1.2],"weight":0.6}
+    ]},
+    "ground": { "pick": 3, "detail": 0.3, "plants": [
+      {"plant":"elephant-ear","density":22,"scale":[1.3,1.9],"clumps":1.5,"spread":2.5,"weight":1.4},
+      {"plant":"monstera","density":20,"scale":[1.2,1.7],"clumps":1.5,"spread":2.5,"weight":1.2},
+      {"plant":"split-philodendron","density":16,"scale":[1.4,2],"clumps":1.2,"spread":2.5},
+      {"plant":"philodendron","density":20,"scale":[1.6,2.3],"clumps":1.2,"spread":2,"weight":0.8},
+      {"plant":"bird-of-paradise","density":8,"scale":[0.9,1.2],"clumps":0.8,"spread":2,"weight":0.6},
+      {"plant":"bromeliad","density":20,"scale":[1.5,2.2],"clumps":1,"spread":1.5,"weight":0.6},
+      {"plant":"boston-fern","density":12,"detail":0.1,"scale":[1.2,1.6],"clumps":1,"spread":2,"weight":0.8},
+      {"plant":"birds-nest-fern","density":8,"scale":[1.3,1.8],"clumps":0.8,"spread":1.5,"weight":0.6}
+    ]},
+    "litter": { "pick": 1, "plants": [
+      {"plant":"hollow-log","density":0.3,"scale":[1,1.3],"sink":0.04},
+      {"plant":"log-with-brackets","density":0.25,"scale":[1,1.3],"sink":0.04,"weight":0.7},
+      {"plant":"root-tangle","density":0.2,"scale":[1,1.4],"weight":0.4}
+    ]},
+    "accents": { "pick": 1, "plants": [
+      {"plant":"liana-drape","density":0.25,"scale":[1,1.3]},
+      {"plant":"mossy-boulder","density":0.3,"scale":[0.7,1.1],"sink":0.08,"tilt":10,"weight":0.3}
+    ]}
+  },
+  "ground": {"plant":false,"pack":"litter"},
+  "floor": {"plant":"jungle-floor","detail":0.03,"cover":2.8}
+}

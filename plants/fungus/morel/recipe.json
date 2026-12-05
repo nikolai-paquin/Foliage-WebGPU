@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "morel",
+  "name": "Morel",
+  "kind": "fungus",
+  "seed": 2505,
+  "structure": {"form": "cap", "count": 2, "spread": 0.05, "capSize": 0.022, "capDepth": 0.75, "stemHeight": 0.035, "stemWidth": 0.62, "bulb": 0.4, "gills": 0, "hymenium": "smooth", "lean": 8, "ageVary": 0.35, "pits": 1, "stemSurface": "smooth"},
+  "surface": {"cap": "#a8875a", "stem": "#eee6d4", "gill": "#d9c9ad", "aged": "#6a5030"}
+}

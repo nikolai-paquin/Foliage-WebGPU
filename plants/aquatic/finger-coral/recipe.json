@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "finger-coral", "name": "Finger coral", "kind": "aquatic", "seed": 21,
+  "structure": {"form": "coral-branch", "variant": "finger", "height": 0.16, "stems": 12, "radius": 0.02, "forks": 2, "plate": 0, "spread": 0.4, "polyp": 0.005, "tips": 0.5},
+  "surface": {"bark": "#7a6a40", "barkRough": 0.9, "barkAccent": "#a8966a", "barkDeep": "#3a2e18"},
+  "motion": {"stiffness": 1, "sway": 0, "flutter": 0}
+}

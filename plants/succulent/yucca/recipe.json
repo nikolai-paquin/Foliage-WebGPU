@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "yucca",
+  "name": "Yucca",
+  "kind": "succulent",
+  "seed": 184,
+  "structure": {
+    "form": "rosette",
+    "height": 0.8,
+    "leaves": 70,
+    "leafWidth": 0.06,
+    "leafThick": 0.25,
+    "spread": 0.55,
+    "spines": 0.1,
+    "spineLength": 0.012,
+    "stalk": 2.2,
+    "flowers": 16
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafAspect": 0.3
+  },
+  "surface": {
+    "bark": "#56704a",
+    "barkType": "smooth",
+    "barkRough": 0.05,
+    "barkDeep": "#38502f",
+    "barkAccent": "#56704a",
+    "leaf": "#6a5a3a",
+    "petal": "#efe8c6",
+    "centre": "#d6cc98"
+  },
+  "motion": {
+    "sway": 0,
+    "flutter": 0,
+    "stiffness": 1
+  }
+}

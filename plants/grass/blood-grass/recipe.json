@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "blood-grass",
+  "name": "Japanese blood grass",
+  "kind": "grass",
+  "seed": 2109,
+  "structure": {"patchRadius": 0.3, "density": 3000, "height": 0.45, "heightVary": 0.3, "width": 0.007, "lean": 0.08, "curl": 0.15, "clumping": 0.85, "seedHeads": 0, "dryness": 0.3},
+  "surface": {"leaf": "#b01818", "straw": "#5a8a2e"}
+}

@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "bristlecone-pine",
+  "name": "Bristlecone pine",
+  "kind": "tree",
+  "seed": 1910,
+  "structure": {
+    "height": 4.5,
+    "trunkRadius": 0.42,
+    "flare": 0.45,
+    "wander": 1,
+    "bareTrunk": 0.15,
+    "fork": 0.9,
+    "shape": 2,
+    "branches": 11,
+    "branchAngle": 60,
+    "angleVary": 45,
+    "branchLength": 0.8,
+    "sideBranches": 5,
+    "sideAngle": 50,
+    "sideLength": 0.5,
+    "twigs": 4,
+    "twigLength": 0.45,
+    "levels": 3,
+    "curve": 20,
+    "curveBack": -15,
+    "curveVary": 160,
+    "droop": 0.15,
+    "lightPull": 0.3,
+    "thinning": 0.6,
+    "taper": 0.55,
+    "twist": 0.9,
+    "gnarl": 0.8,
+    "bole": 0.4
+  },
+  "foliage": {
+    "leafShape": "pine",
+    "leafSize": 0.5,
+    "leafAspect": 0.7,
+    "leavesPerBranch": 20,
+    "fold": 0,
+    "petiole": 0,
+    "evergreen": true,
+    "cluster": 0.95,
+    "clusterSize": 7,
+    "tufts": 1.6
+  },
+  "surface": {
+    "bark": "#b08850",
+    "leaf": "#243a26",
+    "barkType": "stringy",
+    "barkPack": "none",
+    "barkDeep": "#4a2e18",
+    "barkAccent": "#dcc490",
+    "barkScale": 0.3,
+    "barkRough": 0.9,
+    "barkTwist": 0.6
+  },
+  "motion": {
+    "sway": 0.15,
+    "stiffness": 0.9
+  }
+}

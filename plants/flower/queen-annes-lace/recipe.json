@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "queen-annes-lace",
+  "name": "Queen Anne's lace",
+  "kind": "flower",
+  "seed": 2703,
+  "structure": {
+    "stems": 5,
+    "stemHeight": 0.8,
+    "headType": "umbel",
+    "petalCount": 5,
+    "petalLength": 0.0028,
+    "petalWidth": 0.0018,
+    "petalCurl": 0,
+    "headSize": 0.055,
+    "basalLeaves": 7,
+    "flowers": 24,
+    "umbellets": 9,
+    "spire": 0.02,
+    "leafScale": 0.6,
+    "stemRadius": 0.003,
+    "bend": 0.3,
+    "branches": 2,
+    "leafRise": -0.3,
+    "stemLeaves": 8,
+    "seedHeads": 0.15,
+    "leafDivide": 3,
+    "bracts": 9,
+    "blotch": 0.2
+  },
+  "foliage": {
+    "leafShape": "pinnate",
+    "leafAspect": 0.45,
+    "leafSize": 0.15,
+    "petiole": 0.25
+  },
+  "surface": {
+    "bark": "#6a8448",
+    "leaf": "#4c7636",
+    "petal": "#f4f2ec",
+    "centre": "#4a1a30"
+  }
+}

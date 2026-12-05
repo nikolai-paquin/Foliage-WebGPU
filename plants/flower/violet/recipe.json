@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "violet",
+  "name": "Sweet violet",
+  "kind": "flower",
+  "seed": 2008,
+  "structure": {"stems": 10, "stemHeight": 0.08, "stemRadius": 0.001, "bend": 0.4, "spacing": 0.02, "headType": "cup", "petalCount": 5, "petalLength": 0.009, "petalWidth": 0.008, "petalCurl": 1.7, "headSize": 0.002, "blotch": 0.15, "nod": 70, "buds": 0.15, "basalLeaves": 2, "leafRise": -0.5, "leafScale": 1.4},
+  "foliage": {"leafShape": "cordate", "leafAspect": 0.85, "tip": "rounded", "serration": 0.2},
+  "surface": {"bark": "#5a7a3a", "leaf": "#2e5a28", "petal": "#3a1a8a", "centre": "#e8e0f0"}
+}

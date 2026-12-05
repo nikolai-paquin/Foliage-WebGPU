@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "maidenhair",
+  "name": "Maidenhair fern",
+  "kind": "fern",
+  "seed": 24,
+  "structure": {
+    "fronds": 14,
+    "frondLength": 0.45,
+    "stipe": 0.45,
+    "arch": 0.6,
+    "pinnaePairs": 8,
+    "pinnaLength": 0.3,
+    "pinnaAngle": 75,
+    "taper": 0.6,
+    "bipinnate": 1,
+    "seasonal": true,
+    "spread": 0.8,
+    "wiry": true,
+    "bladeTilt": 0.6,
+    "pinnaDroop": 0.5,
+    "colony": 0.15
+  },
+  "foliage": {
+    "leafShape": "ginkgo",
+    "leafAspect": 1,
+    "serration": 0.45,
+    "edge": "spiny",
+    "tip": "rounded",
+    "base": "wedge"
+  },
+  "surface": {
+    "leaf": "#4e7a3a",
+    "bark": "#1a120e"
+  }
+}

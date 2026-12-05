@@ -1,0 +1,213 @@
+{
+ "version": 1,
+ "id": "black-sand-beach",
+ "name": "Black sand beach",
+ "group": "Shore",
+ "span": 6,
+ "seed": 201,
+ "sky": "#c8d4de",
+ "floor": {
+  "litter": [],
+  "soil": "#2c2a28",
+  "bare": 1,
+  "stones": {
+   "share": 0.02,
+   "colours": [
+    "#a8a49a",
+    "#8e8a82",
+    "#c4beb2",
+    "#e6dece",
+    "#4a4c34"
+   ],
+   "size": [
+    0.006,
+    0.04
+   ]
+  },
+  "paint": [
+   {
+    "colours": [
+     "#4a4a30",
+     "#5a5848",
+     "#8a867c",
+     "#1a1918"
+    ],
+    "share": 0.18,
+    "scale": 1.2,
+    "dot": 0.008
+   },
+   {
+    "colours": [
+     "#d8d0c0",
+     "#a8a296"
+    ],
+    "share": 0.015,
+    "scale": 2,
+    "dot": 0.01
+   }
+  ],
+  "relief": {
+   "ripples": {
+    "length": 0.11,
+    "height": 0.005,
+    "angle": 75,
+    "wander": 0.5
+   },
+   "bumps": 0.025,
+   "bumpScale": 1.2
+  },
+  "world": [
+   {
+    "colours": [
+     "#1c1b1a",
+     "#201e1c"
+    ],
+    "share": 0.3,
+    "scale": 6,
+    "soft": 0.8,
+    "flat": 0.6,
+    "rough": 0.3
+   },
+   {
+    "colours": [
+     "#3a3835",
+     "#403d39"
+    ],
+    "share": 0.2,
+    "scale": 8,
+    "soft": 1
+   },
+   {
+    "colours": [
+     "#45413c",
+     "#4a463f"
+    ],
+    "share": 0.03,
+    "scale": 3,
+    "soft": 0.7
+   }
+  ],
+  "macro": 0.12
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "sedge",
+    "share": 1
+   }
+  ],
+  "density": 0.7,
+  "radius": 50,
+  "amount": 0.12,
+  "patchiness": 1,
+  "scale": 3
+ },
+ "stood": [
+  {
+   "id": "tide-wrack",
+   "density": 1.2,
+   "size": [
+    0.6,
+    1.1
+   ],
+   "where": {
+    "patches": 0.7,
+    "scale": 5
+   },
+   "reach": 50,
+   "line": {
+    "angle": 0,
+    "offset": -6,
+    "lines": 1,
+    "wander": 1.6,
+    "length": 24,
+    "width": 1.1,
+    "turn": 25
+   }
+  },
+  {
+   "id": "driftwood-branch",
+   "density": 0.01,
+   "size": [
+    0.7,
+    1.1
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.15,
+    "scale": 25
+   },
+   "reach": 35
+  },
+  {
+   "id": "driftwood",
+   "density": 0.002,
+   "size": [
+    0.7,
+    1
+   ],
+   "clump": 0.5,
+   "where": {
+    "patches": 0.12,
+    "scale": 25
+   },
+   "reach": 40
+  },
+  {
+   "id": "shell-scatter",
+   "density": 0.03,
+   "size": [
+    0.7,
+    1.1
+   ],
+   "clump": 0.4,
+   "where": {
+    "patches": 0.3,
+    "scale": 8
+   },
+   "reach": 12
+  },
+  {
+   "id": "pebbles",
+   "density": 0.06,
+   "size": [
+    0.8,
+    1.4
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.2,
+    "scale": 14
+   },
+   "reach": 25
+  },
+  {
+   "id": "creeping-juniper",
+   "density": 0.03,
+   "size": [
+    0.7,
+    1.2
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.25,
+    "scale": 14
+   },
+   "reach": 35
+  },
+  {
+   "id": "sea-holly",
+   "density": 0.01,
+   "size": [
+    0.8,
+    1.1
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.2,
+    "scale": 10
+   },
+   "far": "none"
+  }
+ ]
+}

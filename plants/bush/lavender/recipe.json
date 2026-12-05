@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "id": "lavender",
+  "name": "Lavender",
+  "kind": "bush",
+  "seed": 23,
+  "structure": {
+    "height": 0.45,
+    "stems": 16,
+    "spread": 0.85,
+    "envelope": "round",
+    "density": 0.7,
+    "droop": 0,
+    "stemRadius": 0.004
+  },
+  "foliage": {
+    "edge": "smooth",
+    "leafShape": "linear",
+    "leafSize": 0.025,
+    "leafAspect": 0.25,
+    "serration": 0,
+    "leavesPerBranch": 28,
+    "leafUp": 0.9,
+    "fold": 0,
+    "cluster": 0.9,
+    "clusterSize": 12,
+    "evergreen": true,
+    "fuzz": 0.2,
+    "gloss": 0.2,
+    "panicles": 150,
+    "panicleLength": 0.08,
+    "panicleWidth": 0.16,
+    "panicleFlowers": 12,
+    "panicleHang": 0,
+    "panicleShape": "spike",
+    "floretSize": 0.75,
+    "peduncle": 0.14
+  },
+  "surface": {
+    "leaf": "#7a8e70",
+    "petal": "#6a4ea8",
+    "bark": "#76806a",
+    "barkType": "smooth",
+    "barkPack": "smooth",
+    "barkDeep": "#3a3028",
+    "barkAccent": "#8a7a66",
+    "leafVariation": 0.3
+  }
+}

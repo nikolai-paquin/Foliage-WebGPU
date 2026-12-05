@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "aster",
+  "name": "Aster",
+  "kind": "flower",
+  "seed": 1903,
+  "structure": {"stems": 7, "stemHeight": 0.6, "stemRadius": 0.004, "bend": 0.4, "spacing": 0.06, "headType": "daisy", "petalCount": 22, "petalLength": 0.042, "petalWidth": 0.0075, "petalCurl": 0.15, "headSize": 0.011, "branches": 4, "buds": 0.15, "basalLeaves": 0, "stemLeaves": 20, "leafTaper": 0.4},
+  "foliage": {"leafShape": "lanceolate", "leafAspect": 0.5, "leafSize": 0.09, "leafUp": 0.3, "leafDroop": 0.3},
+  "surface": {"bark": "#4a6a30", "leaf": "#3e6a32", "petal": "#9868dc", "centre": "#f2b818"}
+}

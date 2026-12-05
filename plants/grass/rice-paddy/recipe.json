@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "rice-paddy",
+  "name": "Rice",
+  "kind": "grass",
+  "seed": 1813,
+  "structure": {"patchRadius": 0.45, "density": 1500, "height": 0.65, "heightVary": 0.1, "width": 0.008, "lean": 0.05, "curl": 0.2, "clumping": 0.6, "seedHeads": 60, "spike": 0.9, "spikeletSize": 1.1, "dryness": 0.05, "plume": 0.4, "culmLeaves": 0},
+  "surface": {"leaf": "#5aa03a", "straw": "#d4b040"}
+}

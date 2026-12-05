@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "starfish", "name": "Common starfish", "kind": "aquatic", "seed": 70,
+  "structure": {"form": "anemone", "variant": "star", "height": 0.025, "spread": 0.2, "stems": 5, "crinkle": 0.15, "polyp": 0.003, "tips": 0.3},
+  "surface": {"bark": "#c05a20", "barkRough": 0.8, "barkAccent": "#e0a060", "barkDeep": "#5a2008"},
+  "motion": {"stiffness": 1, "sway": 0, "flutter": 0}
+}

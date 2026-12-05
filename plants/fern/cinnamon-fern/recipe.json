@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "cinnamon-fern",
+  "name": "Cinnamon fern",
+  "kind": "fern",
+  "seed": 2504,
+  "structure": {
+    "fronds": 11,
+    "frondLength": 1.05,
+    "stipe": 0.2,
+    "arch": 0.5,
+    "pinnaePairs": 32,
+    "pinnaLength": 0.13,
+    "pinnaAngle": 74,
+    "taper": 0.8,
+    "bipinnate": 0,
+    "spread": 0.55,
+    "pinnaDroop": 0.12,
+    "fertileFronds": 5
+  },
+  "foliage": {
+    "leafShape": 1,
+    "leafAspect": 0.42,
+    "fold": 0.25,
+    "serration": 0.6
+  },
+  "surface": {
+    "leaf": "#5f9438",
+    "bark": "#7a6a3e"
+  }
+}

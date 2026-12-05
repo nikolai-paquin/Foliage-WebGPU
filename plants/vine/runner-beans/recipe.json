@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "runner-beans", "name": "Runner beans on poles", "kind": "vine", "seed": 2,
+  "structure": { "form": "trellis", "width": 1.8, "height": 2.2, "posts": 4, "wires": 0, "leafSize": 0.11, "fruit": 8, "fruitSize": 0.22, "fruitLength": 1, "twine": -1 },
+  "surface": { "bark": "#8a7a58", "barkType": "smooth", "petal": "#d8331f", "centre": "#5f8a2e" },
+  "epiphytes": [{ "type": "flowering", "amount": 0.8, "height": 2, "seed": 5, "leaf": "heart", "colour": "#3f6828" }]
+}

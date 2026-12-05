@@ -1,0 +1,178 @@
+{
+ "version": 1,
+ "id": "lava-field",
+ "name": "Lava field",
+ "group": "Open land",
+ "span": 6,
+ "seed": 224,
+ "sky": "#c4ccd4",
+ "floor": {
+  "litter": [],
+  "soil": "#2a2724",
+  "bare": 1,
+  "patch": 1.2,
+  "macro": 0.15,
+  "stones": {
+   "share": 0.35,
+   "colours": [
+    "#34312c",
+    "#3e3a34",
+    "#48433c",
+    "#26231f"
+   ],
+   "size": [
+    0.02,
+    0.14
+   ]
+  },
+  "relief": {
+   "bumps": 0.08,
+   "bumpScale": 0.9
+  },
+  "world": [
+   {
+    "colours": [
+     "#1e1c1a",
+     "#221f1c"
+    ],
+    "share": 0.2,
+    "scale": 6,
+    "soft": 0.8
+   },
+   {
+    "colours": [
+     "#4a4c40",
+     "#505246"
+    ],
+    "share": 0.08,
+    "scale": 4,
+    "soft": 0.8
+   }
+  ],
+  "clump": 0.9,
+  "paint": [
+   {
+    "colours": [
+     "#8a8c76",
+     "#9a9a84",
+     "#6e7458"
+    ],
+    "share": 0.12,
+    "scale": 2,
+    "dot": 0.03
+   }
+  ]
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "dry-tuft",
+    "share": 0.6
+   },
+   {
+    "id": "sedge",
+    "share": 0.4
+   }
+  ],
+  "density": 0.5,
+  "radius": 40,
+  "amount": 0.18,
+  "patchiness": 1,
+  "scale": 2.5
+ },
+ "stood": [
+  {
+   "id": "polypody",
+   "density": 0.3,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.85,
+   "where": {
+    "patches": 0.5,
+    "scale": 6
+   },
+   "reach": 25
+  },
+  {
+   "id": "sword-fern",
+   "density": 0.1,
+   "size": [
+    0.7,
+    1.0
+   ],
+   "clump": 0.85,
+   "where": {
+    "patches": 0.4,
+    "scale": 8
+   },
+   "reach": 30
+  },
+  {
+   "id": "hens-and-chicks",
+   "density": 0.15,
+   "size": [
+    0.8,
+    1.3
+   ],
+   "clump": 0.9,
+   "where": {
+    "patches": 0.3,
+    "scale": 5
+   },
+   "reach": 15
+  },
+  {
+   "id": "sedum",
+   "density": 0.08,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.85,
+   "where": {
+    "patches": 0.3,
+    "scale": 6
+   },
+   "reach": 15
+  },
+  {
+   "id": "moss-clump",
+   "density": 0.1,
+   "size": [
+    0.8,
+    1.4
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.25,
+    "scale": 5
+   },
+   "reach": 10
+  },
+  {
+   "id": "fiddlehead",
+   "density": 0.03,
+   "size": [
+    0.7,
+    1
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.2,
+    "scale": 8
+   },
+   "reach": 15
+  },
+  {
+   "id": "rock-pile",
+   "density": 0.002,
+   "size": [
+    0.5,
+    0.9
+   ],
+   "reach": 40
+  }
+ ]
+}

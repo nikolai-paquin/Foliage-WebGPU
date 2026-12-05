@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "hibiscus",
+  "name": "Hibiscus",
+  "kind": "bush",
+  "seed": 186,
+  "structure": {"height":2.5,"stems":6,"spread":0.6,"envelope":"round","density":0.55,"droop":0.2},
+  "foliage": {"leafShape":"ovate","leafSize":0.1,"leafAspect":0.7,"serration":0.3,"leavesPerBranch":20,"fold":0.2,"gloss":0.75,"cluster":0.85,"clusterSize":6,"evergreen":true,"panicles":18,"panicleLength":0.14,"panicleWidth":0.6,"panicleFlowers":5,"panicleHang":0,"panicleShape":"dome","floretSize":3.2,"blossom":0},
+  "surface": {"leaf":"#2e5a22","petal":"#d81c24","centre":"#f0d040","bark":"#7a6a54","barkType":"smooth","barkPack":"smooth","barkDeep":"#3e3428","barkAccent":"#9a8a72"}
+}

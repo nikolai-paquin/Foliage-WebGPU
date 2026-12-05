@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "id": "pond-margin",
+  "name": "Pond margin",
+  "kind": "scene",
+  "seed": 984,
+  "radius": 4,
+  "items": [
+    {"plant": "water-lily", "count": 7, "minScale": 0.8, "maxScale": 1.2, "detail": 0.4, "variants": 1, "inWater": "float", "ring": [0.2, 0.8], "clumps": 2, "spread": 0.8},
+    {"plant": "reeds", "count": 9, "minScale": 0.9, "maxScale": 1.3, "detail": 0.3, "variants": 1, "inWater": true, "ring": [0.8, 1], "arc": [150, 390], "clumps": 3, "spread": 0.8},
+    {"plant": "club-rush", "count": 4, "minScale": 0.9, "maxScale": 1.2, "detail": 0.3, "variants": 1, "inWater": true, "ring": [0.75, 1], "arc": [180, 330]},
+    {"plant": "hornwort", "count": 5, "minScale": 0.8, "maxScale": 1.2, "detail": 0.4, "variants": 1, "inWater": true, "ring": [0.1, 0.7]},
+    {"plant": "water-milfoil", "count": 3, "minScale": 0.8, "maxScale": 1.1, "detail": 0.4, "variants": 1, "inWater": true, "ring": [0.2, 0.7]},
+    {"plant": "sedge", "count": 8, "minScale": 0.9, "maxScale": 1.3, "detail": 0.3, "variants": 1, "ring": [0.75, 1], "clumps": 3, "spread": 0.8}
+  ],
+  "water": {"radius": [2.2, 1.8], "offset": [0.2, 0.15], "shape": 0.4, "murk": 0.6, "ripple": 0.15, "sky": "#6d7c88"},
+  "ground": {"pack": "mud", "detail": 0.03, "spacing": 0.9}
+}

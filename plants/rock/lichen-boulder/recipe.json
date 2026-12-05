@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "lichen-boulder",
+  "name": "Lichen boulder",
+  "kind": "rock",
+  "seed": 2504,
+  "structure": {
+    "size": 1.2,
+    "height": 0.7,
+    "roughness": 0.45,
+    "facets": 6,
+    "cutDepth": 0.25,
+    "smoothing": 0.3,
+    "sink": 0.2
+  },
+  "surface": {
+    "barkPack": "granite",
+    "rock": "#8c8a84",
+    "crust": 0.7,
+    "mossSide": 270
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "cotton-grass",
+  "name": "Cotton grass",
+  "kind": "grass",
+  "seed": 2503,
+  "structure": {"patchRadius": 0.35, "density": 1600, "height": 0.3, "heightVary": 0.35, "width": 0.003, "lean": 0.45, "curl": 0.5, "clumping": 0.8, "seedHeads": 30, "dryness": 0.12, "spikeletSize": 1.1, "plume": 0.3, "head": "tuft"},
+  "surface": {"leaf": "#5a7040", "straw": "#a8875a", "headColour": "#f2f0ea"}
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "wild-meadow",
+  "name": "Wild meadow",
+  "kind": "grass",
+  "seed": 17,
+  "structure": { "patchRadius": 0.7, "density": 4200, "height": 0.7, "heightVary": 1, "width": 0.005, "lean": 0.4, "curl": 0.35, "clumping": 0.35, "seedHeads": 90, "dryness": 0.22, "culmLeaves": 1 },
+  "surface": { "leaf": "#5a7f30" }
+}

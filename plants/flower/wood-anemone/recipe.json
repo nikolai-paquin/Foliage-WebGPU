@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "wood-anemone",
+  "name": "Wood anemone",
+  "kind": "flower",
+  "seed": 2308,
+  "structure": {
+    "stems": 20,
+    "stemHeight": 0.12,
+    "stemRadius": 0.0012,
+    "bend": 0.4,
+    "spacing": 0.03,
+    "headType": "cup",
+    "petalCount": 6,
+    "petalLength": 0.016,
+    "petalWidth": 0.009,
+    "petalCurl": 1.6,
+    "headSize": 0.003,
+    "stamens": 20,
+    "nod": 20,
+    "buds": 0.1,
+    "basalLeaves": 0,
+    "stemLeaves": 3,
+    "leafTaper": 0,
+    "leafDivide": 2
+  },
+  "foliage": {
+    "leafShape": "palmate",
+    "lobes": 3,
+    "leafAspect": 0.8,
+    "leafSize": 0.03,
+    "petiole": 0.3,
+    "leavesPerNode": 3,
+    "leafUp": 0.5,
+    "leafDroop": 0.2
+  },
+  "surface": {
+    "bark": "#6a5a4a",
+    "leaf": "#3e6a30",
+    "petal": "#f8f6f0",
+    "centre": "#e8c020"
+  }
+}

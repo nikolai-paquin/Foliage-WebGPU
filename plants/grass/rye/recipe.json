@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "rye",
+  "name": "Rye",
+  "kind": "grass",
+  "seed": 1909,
+  "structure": {"patchRadius": 0.4, "density": 220, "height": 1.1, "heightVary": 0.1, "width": 0.007, "lean": 0.06, "curl": 0.3, "clumping": 0, "seedHeads": 76, "spike": 1, "spikeletSize": 1.7, "dryness": 0.1, "plume": 0.5, "head": "ear", "awns": 0.55, "culmLeaves": 2},
+  "surface": {"leaf": "#5a8070", "straw": "#86906c"}
+}

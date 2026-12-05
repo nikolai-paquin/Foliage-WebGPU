@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "stinkhorn",
+  "name": "Stinkhorn",
+  "kind": "fungus",
+  "seed": 2403,
+  "structure": {
+    "capShape": "bell",
+    "capSize": 0.014,
+    "capDepth": 0.6,
+    "stemHeight": 0.14,
+    "stemWidth": 1,
+    "bulb": 1,
+    "ring": 0,
+    "count": 2,
+    "spread": 0.05,
+    "lean": 10,
+    "ageVary": 0.3,
+    "irregular": 0.2,
+    "stemSurface": "net",
+    "hymenium": "smooth",
+    "gills": 0
+  },
+  "surface": {
+    "cap": "#3a3418",
+    "crown": "#f0ece0",
+    "stem": "#f2eee2",
+    "spot": "#d8d0bc",
+    "gill": "#3a3620"
+  }
+}

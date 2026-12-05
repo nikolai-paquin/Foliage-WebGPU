@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "mediterranean",
+  "name": "Mediterranean",
+  "kind": "biome",
+  "about": "Garrigue on limestone: a dry, stony floor of straw-coloured turf, lavender, rosemary and rock-rose massed in drifts, thyme between, an olive and a cypress or two.",
+  "layers": {
+    "canopy": { "pick": 2, "detail": 0.2, "plants": [
+      {"plant":"olive","density":0.5,"scale":[0.6,0.9],"weight":3},
+      {"plant":"cypress","density":0.4,"scale":[0.5,0.8],"weight":3},
+      {"plant":"stone-pine","density":0.08,"scale":[0.5,0.7],"detail":0.1,"weight":0.2},
+      {"plant":"holm-oak","density":0.15,"scale":[0.5,0.8],"detail":0.1,"weight":0.2}
+    ]},
+    "understory": { "pick": 3, "detail": 0.1, "plants": [
+      {"plant":"lavender","density":14,"scale":[0.9,1.3],"clumps":1.5,"spread":4,"weight":4},
+      {"plant":"rosemary","density":5,"scale":[0.8,1.2],"clumps":1,"spread":3.5,"weight":3},
+      {"plant":"cistus","density":4,"scale":[0.6,0.9],"clumps":0.8,"spread":4,"weight":3},
+      {"plant":"broom","density":0.6,"scale":[0.7,1]}
+    ]},
+    "ground": { "pick": 3, "detail": 0.1, "plants": [
+      {"plant":"dry-tuft","density":10,"scale":[1,1.5],"weight":2},
+      {"plant":"creeping-thyme","density":4,"scale":[1,1.4],"clumps":1,"spread":3,"weight":2},
+      {"plant":"poppy","density":3,"scale":[1,1.3],"clumps":0.5,"spread":3},
+      {"plant":"fennel","density":0.6,"scale":[0.8,1.1],"weight":0.5}
+    ]},
+    "accents": { "pick": 3, "plants": [
+      {"plant":"boulder","density":0.8,"scale":[0.3,0.65],"sink":0.15},
+      {"plant":"slab","density":0.3,"scale":[0.6,1]},
+      {"plant":"rock-pile","density":0.2,"scale":[0.7,1]}
+    ]}
+  },
+  "ground": {"plant":false,"pack":"stony"},
+  "floor": {"plant":"dry-turf","detail":0.05,"cover":1.6}
+}

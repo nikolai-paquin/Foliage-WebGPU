@@ -1,0 +1,7 @@
+{
+  "version": 1, "id": "dulse", "name": "Dulse", "kind": "aquatic", "seed": 60,
+  "structure": {"form": "weed", "variant": "dulse", "height": 0.3, "stems": 6, "radius": 0.0025, "bladeWidth": 0.07, "forks": 2, "crinkle": 0.35, "current": 0.2, "spread": 0.08},
+  "foliage": {"leafShape": "ovate", "leafAspect": 0.6, "veinStrength": 0.1, "gloss": 0.45},
+  "surface": {"bark": "#4a1424", "leaf": "#7a2242", "leafVariation": 0.25, "barkRough": 0.4},
+  "motion": {"stiffness": 0.15, "sway": 0.85, "flutter": 0.12}
+}

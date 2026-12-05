@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "fennel",
+  "name": "Fennel",
+  "kind": "flower",
+  "seed": 2704,
+  "structure": {
+    "stems": 7,
+    "stemHeight": 1.6,
+    "headType": "umbel",
+    "petalCount": 5,
+    "petalLength": 0.0018,
+    "petalWidth": 0.0016,
+    "petalCurl": 0,
+    "headSize": 0.07,
+    "basalLeaves": 10,
+    "flowers": 16,
+    "umbellets": 8,
+    "spire": 0.12,
+    "leafScale": 0.9,
+    "stemRadius": 0.008,
+    "bend": 0.15,
+    "branches": 1,
+    "stemLeaves": 12,
+    "leafDivide": 7,
+    "leafTaper": 0.3
+  },
+  "foliage": {
+    "leafShape": "pine",
+    "leafAspect": 0.8,
+    "leafSize": 0.35,
+    "petiole": 0.3,
+    "leafUp": 0.5,
+    "leafDroop": 0.5
+  },
+  "surface": {
+    "bark": "#7a9a5a",
+    "leaf": "#6a9a4a",
+    "petal": "#d8c43a",
+    "centre": "#c8b030"
+  }
+}

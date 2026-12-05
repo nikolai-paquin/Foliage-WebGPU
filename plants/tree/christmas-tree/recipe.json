@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "christmas-tree",
+  "name": "Christmas tree",
+  "kind": "tree",
+  "seed": 2336,
+  "structure": {
+    "height": 2.1,
+    "trunkRadius": 0.05,
+    "flare": 0.2,
+    "wander": 0.04,
+    "bareTrunk": 0.04,
+    "fork": 0,
+    "shape": 0,
+    "branches": 40,
+    "whorl": 5,
+    "branchAngle": 82,
+    "angleVary": 6,
+    "branchLength": 0.42,
+    "sideBranches": 12,
+    "sideAngle": 50,
+    "sideLength": 0.5,
+    "levels": 2,
+    "curve": -6,
+    "curveBack": 18,
+    "curveVary": 8,
+    "droop": 0.2,
+    "lightPull": 0.3,
+    "thinning": 1
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafSize": 0.28,
+    "leafAspect": 0.65,
+    "leavesPerBranch": 90,
+    "fold": 0,
+    "petiole": 0,
+    "evergreen": true,
+    "newGrowth": 0.3,
+    "newGrowthColour": "#7aa65a",
+    "cluster": 0.95,
+    "clusterSize": 9,
+    "tufts": 3
+  },
+  "surface": {
+    "leaf": "#2f5e30",
+    "bark": "#6e5848",
+    "barkType": "plated",
+    "barkPack": "plated",
+    "barkDeep": "#2a201c",
+    "barkAccent": "#8a7a70",
+    "barkScale": 0.2,
+    "leafVariation": 0.15
+  },
+  "motion": {
+    "sway": 0.3,
+    "stiffness": 0.7
+  }
+}

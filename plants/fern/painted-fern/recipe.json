@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "painted-fern",
+  "name": "Painted fern",
+  "kind": "fern",
+  "seed": 407,
+  "structure": {"fronds":14,"frondLength":0.5,"arch":0.6,"pinnaePairs":18,"pinnaLength":0.15,"pinnaAngle":65,"taper":0.8,"bipinnate":0.8,"spread":0.75,"stipe":0.25,"pinnaDroop":0.25},
+  "foliage": {"leafShape":0,"leafAspect":0.55,"fold":0.2,"serration":0.4,"gloss":0.3},
+  "surface": {"leaf":"#9aa894","bark":"#6a2a3e","leafVariation":0.25}
+}

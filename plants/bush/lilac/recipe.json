@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "lilac",
+  "name": "Lilac",
+  "kind": "bush",
+  "seed": 110,
+  "structure": {
+    "height": 3,
+    "stems": 8,
+    "spread": 0.55,
+    "envelope": "upright",
+    "density": 0.8,
+    "droop": 0.2
+  },
+  "foliage": {
+    "leafShape": "cordate",
+    "leafSize": 0.08,
+    "leafAspect": 0.85,
+    "leavesPerBranch": 30,
+    "arrangement": "opposite",
+    "edge": "smooth",
+    "serration": 0,
+    "fold": 0.2,
+    "cluster": 0.9,
+    "clusterSize": 8,
+    "panicles": 90,
+    "panicleLength": 0.2,
+    "panicleWidth": 0.4,
+    "panicleFlowers": 26
+  },
+  "surface": {
+    "leaf": "#3e6430",
+    "petal": "#a678c8",
+    "bark": "#6a6458",
+    "barkType": "smooth",
+    "barkPack": "smooth",
+    "barkDeep": "#36322a",
+    "barkAccent": "#8a8474",
+    "autumn": "#8a7a30"
+  }
+}

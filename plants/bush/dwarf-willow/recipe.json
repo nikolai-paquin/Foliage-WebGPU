@@ -1,0 +1,4 @@
+{"version":1,"id":"dwarf-willow","name":"Dwarf willow","kind":"bush","seed":3112,
+"structure":{"height":0.15,"stems":10,"spread":1,"envelope":"spreading","density":0.6,"droop":0.5,"stemRadius":0.003},
+"foliage":{"leafShape":"round","leafSize":0.025,"leavesPerBranch":12,"edge":"smooth","fold":0,"cluster":0.5,"clusterSize":6,"panicles":40,"panicleLength":0.035,"panicleWidth":0.25,"panicleFlowers":10,"panicleShape":"spike","floretSize":0.7},
+"surface":{"leaf":"#4a7a3a","bark":"#5a4a38","barkType":"smooth","petal":"#d8d4c4","leafVariation":0.2}}

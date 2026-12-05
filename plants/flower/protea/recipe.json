@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "protea",
+  "name": "King protea",
+  "kind": "flower",
+  "seed": 2508,
+  "structure": {"stems": 3, "stemHeight": 0.75, "stemRadius": 0.009, "bend": 0.1, "spacing": 0.12, "headType": "daisy", "petalCount": 34, "petalLength": 0.1, "petalWidth": 0.032, "petalCurl": 0, "headSize": 0.055, "cone": 0.5, "bowl": 1, "basalLeaves": 0, "stemLeaves": 14, "leafTaper": 0.3},
+  "foliage": {"leafShape": "elliptic", "leafAspect": 0.45, "leafSize": 0.11, "petiole": 0.2, "serration": 0, "edge": "smooth", "leafUp": 0.6, "gloss": 0.5},
+  "surface": {"bark": "#7a3e34", "leaf": "#4f6e48", "petal": "#e898a2", "centre": "#f2e2d2"}
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "aeonium",
+  "name": "Black aeonium",
+  "kind": "succulent",
+  "seed": 306,
+  "structure": {
+    "form": "rosette",
+    "height": 0.2,
+    "stems": 5,
+    "leaves": 36,
+    "leafWidth": 0.38,
+    "leafThick": 0.5,
+    "taper": 0.4,
+    "spoon": 0.4,
+    "spread": 0.8,
+    "spines": 0,
+    "reach": 0.45
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafAspect": 0.3
+  },
+  "surface": {
+    "bark": "#4e1022",
+    "barkType": "smooth",
+    "barkRough": 0.03,
+    "barkDeep": "#2a0812",
+    "barkAccent": "#5e8a3a",
+    "leaf": "#5a2a2a"
+  }
+}

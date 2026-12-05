@@ -1,0 +1,5 @@
+{"version":1,"id":"mahonia","name":"Mahonia","kind":"bush","seed":2101,
+"structure":{"height":2,"stems":5,"spread":0.35,"envelope":"upright","density":0.5,"droop":0.05},
+"foliage":{"leafShape":"pinnate","leaflets":7,"leafSize":0.3,"leafAspect":0.6,"edge":"spiny","serration":0.8,"leavesPerBranch":1,"rosette":10,"leafDroop":0.2,"fold":0.3,"gloss":0.85,"thickness":0.7,"cluster":0.85,"clusterSize":5,"evergreen":true,
+"panicles":40,"panicleLength":0.28,"panicleWidth":0.12,"panicleFlowers":26,"panicleHang":0,"panicleShape":"spike","floretSize":1.4},
+"surface":{"leaf":"#1e3a20","petal":"#f2cc18","bark":"#8a7a5a","barkType":"furrowed","barkDeep":"#4a3e2a","barkAccent":"#a89a78","leafVariation":0.15}}

@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "rocky-shore",
+  "name": "Rocky shore",
+  "kind": "biome",
+  "about": "A temperate rocky shore at low tide: boulders and ledges, bladderwrack lying over them, mussel beds and barnacles on the stones, dulse in the wet hollows, oarweed at the low-water edge, starfish and anemones left by the tide. Nothing is under water.",
+  "layers": {
+    "understory": { "pick": 2, "plants": [
+      {"plant":"boulder","density":2,"scale":[0.5,0.9],"sink":0.1,"tilt":15},
+      {"plant":"sandstone-outcrop","density":0.15,"scale":[0.5,0.7],"weight":0.6}
+    ]},
+    "ground": { "pick": 4, "detail": 0.3, "plants": [
+      {"plant":"bladderwrack","density":14,"scale":[1,1.6],"clumps":1.2,"spread":2},
+      {"plant":"mussel-bed","density":8,"scale":[1,1.6],"clumps":1,"spread":1.5},
+      {"plant":"barnacles","density":8,"scale":[1,1.6],"clumps":1,"spread":1.5},
+      {"plant":"dulse","density":6,"scale":[0.8,1.2],"clumps":1,"spread":1.2},
+      {"plant":"oarweed","density":2,"scale":[0.7,1],"ring":[0.7,1],"weight":0.7},
+      {"plant":"coralline-crust","density":4,"scale":[0.8,1.2]}
+    ]},
+    "accents": { "pick": 2, "plants": [
+      {"plant":"starfish","density":1.5,"scale":[1,1.3]},
+      {"plant":"sea-anemone","density":2,"scale":[0.6,0.9],"clumps":1,"spread":0.5},
+      {"plant":"pebbles","density":1.5,"scale":[1,1.6]},
+      {"plant":"tide-wrack","density":0.4,"scale":[1,1.2],"ring":[0.8,1]}
+    ]}
+  },
+  "ground": {"plant":false,"pack":"sand"}
+}

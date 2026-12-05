@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "mediterranean-fan-palm",
+  "name": "Mediterranean fan palm",
+  "kind": "palm",
+  "seed": 2201,
+  "structure": {
+    "height": 2.2,
+    "trunkRadius": 0.11,
+    "lean": 0.5,
+    "curve": 0.4,
+    "swell": 0.1,
+    "rings": 0.8,
+    "frondType": "fan",
+    "fronds": 18,
+    "frondLength": 1.1,
+    "leaflets": 40,
+    "arch": 0.15,
+    "spread": 0.75,
+    "petiole": 0.45,
+    "skirt": 0,
+    "clump": 5
+  },
+  "foliage": {
+    "leafShape": "lanceolate",
+    "leafAspect": 0.25,
+    "fold": 0.4,
+    "edge": "smooth",
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#6a5a48",
+    "barkType": "stringy",
+    "barkRough": 0.8,
+    "barkDeep": "#3a3026",
+    "barkAccent": "#8a7860",
+    "leaf": "#66826a"
+  },
+  "motion": {
+    "sway": 0.3,
+    "stiffness": 0.7,
+    "flutter": 0.3
+  }
+}

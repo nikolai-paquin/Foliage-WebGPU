@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "buttercup",
+  "name": "Buttercup",
+  "kind": "flower",
+  "seed": 39,
+  "structure": {
+    "leafScale": 1,
+    "stems": 9,
+    "stemHeight": 0.45,
+    "headType": "cup",
+    "petalCount": 5,
+    "petalLength": 0.013,
+    "petalWidth": 0.014,
+    "petalCurl": 1.6,
+    "headSize": 0.004,
+    "basalLeaves": 4,
+    "stemRadius": 0.0018,
+    "bend": 0.5,
+    "branches": 2,
+    "stamens": 30,
+    "buds": 0.3,
+    "seedHeads": 0.1,
+    "leafRise": -0.3,
+    "stemLeaves": 4,
+    "leafDivide": 1
+  },
+  "foliage": {
+    "leafShape": 2,
+    "leafAspect": 0.6,
+    "lobes": 3,
+    "leafSize": 0.065,
+    "petiole": 0.5
+  },
+  "surface": {
+    "bark": "#5f8a3e",
+    "leaf": "#4f7a30",
+    "petal": "#f2d010",
+    "centre": "#c8a010"
+  }
+}

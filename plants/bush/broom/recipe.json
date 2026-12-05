@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "broom",
+  "name": "Broom",
+  "kind": "bush",
+  "seed": 401,
+  "structure": {"height":2,"stems":24,"spread":0.55,"envelope":"upright","density":0.8,"droop":0.08,"stemRadius":0.006},
+  "foliage": {"leafShape":"linear","leafSize":0.025,"leafAspect":0.25,"edge":"smooth","serration":0,"leavesPerBranch":6,"fold":0,"cluster":0.9,"clusterSize":10,"leafUp":0.8,"blossom":0.35,"panicles":140,"panicleLength":0.06,"panicleWidth":0.6,"panicleFlowers":10,"panicleHang":0,"flowersAlong":0.5,"floretSize":1.2},
+  "surface": {"leaf":"#3e6a26","petal":"#f6d012","bark":"#3e6226","barkType":"smooth","barkDeep":"#24401a","barkAccent":"#5e8a3a","leafVariation":0.15}
+}

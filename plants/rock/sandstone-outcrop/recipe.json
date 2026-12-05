@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "sandstone-outcrop",
+  "name": "Sandstone outcrop",
+  "kind": "rock",
+  "seed": 4,
+  "structure": {
+    "count": 8,
+    "size": 3.75,
+    "height": 0.75,
+    "strata": 0.6,
+    "facets": 5,
+    "cutDepth": 0.25,
+    "form": "outcrop",
+    "elongation": 1.6,
+    "beds": 5,
+    "joints": 1,
+    "dip": 8,
+    "wear": 0.4,
+    "roughness": 0.7,
+    "sink": 0.1,
+    "tintVary": 0.3
+  },
+  "surface": {
+    "barkPack": "slate",
+    "rock": "#b58a5c",
+    "rockDark": "#6e4a2e"
+  }
+}

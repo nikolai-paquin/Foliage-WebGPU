@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "columbine",
+  "name": "Columbine",
+  "kind": "flower",
+  "seed": 2007,
+  "structure": {"stems": 6, "stemHeight": 0.55, "stemRadius": 0.002, "bend": 0.3, "spacing": 0.05, "headType": "cup", "petalCount": 5, "petalLength": 0.035, "petalWidth": 0.014, "petalCurl": 0.3, "headSize": 0.005, "corona": 1, "tubeFlare": 0.2, "frill": 0, "nod": 150, "branches": 2, "basalLeaves": 5, "leafDivide": 2, "leafRise": -0.2},
+  "foliage": {"leafShape": "trifoliate", "leafAspect": 0.7, "tip": "rounded", "leafSize": 0.07, "petiole": 0.25},
+  "surface": {"bark": "#5a7a50", "leaf": "#5a8a6a", "petal": "#6a3ab0", "centre": "#f4f0f8"}
+}

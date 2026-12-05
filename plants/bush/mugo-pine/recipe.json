@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "mugo-pine",
+  "name": "Mugo pine",
+  "kind": "bush",
+  "seed": 27,
+  "structure": {
+    "height": 1.5,
+    "stems": 16,
+    "spread": 0.6,
+    "envelope": "spreading",
+    "density": 1,
+    "droop": 0.05
+  },
+  "foliage": {
+    "leafShape": "pine",
+    "fold": 0,
+    "petiole": 0,
+    "evergreen": true,
+    "leafSize": 0.28,
+    "leavesPerBranch": 20,
+    "cluster": 0.95,
+    "clusterSize": 7,
+    "leafAspect": 0.8,
+    "newGrowth": 0.5,
+    "newGrowthColour": "#9cba64",
+    "tufts": 3
+  },
+  "surface": {
+    "leaf": "#34522e",
+    "bark": "#5a4a3e",
+    "barkType": "plated",
+    "barkPack": "plated",
+    "barkDeep": "#2a1e18",
+    "barkAccent": "#7a5a46",
+    "barkScale": 0.2
+  }
+}

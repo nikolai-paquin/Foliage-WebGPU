@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "cowslip",
+  "name": "Cowslip",
+  "kind": "flower",
+  "seed": 2305,
+  "structure": {
+    "stems": 5,
+    "stemHeight": 0.22,
+    "stemRadius": 0.002,
+    "bend": 0.2,
+    "spacing": 0.03,
+    "headType": "umbel",
+    "flowers": 12,
+    "petalCount": 5,
+    "petalLength": 0.006,
+    "petalWidth": 0.006,
+    "petalCurl": 1.2,
+    "headSize": 0.018,
+    "buds": 0.2,
+    "basalLeaves": 6,
+    "leafScale": 1.2,
+    "leafRise": -0.75,
+    "spire": 0.6,
+    "nod": 25
+  },
+  "foliage": {
+    "leafShape": "elliptic",
+    "leafAspect": 0.5,
+    "edge": "wavy",
+    "serration": 0.3,
+    "veinStrength": 0.9,
+    "tip": "rounded"
+  },
+  "surface": {
+    "bark": "#8a9a5a",
+    "leaf": "#587a38",
+    "petal": "#f2c010",
+    "centre": "#f0b018"
+  }
+}

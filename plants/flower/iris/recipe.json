@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "iris",
+  "name": "Bearded iris",
+  "kind": "flower",
+  "seed": 1801,
+  "structure": {"stems": 4, "stemHeight": 0.68, "stemRadius": 0.005, "bend": 0.1, "spacing": 0.06, "headType": "cup", "petalCount": 6, "petalLength": 0.085, "petalWidth": 0.055, "petalCurl": 1.3, "headSize": 0.007, "blotch": 0.2, "branches": 1, "buds": 0.25, "basalLeaves": 5, "leafScale": 1.4, "falls": 1},
+  "foliage": {"leafShape": "linear", "leafAspect": 0.28, "serration": 0, "edge": "smooth"},
+  "surface": {"bark": "#5a7f5a", "leaf": "#5e8a6a", "petal": "#5a3ab0", "centre": "#f0c020"}
+}

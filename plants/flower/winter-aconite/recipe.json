@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "winter-aconite",
+  "name": "Winter aconite",
+  "kind": "flower",
+  "seed": 2408,
+  "structure": {
+    "stems": 16,
+    "stemHeight": 0.07,
+    "stemRadius": 0.0015,
+    "bend": 0.2,
+    "spacing": 0.03,
+    "headType": "cup",
+    "petalCount": 6,
+    "petalLength": 0.014,
+    "petalWidth": 0.012,
+    "petalCurl": 1.1,
+    "headSize": 0.004,
+    "stamens": 20,
+    "basalLeaves": 0,
+    "stemLeaves": 3,
+    "leafTaper": 0,
+    "leafDivide": 2
+  },
+  "foliage": {
+    "leafShape": "palmate",
+    "lobes": 5,
+    "leafAspect": 0.8,
+    "leafSize": 0.03,
+    "petiole": 0,
+    "leavesPerNode": 3,
+    "leafUp": 0,
+    "leafDroop": 0,
+    "serration": 0.6
+  },
+  "surface": {
+    "bark": "#7a6a4a",
+    "leaf": "#3e7a30",
+    "petal": "#f8d000",
+    "centre": "#e8b000"
+  }
+}

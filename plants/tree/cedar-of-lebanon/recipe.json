@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "cedar-of-lebanon",
+  "name": "Cedar of Lebanon",
+  "kind": "tree",
+  "seed": 101,
+  "structure": {
+    "height": 20,
+    "trunkRadius": 0.75,
+    "flare": 0.5,
+    "wander": 0.35,
+    "bareTrunk": 0.3,
+    "fork": 0.35,
+    "shape": 4,
+    "branches": 13,
+    "branchAngle": 88,
+    "angleVary": 5,
+    "branchLength": 0.7,
+    "sideBranches": 15,
+    "sideAngle": 62,
+    "sideLength": 0.5,
+    "twigs": 7,
+    "twigLength": 0.5,
+    "curve": 4,
+    "curveBack": 0,
+    "curveVary": 10,
+    "droop": 0.03,
+    "lightPull": 0.1,
+    "thinning": 0.85,
+    "flatTop": 1,
+    "gnarl": 0.2,
+    "branchDensity": 1.2
+  },
+  "foliage": {
+    "leafShape": "spur",
+    "fold": 0,
+    "petiole": 0,
+    "evergreen": true,
+    "leafSize": 1.1,
+    "leafAspect": 0.9,
+    "leavesPerBranch": 47,
+    "leafUp": 0.9,
+    "newGrowth": 0.4,
+    "newGrowthColour": "#8aa47a",
+    "cluster": 0.95,
+    "clusterSize": 9,
+    "tufts": 2.2
+  },
+  "surface": {
+    "bark": "#5e534c",
+    "leaf": "#34503f",
+    "barkType": "plated",
+    "barkPack": "plated",
+    "barkDeep": "#241c18",
+    "barkAccent": "#7e6a5a",
+    "barkScale": 0.35,
+    "barkRough": 0.7
+  },
+  "motion": {
+    "sway": 0.3,
+    "stiffness": 0.7
+  }
+}

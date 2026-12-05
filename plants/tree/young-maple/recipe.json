@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "id": "young-maple",
+  "name": "Young maple",
+  "kind": "tree",
+  "seed": 3112,
+  "structure": {
+    "height": 4,
+    "trunkRadius": 0.045,
+    "flare": 0.2,
+    "wander": 0.15,
+    "bareTrunk": 0.25,
+    "fork": 0,
+    "shape": 1,
+    "branches": 8,
+    "branchAngle": 48,
+    "angleVary": 14,
+    "branchLength": 0.38,
+    "sideBranches": 3,
+    "sideLength": 0.5,
+    "twigs": 3,
+    "levels": 3,
+    "curve": 0,
+    "curveBack": 5,
+    "droop": 0.15,
+    "lightPull": 0.4,
+    "thinning": 0.9
+  },
+  "foliage": {
+    "leafPack": "maple",
+    "leafShape": "palmate",
+    "serration": 0.35,
+    "leafAspect": 0.95,
+    "leafSize": 0.09,
+    "leavesPerBranch": 38,
+    "cluster": 1,
+    "clusterSize": 5,
+    "arrangement": "opposite"
+  },
+  "surface": {
+    "bark": "#7a6a58",
+    "leaf": "#4a8030",
+    "barkType": "smooth",
+    "barkPack": "smooth",
+    "barkDeep": "#3a3028",
+    "barkAccent": "#a09a88",
+    "barkRough": 0.25,
+    "autumn": "#c42a14"
+  }
+}

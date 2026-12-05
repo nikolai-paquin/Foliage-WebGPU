@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "tea-bush",
+  "name": "Tea bush",
+  "kind": "bush",
+  "seed": 504,
+  "structure": {"height":1,"stems":12,"spread":1,"envelope":"hedge","density":0.6,"shear":1,"length":2},
+  "foliage": {"leafShape":"elliptic","leafSize":0.045,"leafAspect":0.45,"edge":"serrate","serration":0.15,"leavesPerBranch":40,"fold":0.1,"gloss":0.85,"cluster":1,"clusterSize":15,"evergreen":true,"newGrowth":0.8,"newGrowthColour":"#c8e060"},
+  "surface": {"leaf":"#183c12","bark":"#6a5e4a","barkType":"smooth","barkDeep":"#3a3226","barkAccent":"#8a7c66","leafVariation":0.15}
+}

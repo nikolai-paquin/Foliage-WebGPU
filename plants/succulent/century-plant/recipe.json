@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "century-plant",
+  "name": "Century plant in flower",
+  "kind": "succulent",
+  "seed": 44,
+  "structure": {
+    "form": "rosette",
+    "height": 1.3,
+    "leaves": 26,
+    "leafWidth": 0.13,
+    "leafThick": 0.3,
+    "spread": 0.55,
+    "spines": 0.4,
+    "spineLength": 0.035,
+    "spineCurve": 0.3,
+    "stalk": 4,
+    "mast": 16,
+    "flowers": 18
+  },
+  "surface": {
+    "bark": "#7c96a0",
+    "barkType": "smooth",
+    "barkRough": 0.05,
+    "barkDeep": "#56707a",
+    "barkAccent": "#7c96a0",
+    "leaf": "#3a2418",
+    "petal": "#e0c040",
+    "centre": "#e2c440"
+  },
+  "motion": { "sway": 0, "flutter": 0, "stiffness": 1 }
+}

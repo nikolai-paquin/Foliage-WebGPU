@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "id": "log-with-brackets",
+  "name": "Log with brackets",
+  "kind": "log",
+  "seed": 51,
+  "structure": {
+    "length": 3,
+    "radius": 0.27,
+    "endA": "broken",
+    "brackets": 7,
+    "peel": 0,
+    "stubs": 2
+  },
+  "surface": {
+    "barkPack": "plated",
+    "moss": 0.3,
+    "cap": "#7a4a28"
+  }
+}

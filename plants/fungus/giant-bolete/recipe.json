@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": "giant-bolete",
+  "name": "Giant bolete",
+  "kind": "fungus",
+  "seed": 12,
+  "structure": {
+    "capSize": 1.3,
+    "capDepth": 0.75,
+    "stemHeight": 1.7,
+    "stemWidth": 0.3,
+    "bulb": 0.2,
+    "club": 0.8,
+    "gills": 0,
+    "hymenium": "pores",
+    "stemSurface": "net",
+    "lean": 3,
+    "ageVary": 0,
+    "irregular": 0.25
+  },
+  "surface": {
+    "cap": "#7b4a25",
+    "stem": "#d9c6a0",
+    "gill": "#c9b860",
+    "spot": "#f0e6cf"
+  }
+}

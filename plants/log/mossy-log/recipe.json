@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "mossy-log",
+  "name": "Mossy log",
+  "kind": "log",
+  "seed": 29,
+  "structure": {
+    "length": 4,
+    "radius": 0.3,
+    "endA": "broken",
+    "bend": 0.4,
+    "sink": 0.25,
+    "peel": 0.3,
+    "stubs": 3
+  },
+  "surface": {
+    "barkPack": "plated",
+    "moss": 0.55,
+    "mossTone": 0.5
+  },
+  "epiphytes": [
+    {
+      "type": "moss",
+      "amount": 0.55,
+      "height": 1,
+      "seed": 2
+    }
+  ]
+}

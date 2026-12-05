@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "birds-nest-fern",
+  "name": "Bird's-nest fern",
+  "kind": "fern",
+  "seed": 189,
+  "structure": {"fronds":30,"frondLength":0.9,"simple":true,"stipe":0.04,"arch":0.3,"pinnaLength":0.1,"pinnaAngle":90,"taper":0.15,"spread":0.35,"wave":0.4},
+  "foliage": {"leafShape":"round","edge":"smooth","leafAspect":1,"serration":0,"gloss":0.95,"thickness":0.6,"veins":"pinnate","veinStrength":0.8,"tip":"rounded"},
+  "surface": {"leaf":"#2e7a14","bark":"#1e1a12","leafVariation":0.06,"autumn":"#2e7a14"}
+}

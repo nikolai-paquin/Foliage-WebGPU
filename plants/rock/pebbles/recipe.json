@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "id": "pebbles",
+  "name": "Pebbles",
+  "kind": "rock",
+  "seed": 3,
+  "structure": {
+    "count": 62,
+    "size": 0.12,
+    "spread": 0.3,
+    "sizeVary": 0.85,
+    "height": 0.6,
+    "facets": 0,
+    "smoothing": 0.3,
+    "sink": 0.25,
+    "subdiv": 1,
+    "form": "bed",
+    "roughness": 0.3,
+    "tintVary": 1,
+    "cutDepth": 0.3
+  },
+  "surface": {
+    "rock": "#a9a397",
+    "rockDark": "#55504a"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "lotus",
+  "name": "Sacred lotus",
+  "kind": "flower",
+  "seed": 1809,
+  "structure": {"stems": 10, "stemHeight": 1.1, "stemRadius": 0.006, "spacing": 0.15, "bend": 0.2, "headType": "cup", "petalCount": 22, "whorls": 3, "petalLength": 0.13, "petalWidth": 0.07, "petalCurl": 0, "headSize": 0.03, "fill": 0.15, "stamens": 40, "buds": 0.4, "seedHeads": 0.2, "basalLeaves": 0, "stemLeaves": 1, "leafTaper": 0},
+  "foliage": {"leafShape": "round", "leafAspect": 1, "serration": 0, "edge": "wavy", "leafSize": 0.45, "petiole": 0.3, "leafUp": 0, "leafDroop": 0, "gloss": 0.6, "cup": 1},
+  "surface": {"bark": "#6a8a48", "leaf": "#5a8a5a", "petal": "#e87aa8", "centre": "#e8c040"}
+}

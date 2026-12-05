@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "blue-agave",
+  "name": "Blue agave",
+  "kind": "succulent",
+  "seed": 119,
+  "structure": {
+    "form": "rosette",
+    "height": 0.9,
+    "leaves": 40,
+    "leafWidth": 0.1,
+    "leafThick": 0.3,
+    "spread": 0.6,
+    "spines": 0.5,
+    "spineLength": 0.03,
+    "spineCurve": 0.5
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafAspect": 0.3
+  },
+  "surface": {
+    "bark": "#5a7a86",
+    "barkType": "smooth",
+    "barkRough": 0.05,
+    "barkDeep": "#3e5a66",
+    "barkAccent": "#5a7a86",
+    "leaf": "#3a2418"
+  },
+  "motion": {
+    "sway": 0,
+    "flutter": 0,
+    "stiffness": 1
+  }
+}

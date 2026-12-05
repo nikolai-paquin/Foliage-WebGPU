@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "quartz-crystals",
+  "name": "Quartz crystals",
+  "kind": "rock",
+  "seed": 301,
+  "structure": {
+    "form": "crystals",
+    "count": 16,
+    "size": 0.12,
+    "spread": 0.036,
+    "sizeVary": 0.5,
+    "height": 0.22,
+    "lean": 40,
+    "elongation": 1.3,
+    "roughness": 0.6,
+    "facets": 3,
+    "cutDepth": 0.15,
+    "smoothing": 0.3,
+    "sink": 0.35,
+    "subdiv": 3,
+    "matrix": 0.45,
+    "cover": 0.3,
+    "broken": 0.15
+  },
+  "surface": {
+    "rock": "#f2f5f8",
+    "rockDark": "#a4adb6",
+    "crystalFoot": "#6c6b6a",
+    "matrixRock": "#4a4440",
+    "crystal": 0.9
+  }
+}

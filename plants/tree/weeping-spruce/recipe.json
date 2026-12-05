@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "weeping-spruce",
+  "name": "Brewer's weeping spruce",
+  "kind": "tree",
+  "structure": {
+    "height": 18,
+    "trunkRadius": 0.32,
+    "flare": 0.35,
+    "wander": 0.06,
+    "bareTrunk": 0.05,
+    "fork": 0,
+    "shape": 0,
+    "branches": 40,
+    "whorl": 4,
+    "branchAngle": 88,
+    "angleVary": 8,
+    "branchLength": 0.45,
+    "sideBranches": 8,
+    "sideAngle": 50,
+    "sideLength": 0.65,
+    "levels": 2,
+    "curve": 12,
+    "curveBack": -6,
+    "curveVary": 12,
+    "droop": 0.3,
+    "weep": 1,
+    "lightPull": 0.1,
+    "thinning": 1,
+    "bole": 0.6
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafSize": 0.7,
+    "leafAspect": 0.55,
+    "leavesPerBranch": 60,
+    "fold": 0,
+    "petiole": 0,
+    "evergreen": true,
+    "leafDroop": 0.8,
+    "cluster": 0.95,
+    "clusterSize": 9,
+    "tufts": 2
+  },
+  "surface": {
+    "bark": "#5e5048",
+    "leaf": "#22402a",
+    "barkType": "plated",
+    "barkPack": "plated",
+    "barkDeep": "#2a201c",
+    "barkAccent": "#7e6e62",
+    "barkScale": 0.3,
+    "barkRough": 0.6,
+    "leafVariation": 0.2
+  },
+  "seed": 2206,
+  "motion": {
+    "sway": 0.35,
+    "stiffness": 0.5
+  }
+}

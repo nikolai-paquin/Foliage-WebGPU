@@ -1,0 +1,4 @@
+{"version":1,"id":"dock","name":"Broad-leaved dock","kind":"flower","seed":3103,
+"structure":{"stems":3,"stemHeight":1.1,"stemRadius":0.007,"bend":0.08,"spacing":0.1,"headType":"bell","spire":1,"florets":320,"petalCount":3,"petalLength":0.007,"petalWidth":0.004,"headSize":0.013,"stemLeaves":3,"leafTaper":0.7,"basalLeaves":6,"leafScale":1.0,"leafStalk":0.3,"leafRise":-0.1},
+"foliage":{"leafShape":"ovate","leafSize":0.3,"leafAspect":0.45,"edge":"wavy","serration":0.4,"base":"heart","leafUp":0.4,"leafDroop":0.4,"veins":"pinnate"},
+"surface":{"bark":"#8a5a3a","leaf":"#4a7a34","petal":"#9a4a24","centre":"#7a3a1c"}}

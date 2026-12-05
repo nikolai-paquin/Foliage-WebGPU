@@ -1,0 +1,167 @@
+{
+ "version": 1,
+ "id": "coral-sand-flat",
+ "name": "Coral sand flat",
+ "group": "Under water",
+ "span": 6,
+ "seed": 221,
+ "sky": "#3a92a8",
+ "deep": 14,
+ "floor": {
+  "litter": [],
+  "soil": "#d4c9ae",
+  "bare": 1,
+  "stones": {
+   "share": 0.06,
+   "colours": [
+    "#f0e8d8",
+    "#e4d4c4",
+    "#d8b8b0",
+    "#c8bca8"
+   ],
+   "size": [
+    0.01,
+    0.05
+   ]
+  },
+  "paint": [
+   {
+    "colours": [
+     "#f6f0e4",
+     "#e8dcc8",
+     "#d0b0a4"
+    ],
+    "share": 0.12,
+    "scale": 1.5,
+    "dot": 0.012
+   }
+  ],
+  "relief": {
+   "ripples": {
+    "length": 0.12,
+    "height": 0.008,
+    "angle": 30,
+    "wander": 0.5
+   },
+   "bumps": 0.03,
+   "bumpScale": 1.5
+  },
+  "world": [
+   {
+    "colours": [
+     "#bcb090",
+     "#c0b494"
+    ],
+    "share": 0.25,
+    "scale": 6,
+    "soft": 0.8
+   },
+   {
+    "colours": [
+     "#7a8a4a",
+     "#82924e"
+    ],
+    "share": 0.08,
+    "scale": 3,
+    "soft": 0.7,
+    "flat": 0.4
+   }
+  ],
+  "macro": 0.1
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "turtle-grass",
+    "share": 1
+   }
+  ],
+  "density": 0.6,
+  "radius": 40,
+  "amount": 0.12,
+  "patchiness": 1,
+  "scale": 5
+ },
+ "stood": [
+  {
+   "id": "finger-coral",
+   "density": 0.01,
+   "size": [
+    0.6,
+    1
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.25,
+    "scale": 12
+   },
+   "reach": 30
+  },
+  {
+   "id": "brain-coral",
+   "density": 0.004,
+   "size": [
+    0.5,
+    0.9
+   ],
+   "clump": 0.5,
+   "where": {
+    "patches": 0.2,
+    "scale": 14
+   },
+   "reach": 30
+  },
+  {
+   "id": "shell-scatter",
+   "density": 0.06,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.4,
+   "where": {
+    "patches": 0.4,
+    "scale": 8
+   },
+   "reach": 15
+  },
+  {
+   "id": "starfish",
+   "density": 0.006,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.3,
+   "reach": 15
+  },
+  {
+   "id": "sea-urchin",
+   "density": 0.006,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.2,
+    "scale": 8
+   },
+   "reach": 15
+  },
+  {
+   "id": "sea-pen",
+   "density": 0.006,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.2,
+    "scale": 10
+   },
+   "reach": 20
+  }
+ ]
+}

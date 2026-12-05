@@ -1,0 +1,238 @@
+{
+ "version": 1,
+ "id": "jungle-floor",
+ "name": "Jungle floor",
+ "group": "Woods",
+ "span": 6,
+ "seed": 36,
+ "sky": "#9aa898",
+ "floor": {
+  "litter": [
+   {
+    "id": "jungle-floor",
+    "share": 0.65
+   },
+   {
+    "id": "old-leaf-litter",
+    "share": 0.35
+   }
+  ],
+  "soil": "#2a1e14",
+  "bare": 0.02,
+  "patch": 1.4,
+  "macro": 0.12,
+  "paint": [
+   {
+    "colours": [
+     "#8a9a2c",
+     "#a8842a",
+     "#6e8c28",
+     "#b49a3a"
+    ],
+    "share": 0.25,
+    "scale": 2.5,
+    "dot": 0.06
+   }
+  ],
+  "relief": {
+   "bumps": 0.02,
+   "bumpScale": 0.15
+  },
+  "world": [
+   {
+    "colours": [
+     "#1c1610",
+     "#201a12"
+    ],
+    "share": 0.22,
+    "scale": 5,
+    "soft": 0.8,
+    "flat": 0.5
+   },
+   {
+    "colours": [
+     "#24341a",
+     "#2a3a1c"
+    ],
+    "share": 0.15,
+    "scale": 4,
+    "soft": 0.7,
+    "flat": 0.3
+   }
+  ]
+ },
+ "stood": [
+  {
+   "id": "elephant-ear",
+   "density": 0.25,
+   "size": [
+    1,
+    1.6
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.5,
+    "scale": 10
+   },
+   "reach": 35
+  },
+  {
+   "id": "monstera",
+   "density": 0.3,
+   "size": [
+    1.2,
+    1.8
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.5,
+    "scale": 12
+   },
+   "reach": 35
+  },
+  {
+   "id": "split-philodendron",
+   "density": 0.12,
+   "size": [
+    1.2,
+    1.8
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.4,
+    "scale": 12
+   },
+   "reach": 35
+  },
+  {
+   "id": "philodendron",
+   "density": 0.3,
+   "size": [
+    1.2,
+    1.8
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.5,
+    "scale": 10
+   },
+   "reach": 30
+  },
+  {
+   "id": "heliconia",
+   "density": 0.1,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.3,
+    "scale": 12
+   },
+   "reach": 35
+  },
+  {
+   "id": "boston-fern",
+   "density": 0.5,
+   "size": [
+    0.9,
+    1.4
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.5,
+    "scale": 8
+   },
+   "reach": 25
+  },
+  {
+   "id": "birds-nest-fern",
+   "density": 0.15,
+   "size": [
+    1,
+    1.5
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.4,
+    "scale": 10
+   },
+   "reach": 30
+  },
+  {
+   "id": "young-palm",
+   "density": 0.06,
+   "size": [
+    0.7,
+    1.2
+   ],
+   "clump": 0.5,
+   "where": {
+    "patches": 0.5,
+    "scale": 12
+   },
+   "reach": 40
+  },
+  {
+   "id": "banana",
+   "density": 0.02,
+   "size": [
+    0.8,
+    1.1
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.3,
+    "scale": 14
+   },
+   "reach": 45
+  },
+  {
+   "id": "tree-fern",
+   "density": 0.015,
+   "size": [
+    0.9,
+    1.2
+   ],
+   "clump": 0.5,
+   "where": {
+    "patches": 0.4,
+    "scale": 14
+   },
+   "reach": 45
+  },
+  {
+   "id": "leaf-scatter",
+   "density": 0.1,
+   "clump": 0.3
+  },
+  {
+   "id": "root-tangle",
+   "density": 0.006,
+   "size": [
+    0.9,
+    1.3
+   ],
+   "reach": 35
+  }
+ ],
+ "trees": [
+  {
+   "id": "jungle-tree",
+   "density": 40
+  },
+  {
+   "id": "jungle-tree-monstera",
+   "density": 25
+  },
+  {
+   "id": "kapok",
+   "density": 4
+  },
+  {
+   "id": "areca-palm",
+   "density": 60
+  }
+ ]
+}

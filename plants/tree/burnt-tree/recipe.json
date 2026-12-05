@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "id": "burnt-tree",
+  "name": "Burnt tree",
+  "kind": "tree",
+  "seed": 2210,
+  "structure": {
+    "height": 9,
+    "trunkRadius": 0.5,
+    "flare": 0.5,
+    "wander": 1,
+    "bareTrunk": 0.25,
+    "fork": 0.6,
+    "shape": 4,
+    "branches": 7,
+    "branchAngle": 55,
+    "angleVary": 50,
+    "branchLength": 0.38,
+    "sideBranches": 3,
+    "sideLength": 0.4,
+    "levels": 3,
+    "curve": 15,
+    "curveBack": -10,
+    "curveVary": 180,
+    "droop": 0.2,
+    "lightPull": 0.2,
+    "taper": 0.5,
+    "twist": 0.3,
+    "gnarl": 0.6,
+    "bole": 0.6,
+    "twigs": 2,
+    "twigLength": 0.35,
+    "thinning": 0.6
+  },
+  "foliage": {
+    "leavesPerBranch": 0
+  },
+  "surface": {
+    "bark": "#423e3a",
+    "barkType": "plated",
+    "barkPack": "none",
+    "barkDeep": "#161412",
+    "barkAccent": "#bcb8b0",
+    "barkScale": 0.25,
+    "barkTwist": 0,
+    "lichen": 0,
+    "barkRough": 0.8
+  },
+  "motion": {
+    "sway": 0.2,
+    "stiffness": 0.8
+  }
+}

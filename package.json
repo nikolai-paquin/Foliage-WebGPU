@@ -1,0 +1,35 @@
+{
+  "name": "foliage",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w apps/studio",
+    "build": "npm run build -w packages/core && npm run build -w packages/three && npm run build -w packages/export && npm run build -w packages/element && npm run build -w packages/r3f && npm run build -w apps/studio",
+    "typecheck": "tsc -p packages/core --noEmit && tsc -p packages/three --noEmit && tsc -p packages/export --noEmit && tsc -p packages/element --noEmit && tsc -p packages/r3f --noEmit && tsc -p examples --noEmit && tsc -p examples/r3f --noEmit && tsc -p apps/studio --noEmit",
+    "unit": "vitest run",
+    "gate": "node scripts/gate.mjs",
+    "test": "node scripts/gate.mjs",
+    "foliage": "node packages/export/bin/foliage.mjs",
+    "examples": "vite examples",
+    "reference": "node scripts/reference-sheet.mjs",
+    "references": "node scripts/fetch-references.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/three": "^0.187.0",
+    "pixelmatch": "^8.0.0",
+    "playwright": "~1.64.0",
+    "pngjs": "^7.0.0",
+    "three": "^0.187.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8",
+    "vitest": "^5.1.1"
+  }
+}

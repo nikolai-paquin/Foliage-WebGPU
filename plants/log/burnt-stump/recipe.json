@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "id": "burnt-stump",
+  "name": "Burnt stump",
+  "kind": "log",
+  "seed": 315,
+  "structure": {
+    "form": "stump",
+    "length": 0.9,
+    "radius": 0.3,
+    "flare": 0.7,
+    "endB": "broken",
+    "stubs": 1
+  },
+  "surface": {
+    "bark": "#1e1c1a",
+    "barkType": "charred",
+    "barkScale": 0.5,
+    "barkRough": 0.7,
+    "barkDeep": "#050404",
+    "barkAccent": "#5e3e26",
+    "wood": "#181412",
+    "woodDark": "#0c0a08",
+    "heart": 0.2
+  }
+}

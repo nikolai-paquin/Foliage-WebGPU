@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "foxtail-barley",
+  "name": "Foxtail barley",
+  "kind": "grass",
+  "seed": 2210,
+  "structure": {
+    "patchRadius": 0.3,
+    "density": 2200,
+    "height": 0.4,
+    "heightVary": 0.2,
+    "width": 0.003,
+    "lean": 0.15,
+    "curl": 0.3,
+    "clumping": 0.7,
+    "seedHeads": 45,
+    "spike": 1,
+    "spikeletSize": 0.52,
+    "plume": 0.65,
+    "head": "ear",
+    "dryness": 0.1,
+    "awns": 2.4
+  },
+  "surface": {
+    "leaf": "#6a9a48",
+    "straw": "#a87e86"
+  }
+}

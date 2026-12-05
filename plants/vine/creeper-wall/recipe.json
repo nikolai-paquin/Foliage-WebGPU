@@ -1,0 +1,7 @@
+{
+  "version": 1, "id": "creeper-wall", "name": "Virginia creeper on a wall, autumn", "kind": "vine", "seed": 8,
+  "structure": { "form": "patch", "width": 3, "height": 2.6 },
+  "surface": { "bark": "#5a4636", "autumn": "#a8231a" },
+  "season": 0.6,
+  "epiphytes": [{ "type": "creeper", "amount": 0.9, "height": 3, "seed": 6, "mass": 0.35 }]
+}

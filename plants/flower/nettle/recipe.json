@@ -1,0 +1,4 @@
+{"version":1,"id":"nettle","name":"Stinging nettle","kind":"flower","seed":3101,
+"structure":{"stems":6,"stemHeight":1.0,"stemRadius":0.003,"bend":0,"spacing":0.04,"headType":"bell","spire":0,"flowers":6,"petalCount":3,"petalLength":0.006,"petalWidth":0.002,"headSize":0.002,"stemLeaves":12,"leafTaper":0.5,"basalLeaves":0,"leafRise":0.9},
+"foliage":{"leafShape":"cordate","leafSize":0.17,"leafAspect":0.65,"edge":"serrate","serration":0.7,"fold":0,"tip":"pointed","arrangement":"opposite","leafUp":0.35,"leafDroop":0.2,"petiole":0,"veins":"pinnate","veinStrength":0.7},
+"surface":{"bark":"#5f7a3a","leaf":"#3f6a2a","petal":"#a8b86a","centre":"#8a9a4a"}}

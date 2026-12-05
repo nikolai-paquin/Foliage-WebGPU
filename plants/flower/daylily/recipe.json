@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "daylily",
+  "name": "Daylily",
+  "kind": "flower",
+  "seed": 2208,
+  "structure": {
+    "stems": 8,
+    "stemHeight": 0.85,
+    "stemRadius": 0.004,
+    "bend": 0.2,
+    "spacing": 0.06,
+    "headType": "cup",
+    "petalCount": 6,
+    "petalLength": 0.08,
+    "petalWidth": 0.028,
+    "petalCurl": 1.4,
+    "headSize": 0.006,
+    "nod": 35,
+    "stamens": 6,
+    "branches": 2,
+    "buds": 0.35,
+    "basalLeaves": 12,
+    "leafScale": 1.9,
+    "leafRise": -0.3
+  },
+  "foliage": {
+    "leafShape": "linear",
+    "leafAspect": 0.3,
+    "serration": 0,
+    "edge": "smooth"
+  },
+  "surface": {
+    "bark": "#5a8a40",
+    "leaf": "#4a7a38",
+    "petal": "#f07818",
+    "centre": "#e8b020"
+  }
+}

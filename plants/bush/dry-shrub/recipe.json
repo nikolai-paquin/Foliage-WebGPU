@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "dry-shrub",
+  "name": "Desert scrub",
+  "kind": "bush",
+  "seed": 30,
+  "structure": {
+    "height": 0.9,
+    "stems": 9,
+    "spread": 0.7,
+    "envelope": "round",
+    "density": 0.5,
+    "droop": 0.1
+  },
+  "foliage": {
+    "leafShape": 3,
+    "leafSize": 0.018,
+    "leafAspect": 0.8,
+    "leavesPerBranch": 16,
+    "fold": 0,
+    "serration": 0,
+    "evergreen": true
+  },
+  "surface": {
+    "leaf": "#56603a",
+    "bark": "#7a6a58",
+    "barkType": "stringy",
+    "barkPack": "stringy",
+    "barkDeep": "#3a3028",
+    "barkAccent": "#a89a86"
+  },
+  "motion": {
+    "sway": 0.3
+  }
+}

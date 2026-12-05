@@ -1,0 +1,160 @@
+{
+ "version": 1,
+ "id": "mangrove-mud",
+ "name": "Mangrove mud",
+ "group": "Wet",
+ "span": 8,
+ "seed": 212,
+ "sky": "#b8c8c4",
+ "floor": {
+  "litter": [
+   {
+    "id": "old-leaf-litter",
+    "share": 1
+   }
+  ],
+  "soil": "#2e2a22",
+  "bare": 0.9,
+  "patch": 1.4,
+  "macro": 0.14,
+  "paint": [
+   {
+    "colours": [
+     "#b8b0a0",
+     "#8a806e"
+    ],
+    "share": 0.02,
+    "scale": 2,
+    "dot": 0.01
+   }
+  ],
+  "relief": {
+   "bumps": 0.015,
+   "bumpScale": 0.5
+  },
+  "world": [
+   {
+    "colours": [
+     "#1c1a16",
+     "#201d18"
+    ],
+    "share": 0.35,
+    "scale": 8,
+    "soft": 0.7,
+    "flat": 1,
+    "rough": 0.06
+   },
+   {
+    "colours": [
+     "#3a3a26",
+     "#3e3e28"
+    ],
+    "share": 0.08,
+    "scale": 3,
+    "soft": 0.7,
+    "flat": 0.8
+   },
+   {
+    "colours": [
+     "#3a3428",
+     "#3e382a"
+    ],
+    "share": 0.2,
+    "scale": 10,
+    "soft": 1
+   }
+  ],
+  "tone": {
+   "gain": 0.7,
+   "saturation": 0.8
+  }
+ },
+ "stood": [
+  {
+   "id": "root-tangle",
+   "density": 0.02,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.4,
+    "scale": 12
+   },
+   "reach": 35
+  },
+  {
+   "id": "mussel-bed",
+   "density": 0.01,
+   "size": [
+    0.7,
+    1.1
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.25,
+    "scale": 10
+   },
+   "reach": 12
+  },
+  {
+   "id": "sea-lettuce",
+   "density": 0.02,
+   "size": [
+    0.6,
+    1
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.2,
+    "scale": 8
+   },
+   "reach": 12
+  },
+  {
+   "id": "driftwood-branch",
+   "density": 0.005,
+   "size": [
+    0.7,
+    1
+   ],
+   "clump": 0.5,
+   "reach": 30
+  },
+  {
+   "id": "shell-scatter",
+   "density": 0.02,
+   "size": [
+    0.7,
+    1
+   ],
+   "clump": 0.5,
+   "where": {
+    "patches": 0.25,
+    "scale": 10
+   },
+   "reach": 12
+  },
+  {
+   "id": "glasswort",
+   "density": 0.1,
+   "size": [
+    1,
+    1.5
+   ],
+   "clump": 0.9,
+   "where": {
+    "patches": 0.15,
+    "scale": 8
+   },
+   "reach": 20
+  }
+ ],
+ "trees": [
+  {
+   "id": "mangrove",
+   "density": 220
+  }
+ ]
+}

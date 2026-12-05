@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "reeds",
+  "name": "Reeds",
+  "kind": "grass",
+  "seed": 12,
+  "structure": { "patchRadius": 0.5, "density": 700, "height": 1.3, "heightVary": 0.3, "width": 0.01, "lean": 0.08, "curl": 0.2, "clumping": 0.6, "seedHeads": 40, "spike": 0.25, "spikeletSize": 3, "dryness": 0.03, "plume": 0.55, "head": "feathery", "silk": 0.85, "culmLeaves": 6 },
+  "surface": { "leaf": "#4f7a3a", "straw": "#6e4c40", "headColour": "#726260" }
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "organ-pipe",
+  "name": "Organ pipe cactus",
+  "kind": "succulent",
+  "seed": 64,
+  "structure": {
+    "height": 3.2,
+    "radius": 0.08,
+    "ribs": 13,
+    "ribDepth": 0.7,
+    "stems": 10,
+    "spines": 0.7,
+    "spineLength": 0.025,
+    "spineCount": 5,
+    "spineSpread": 0.5,
+    "wool": 0.6
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafAspect": 0.3
+  },
+  "surface": {
+    "bark": "#52704a",
+    "barkType": "smooth",
+    "barkRough": 0.05,
+    "barkDeep": "#36502f",
+    "barkAccent": "#52704a",
+    "leaf": "#bfb39a"
+  },
+  "motion": {
+    "sway": 0,
+    "flutter": 0,
+    "stiffness": 1
+  }
+}

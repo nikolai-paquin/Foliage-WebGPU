@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "saguaro",
+  "name": "Saguaro",
+  "kind": "succulent",
+  "seed": 61,
+  "structure": {
+    "height": 5.5,
+    "radius": 0.3,
+    "ribs": 18,
+    "ribDepth": 0.7,
+    "arms": 3,
+    "spines": 0.6,
+    "spineLength": 0.06,
+    "spineCount": 6,
+    "spineSpread": 0.4,
+    "wool": 0.8
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafAspect": 0.3
+  },
+  "surface": {
+    "bark": "#56744a",
+    "barkType": "smooth",
+    "barkRough": 0.05,
+    "barkDeep": "#3a5030",
+    "barkAccent": "#56744a",
+    "leaf": "#d8cfae"
+  },
+  "motion": {
+    "sway": 0,
+    "flutter": 0,
+    "stiffness": 1
+  }
+}

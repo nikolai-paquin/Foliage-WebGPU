@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "tundra",
+  "name": "Tundra",
+  "kind": "biome",
+  "about": "Treeless arctic ground: a closed mosaic of moss, lichen and dwarf shrubs in olive, grey-green and rust, dwarf willow mats, cushion plants, cotton-grass in the wet hollows, lichen-crusted stones, now and then one stunted spruce.",
+  "layers": {
+    "canopy": { "pick": 1, "plants": [
+      {"plant":"black-spruce","density":0.015,"scale":[0.25,0.45]}
+    ]},
+    "understory": { "pick": 2, "detail": 0.2, "plants": [
+      {"plant":"dwarf-willow","density":12,"scale":[1.4,2.4],"clumps":1.5,"spread":4,"weight":3},
+      {"plant":"creeping-juniper","density":3,"scale":[0.6,1],"detail":0.1}
+    ]},
+    "ground": { "pick": 2, "detail": 0.1, "plants": [
+      {"plant":"cotton-grass","density":10,"scale":[0.8,1.2],"clumps":0.6,"spread":4,"weight":2},
+      {"plant":"sedge","density":8,"scale":[0.6,0.9],"clumps":0.8,"spread":4}
+    ]},
+    "litter": { "pick": 3, "detail": 0.2, "plants": [
+      {"plant":"lichen-mat","density":13,"scale":[1,1.6]},
+      {"plant":"cushion-plant","density":6,"scale":[0.9,1.5],"clumps":1.5,"spread":3},
+      {"plant":"bearberry","density":6,"scale":[0.8,1.2],"detail":0.1}
+    ]},
+    "accents": { "pick": 3, "plants": [
+      {"plant":"lichen-boulder","density":2,"scale":[0.5,1.2],"sink":0.15},
+      {"plant":"erratic","density":0.08,"scale":[0.4,0.65],"weight":0.5},
+      {"plant":"boulder-field","density":0.05,"scale":[0.8,1.2],"weight":0.5}
+    ]}
+  },
+  "ground": {"plant":false,"pack":"rocky"},
+  "floor": {"plant":"tundra-floor","detail":0.05,"cover":2.8}
+}

@@ -1,0 +1,8 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["vite/client"],
+    "paths": { "@foliage/core/game": ["../../packages/core/src/game.ts"], "@foliage/core/cluster": ["../../packages/core/src/cluster.ts"], "@foliage/core/world": ["../../packages/core/src/world.ts"], "@foliage/core/ground": ["../../packages/core/src/ground.ts"], "@foliage/three/forest": ["../../packages/three/src/forest.ts"], "@foliage/three/gpu": ["../../packages/three/src/gpu.ts"], "@foliage/three/ground": ["../../packages/three/src/ground.ts"], "@foliage/three/world": ["../../packages/three/src/world.ts"], "@foliage/three/field": ["../../packages/three/src/field.ts"], "@foliage/three/game": ["../../packages/three/src/game.ts"], "@foliage/core/extras": ["../../packages/core/src/extras.ts"], "@foliage/core": ["../../packages/core/src/index.ts"], "@foliage/three/impostor": ["../../packages/three/src/impostor.ts"], "@foliage/three/extras": ["../../packages/three/src/extras.ts"], "@foliage/three": ["../../packages/three/src/index.ts"], "@foliage/export": ["../../packages/export/src/index.ts"] }
+  },
+  "include": ["src"]
+}

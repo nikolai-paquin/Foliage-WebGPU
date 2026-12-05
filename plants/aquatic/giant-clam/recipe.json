@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "giant-clam", "name": "Giant clam", "kind": "aquatic", "seed": 71,
+  "structure": {"form": "shells", "variant": "clam", "height": 0.1, "spread": 0.32, "blades": 10, "crinkle": 0.7, "tips": 0.8},
+  "surface": {"bark": "#8a8270", "leaf": "#3a6a7a", "barkRough": 0.7, "barkAccent": "#90d8e8", "barkDeep": "#4a4030"},
+  "motion": {"stiffness": 1, "sway": 0, "flutter": 0}
+}

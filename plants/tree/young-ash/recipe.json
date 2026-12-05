@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "id": "young-ash",
+  "name": "Young ash",
+  "kind": "tree",
+  "seed": 3115,
+  "structure": {
+    "height": 5,
+    "trunkRadius": 0.05,
+    "flare": 0.2,
+    "wander": 0.15,
+    "bareTrunk": 0.3,
+    "fork": 0,
+    "shape": 7,
+    "branches": 7,
+    "branchAngle": 38,
+    "angleVary": 14,
+    "branchLength": 0.45,
+    "sideBranches": 3,
+    "sideLength": 0.5,
+    "twigs": 2,
+    "levels": 3,
+    "curve": -5,
+    "curveBack": 15,
+    "droop": 0.2,
+    "lightPull": 0.5,
+    "thinning": 0.8
+  },
+  "foliage": {
+    "leafShape": "pinnate",
+    "leaflets": 9,
+    "leafSize": 0.2,
+    "leafAspect": 0.6,
+    "serration": 0.25,
+    "leavesPerBranch": 14,
+    "fold": 0.1,
+    "cluster": 0.8,
+    "clusterSize": 5,
+    "arrangement": "opposite"
+  },
+  "surface": {
+    "bark": "#8a8a68",
+    "leaf": "#5a8a34",
+    "barkType": "smooth",
+    "barkPack": "smooth",
+    "barkDeep": "#4a4a38",
+    "barkAccent": "#b0ac90",
+    "barkRough": 0.25
+  }
+}

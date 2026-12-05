@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "clover",
+  "name": "Red clover",
+  "kind": "flower",
+  "seed": 1803,
+  "structure": {"stems": 14, "stemHeight": 0.13, "stemRadius": 0.0013, "bend": 0.4, "headType": "umbel", "petalCount": 3, "petalLength": 0.007, "petalWidth": 0.0025, "petalCurl": 0, "headSize": 0.0075, "flowers": 50, "spire": 0.8, "basalLeaves": 4, "leafRise": 0.3, "stemLeaves": 4, "buds": 0.15, "leafScale": 0.55, "leafTaper": 0},
+  "foliage": {"leafShape": "trifoliate", "leafAspect": 1, "leafSize": 0.04, "petiole": 0.6, "leafUp": 0.2, "cup": 0, "leafDroop": 0, "tip": "rounded"},
+  "surface": {"bark": "#6a8a48", "leaf": "#4a7a34", "petal": "#c4589a", "centre": "#9a3a7a"}
+}

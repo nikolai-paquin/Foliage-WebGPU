@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "id": "rocky-shore",
+  "name": "Rocky shore at low tide",
+  "kind": "scene",
+  "seed": 983,
+  "radius": 5,
+  "items": [
+    {"plant": "sandstone-outcrop", "count": 1, "minScale": 0.7, "detail": 1, "variants": 1, "at": [0, -0.55], "dress": {"tide": 1.2, "low": -0.05, "budget": 20000}},
+    {"plant": "boulder", "count": 5, "minScale": 0.5, "maxScale": 0.9, "detail": 1, "variants": 2, "ring": [0.25, 0.85], "tilt": 15, "sink": 0.1, "dress": {"tide": 1.2, "low": -0.05, "budget": 14000}},
+    {"plant": "bladderwrack", "count": 16, "minScale": 1, "maxScale": 1.6, "detail": 0.3, "variants": 1, "ring": [0.1, 0.9], "clumps": 3, "spread": 1.2},
+    {"plant": "oarweed", "count": 4, "minScale": 0.7, "maxScale": 1, "detail": 0.4, "variants": 1, "ring": [0.7, 1], "arc": [30, 150]},
+    {"plant": "mussel-bed", "count": 8, "minScale": 1, "maxScale": 1.6, "detail": 0.3, "variants": 1, "ring": [0.2, 0.8], "clumps": 2, "spread": 1},
+    {"plant": "sea-anemone", "count": 3, "minScale": 0.5, "maxScale": 0.8, "detail": 0.4, "variants": 1, "ring": [0.5, 0.95]},
+    {"plant": "starfish", "count": 2, "minScale": 1, "detail": 0.4, "variants": 1, "ring": [0.4, 0.9]},
+    {"plant": "tide-wrack", "count": 2, "minScale": 1, "detail": 0.3, "variants": 1, "ring": [0.85, 1], "arc": [200, 340]},
+    {"plant": "pebbles", "count": 4, "minScale": 1, "maxScale": 1.6, "detail": 0.4, "variants": 1, "ring": [0, 0.95]}
+  ],
+  "ground": {"plant": false, "pack": "sand"}
+}

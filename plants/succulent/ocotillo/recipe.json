@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "ocotillo",
+  "name": "Ocotillo",
+  "kind": "succulent",
+  "seed": 186,
+  "structure": {
+    "form": "column",
+    "height": 4,
+    "radius": 0.025,
+    "ribs": 12,
+    "stems": 12,
+    "spines": 0.8,
+    "spineLength": 0.015,
+    "spineCount": 2,
+    "flowers": 12,
+    "flare": 0.55,
+    "ribDepth": 0.1
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafAspect": 0.3
+  },
+  "surface": {
+    "bark": "#6a6448",
+    "barkType": "smooth",
+    "barkRough": 0.2,
+    "barkDeep": "#4a4632",
+    "barkAccent": "#6a6448",
+    "leaf": "#3a3226",
+    "petal": "#d8321c",
+    "centre": "#e86a24"
+  },
+  "motion": {
+    "sway": 0,
+    "flutter": 0,
+    "stiffness": 1
+  }
+}

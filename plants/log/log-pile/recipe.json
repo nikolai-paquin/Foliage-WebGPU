@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "id": "log-pile",
+  "name": "Log pile",
+  "kind": "log",
+  "seed": 12,
+  "structure": {
+    "form": "pile",
+    "count": 6,
+    "length": 1.4,
+    "radius": 0.13,
+    "taper": 0.05,
+    "bend": 0
+  },
+  "surface": {
+    "barkPack": "furrowed"
+  }
+}

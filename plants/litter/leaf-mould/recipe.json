@@ -1,0 +1,1 @@
+{"version":1,"id":"leaf-mould","name":"Leaf mould","kind":"litter","seed":3125,"structure":{"form":"mat","radius":0.7,"leaves":420,"depth":0.03,"lumps":0.8,"edge":0.8,"islands":2,"cover":"lying","green":0,"brown":0.8},"foliage":{"leafShape":"ovate","leafSize":0.07,"leafAspect":0.7,"sizeVary":0.5,"gloss":0.4},"surface":{"leaf":"#4a3a22","autumn":"#7a5228"}}

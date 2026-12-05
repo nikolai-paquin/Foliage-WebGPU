@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "liana-drape", "name": "Lianas slung between two trees", "kind": "vine", "seed": 5,
+  "structure": { "form": "drape", "width": 4.5, "height": 3.6, "heightB": 3, "strands": 4, "sag": 1.25 },
+  "surface": { "bark": "#5d4b37", "barkType": "stringy" },
+  "epiphytes": [{ "type": "liana", "amount": 0.6, "height": 4, "seed": 2 }]
+}

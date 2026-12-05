@@ -1,0 +1,94 @@
+{
+ "version": 1,
+ "id": "pasture",
+ "name": "Pasture",
+ "group": "Fields",
+ "span": 4,
+ "seed": 103,
+ "floor": {
+  "litter": [
+   {
+    "id": "meadow-turf",
+    "share": 0.8
+   },
+   {
+    "id": "dry-turf",
+    "share": 0.2
+   }
+  ],
+  "soil": "#463624",
+  "bare": 0.08,
+  "patch": 1.2,
+  "cover": 1,
+  "macro": 0.12,
+  "world": [
+   {
+    "colours": [
+     "#3e5420",
+     "#465c24"
+    ],
+    "share": 0.2,
+    "scale": 2.5,
+    "soft": 0.8
+   },
+   {
+    "colours": [
+     "#4a3c28",
+     "#56462e"
+    ],
+    "share": 0.03,
+    "scale": 1,
+    "soft": 0.6
+   }
+  ]
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "lawn",
+    "share": 0.75
+   },
+   {
+    "id": "tall-fescue",
+    "share": 0.25
+   }
+  ],
+  "density": 0.9,
+  "patchiness": 0.9,
+  "scale": 3,
+  "heads": 0.8
+ },
+ "stood": [
+  {
+   "id": "thistle",
+   "density": 0.05,
+   "size": [
+    0.7,
+    1.1
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.4,
+    "scale": 10
+   }
+  },
+  {
+   "id": "plantain",
+   "density": 0.3,
+   "clump": 0.4,
+   "far": "none"
+  },
+  {
+   "id": "clover",
+   "density": 0.3,
+   "clump": 0.7,
+   "far": "none"
+  },
+  {
+   "id": "dandelion",
+   "density": 0.2,
+   "clump": 0.5
+  }
+ ],
+ "sky": "#c8d6e2"
+}

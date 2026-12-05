@@ -1,0 +1,1 @@
+{"version":1,"id":"maize-stalk","name":"Maize stalk","kind":"grass","seed":3115,"structure":{"patchRadius":0.05,"density":300,"height":1.45,"heightVary":0.08,"width":0.03,"lean":0.15,"curl":0.6,"clumping":0,"seedHeads":1,"dryness":0,"spikeletSize":0.85,"head":"cob","culmLeaves":8,"archLeaf":1},"surface":{"leaf":"#4f8a2e","straw":"#c8a850","headColour":"#c8b27c"}}

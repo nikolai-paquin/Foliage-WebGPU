@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": "stepping-stones",
+  "name": "Stepping stones",
+  "kind": "rock",
+  "seed": 212,
+  "structure": {
+    "form": "bed",
+    "count": 6,
+    "size": 0.42,
+    "spread": 1.6,
+    "sizeVary": 0.15,
+    "height": 0.22,
+    "elongation": 1.2,
+    "facets": 0,
+    "smoothing": 0.7,
+    "roughness": 0.15,
+    "sink": 0.2,
+    "subdiv": 2,
+    "tintVary": 0.5,
+    "path": 0.5
+  },
+  "surface": {
+    "rock": "#8a867e",
+    "rockDark": "#4a4844"
+  }
+}

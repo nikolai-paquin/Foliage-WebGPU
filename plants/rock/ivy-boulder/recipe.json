@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "ivy-boulder",
+  "name": "Ivy boulder",
+  "kind": "rock",
+  "seed": 12,
+  "structure": {
+    "size": 2,
+    "height": 0.68,
+    "facets": 7,
+    "roughness": 0.55,
+    "cutDepth": 0.3,
+    "subdiv": 3
+  },
+  "surface": {
+    "barkPack": "granite",
+    "lichen": 0.15,
+    "moss": 0.35
+  },
+  "epiphytes": [
+    {
+      "type": "ivy",
+      "amount": 0.85,
+      "height": 2,
+      "seed": 4
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "dahlia",
+  "name": "Dahlia",
+  "kind": "flower",
+  "seed": 2707,
+  "structure": {
+    "stems": 6,
+    "stemHeight": 0.95,
+    "petalCount": 90,
+    "petalLength": 0.1,
+    "petalWidth": 0.018,
+    "petalCurl": 0.25,
+    "headSize": 0.024,
+    "basalLeaves": 0,
+    "whorls": 1,
+    "nod": 25,
+    "stemRadius": 0.006,
+    "bend": 0.3,
+    "branches": 0,
+    "fill": 1,
+    "globe": 0.7,
+    "stemLeaves": 14,
+    "buds": 0.25,
+    "quill": 0.8,
+    "ruffle": 0.25,
+    "spacing": 0.07
+  },
+  "foliage": {
+    "leafShape": "ovate",
+    "leafAspect": 0.7,
+    "arrangement": "opposite",
+    "leafSize": 0.12,
+    "petiole": 0.15,
+    "serration": 0.6
+  },
+  "surface": {
+    "bark": "#4a6a34",
+    "leaf": "#284a1e",
+    "petal": "#f2b01e",
+    "centre": "#d0700e"
+  }
+}

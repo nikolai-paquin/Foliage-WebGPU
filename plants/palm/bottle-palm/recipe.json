@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "bottle-palm",
+  "name": "Bottle palm",
+  "kind": "palm",
+  "seed": 202,
+  "structure": {
+    "height": 3,
+    "trunkRadius": 0.14,
+    "lean": 0,
+    "curve": 0,
+    "swell": 0.3,
+    "rings": 0.2,
+    "fronds": 12,
+    "frondLength": 2.4,
+    "leaflets": 50,
+    "leafletLength": 0.15,
+    "leafletAngle": 45,
+    "arch": 0.85,
+    "spread": 0.6,
+    "petiole": 0.1,
+    "bottle": 1
+  },
+  "foliage": {
+    "gloss": 0.5,
+    "leafShape": "lanceolate",
+    "leafAspect": 0.15,
+    "fold": 0.5,
+    "edge": "smooth",
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#8a8680",
+    "barkType": "smooth",
+    "barkRough": 0.15,
+    "barkDeep": "#6e6a64",
+    "barkAccent": "#a8a49c",
+    "leaf": "#4a8030"
+  },
+  "motion": {
+    "sway": 0.3,
+    "stiffness": 0.5,
+    "flutter": 0.5
+  }
+}

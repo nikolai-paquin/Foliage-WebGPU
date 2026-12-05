@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "wheat",
+  "name": "Wheat",
+  "kind": "grass",
+  "seed": 11,
+  "structure": { "patchRadius": 0.3, "density": 100, "height": 0.62, "heightVary": 0.12, "width": 0.007, "lean": 0.06, "curl": 0.2, "clumping": 0, "seedHeads": 130, "spike": 1, "dryness": 0.4, "spikeletSize": 1, "head": "ear", "awns": 0, "culmLeaves": 2, "plume": 0.1 },
+  "surface": { "leaf": "#9a9a48", "straw": "#cdb677", "headColour": "#c49a4e" }
+}

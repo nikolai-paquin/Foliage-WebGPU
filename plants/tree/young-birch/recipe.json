@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "id": "young-birch",
+  "name": "Young birch",
+  "kind": "tree",
+  "seed": 16,
+  "structure": {
+    "branchDensity": 1.25,
+    "height": 2.6,
+    "trunkRadius": 0.03,
+    "flare": 0.15,
+    "wander": 0.35,
+    "bareTrunk": 0.3,
+    "fork": 0,
+    "shape": 7,
+    "branches": 9,
+    "branchAngle": 42,
+    "branchLength": 0.3,
+    "sideBranches": 4,
+    "sideAngle": 40,
+    "levels": 2,
+    "droop": 0.35,
+    "weep": 0.3
+  },
+  "foliage": {
+    "leafPack": "none",
+    "edge": "double",
+    "leafShape": "birch",
+    "leafSize": 0.06,
+    "leavesPerBranch": 24,
+    "leafAspect": 0.75,
+    "serration": 0.6,
+    "fold": 0,
+    "cluster": 0.5,
+    "clusterSize": 9
+  },
+  "surface": {
+    "bark": "#e6e2d8",
+    "leaf": "#5e8a3e",
+    "barkType": "papery",
+    "barkPack": "none",
+    "barkDeep": "#1c1a18",
+    "barkAccent": "#cdbba8",
+    "barkScale": 0.2,
+    "barkRough": 0.25,
+    "autumn": "#dcae1e"
+  }
+}

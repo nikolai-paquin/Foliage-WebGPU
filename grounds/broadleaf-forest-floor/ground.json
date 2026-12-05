@@ -1,0 +1,235 @@
+{
+ "version": 1,
+ "id": "broadleaf-forest-floor",
+ "name": "Broadleaf forest floor",
+ "group": "Woods",
+ "span": 6,
+ "seed": 21,
+ "floor": {
+  "litter": [
+   {
+    "id": "old-leaf-litter",
+    "share": 0.35
+   },
+   {
+    "id": "beech-litter",
+    "share": 0.25
+   },
+   {
+    "id": "oak-litter",
+    "share": 0.2
+   },
+   {
+    "id": "twig-litter",
+    "share": 0.15
+   },
+   {
+    "id": "ivy-carpet",
+    "share": 0.05
+   }
+  ],
+  "soil": "#33291e",
+  "bare": 0,
+  "patch": 1.5,
+  "paint": [
+   {
+    "colours": [
+     "#3a4a22",
+     "#44542a",
+     "#323f1c"
+    ],
+    "share": 0.1,
+    "scale": 1.4,
+    "height": 0.035,
+    "rough": 0.95,
+    "soft": 0.6
+   }
+  ],
+  "relief": {
+   "bumps": 0.014,
+   "bumpScale": 0.08
+  },
+  "macro": 0.15,
+  "world": [
+   {
+    "colours": [
+     "#36220e",
+     "#311f0c"
+    ],
+    "share": 0.25,
+    "scale": 5,
+    "soft": 0.8
+   },
+   {
+    "colours": [
+     "#644228",
+     "#5c3e26"
+    ],
+    "share": 0.15,
+    "scale": 6,
+    "soft": 1
+   },
+   {
+    "colours": [
+     "#222e16",
+     "#28341a"
+    ],
+    "share": 0.05,
+    "scale": 2.5,
+    "soft": 0.6,
+    "flat": 0.2
+   }
+  ]
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "wood-melick",
+    "share": 1
+   }
+  ],
+  "density": 0.45,
+  "radius": 40,
+  "amount": 0.12,
+  "patchiness": 0.9,
+  "scale": 5
+ },
+ "stood": [
+  {
+   "id": "lady-fern",
+   "density": 0.05,
+   "size": [
+    0.6,
+    1.4
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.5,
+    "scale": 12
+   }
+  },
+  {
+   "id": "male-fern",
+   "density": 0.02,
+   "size": [
+    0.6,
+    1.3
+   ],
+   "clump": 0.5
+  },
+  {
+   "id": "harts-tongue",
+   "density": 0.05,
+   "size": [
+    0.7,
+    1.3
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.3,
+    "scale": 8
+   }
+  },
+  {
+   "id": "beech-seedling",
+   "density": 0.2,
+   "size": [
+    0.7,
+    1.6
+   ],
+   "clump": 0.8,
+   "far": "none",
+   "where": {
+    "patches": 0.35,
+    "scale": 8
+   }
+  },
+  {
+   "id": "moss-clump",
+   "density": 0.5,
+   "size": [
+    0.8,
+    1.6
+   ],
+   "clump": 0.85,
+   "reach": 7,
+   "where": {
+    "patches": 0.15,
+    "scale": 5
+   }
+  },
+  {
+   "id": "twig-scatter",
+   "density": 0.12,
+   "clump": 0.2
+  },
+  {
+   "id": "stick-scatter",
+   "density": 0.04
+  },
+  {
+   "id": "fresh-fallen-limb",
+   "density": 0.02,
+   "reach": 30
+  },
+  {
+   "id": "mossy-log",
+   "density": 0.009,
+   "size": [
+    0.7,
+    1.1
+   ],
+   "reach": 40
+  },
+  {
+   "id": "honey-fungus",
+   "density": 0.4,
+   "clump": 0.9,
+   "far": "none",
+   "reach": 16,
+   "where": {
+    "patches": 0.12,
+    "scale": 5
+   }
+  },
+  {
+   "id": "bramble",
+   "density": 0.03,
+   "size": [
+    0.5,
+    0.9
+   ],
+   "clump": 0.6,
+   "reach": 30,
+   "where": {
+    "patches": 0.3,
+    "scale": 14
+   }
+  },
+  {
+   "id": "leaf-pile",
+   "density": 0.03,
+   "size": [
+    0.6,
+    1.2
+   ],
+   "clump": 0.6,
+   "reach": 30,
+   "where": {
+    "patches": 0.4,
+    "scale": 9
+   }
+  }
+ ],
+ "sky": "#a8b4a0",
+ "trees": [
+  {
+   "id": "oak",
+   "density": 30
+  },
+  {
+   "id": "beech",
+   "density": 35
+  }
+ ]
+}

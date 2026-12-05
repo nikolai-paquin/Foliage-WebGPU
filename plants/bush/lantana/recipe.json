@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "lantana",
+  "name": "Lantana",
+  "kind": "bush",
+  "seed": 505,
+  "structure": {"height":1.2,"stems":14,"spread":0.8,"envelope":"spreading","density":0.7,"droop":0.3},
+  "foliage": {"leafShape":"ovate","leafSize":0.06,"leafAspect":0.6,"serration":0.35,"leavesPerBranch":14,"arrangement":"opposite","fold":0.15,"gloss":0.3,"fuzz":0.2,"cluster":0.9,"clusterSize":7,"panicles":100,"panicleLength":0.07,"panicleWidth":0.6,"panicleFlowers":16,"panicleShape":"dome","floretSize":1.8,"flowerMix":0.5,"peduncle":0.05},
+  "surface": {"leaf":"#2e4e22","petal":"#f49a1c","centre":"#e84a7a","bark":"#6a5a44","barkType":"smooth","barkDeep":"#3a3024","barkAccent":"#8a7a62"}
+}

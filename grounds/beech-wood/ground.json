@@ -1,0 +1,159 @@
+{
+ "version": 1,
+ "id": "beech-wood",
+ "name": "Beech wood",
+ "group": "Woods",
+ "span": 6,
+ "seed": 31,
+ "sky": "#a8b4a0",
+ "floor": {
+  "litter": [
+   {
+    "id": "beech-litter",
+    "share": 0.55
+   },
+   {
+    "id": "old-leaf-litter",
+    "share": 0.35
+   },
+   {
+    "id": "twig-litter",
+    "share": 0.1
+   }
+  ],
+  "soil": "#33291e",
+  "bare": 0,
+  "patch": 1.5,
+  "macro": 0.12,
+  "relief": {
+   "bumps": 0.012,
+   "bumpScale": 0.1
+  },
+  "world": [
+   {
+    "colours": [
+     "#36220e",
+     "#311f0c"
+    ],
+    "share": 0.2,
+    "scale": 5,
+    "soft": 0.8
+   },
+   {
+    "colours": [
+     "#5e4630",
+     "#56402a"
+    ],
+    "share": 0.12,
+    "scale": 7,
+    "soft": 1
+   },
+   {
+    "colours": [
+     "#26321a",
+     "#2c381c"
+    ],
+    "share": 0.04,
+    "scale": 2.5,
+    "soft": 0.6,
+    "flat": 0.2
+   }
+  ]
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "wood-melick",
+    "share": 1
+   }
+  ],
+  "density": 0.4,
+  "radius": 40,
+  "amount": 0.05,
+  "patchiness": 0.9,
+  "scale": 5
+ },
+ "stood": [
+  {
+   "id": "beech-seedling",
+   "density": 0.3,
+   "size": [
+    0.7,
+    1.6
+   ],
+   "clump": 0.85,
+   "where": {
+    "patches": 0.3,
+    "scale": 8
+   },
+   "far": "none"
+  },
+  {
+   "id": "moss-clump",
+   "density": 0.3,
+   "size": [
+    0.8,
+    1.5
+   ],
+   "clump": 0.85,
+   "where": {
+    "patches": 0.12,
+    "scale": 5
+   },
+   "reach": 7
+  },
+  {
+   "id": "twig-scatter",
+   "density": 0.12,
+   "clump": 0.2
+  },
+  {
+   "id": "fresh-fallen-limb",
+   "density": 0.015,
+   "reach": 30
+  },
+  {
+   "id": "mossy-log",
+   "density": 0.006,
+   "size": [
+    0.7,
+    1.1
+   ],
+   "reach": 40
+  },
+  {
+   "id": "wood-anemone",
+   "density": 0.6,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.12,
+    "scale": 9
+   }
+  },
+  {
+   "id": "bracket",
+   "density": 0.2,
+   "clump": 0.9,
+   "where": {
+    "patches": 0.08,
+    "scale": 5
+   },
+   "reach": 14,
+   "far": "none"
+  }
+ ],
+ "trees": [
+  {
+   "id": "beech",
+   "density": 60
+  },
+  {
+   "id": "young-beech",
+   "density": 15
+  }
+ ]
+}

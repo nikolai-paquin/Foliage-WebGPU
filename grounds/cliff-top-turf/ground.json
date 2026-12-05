@@ -1,0 +1,202 @@
+{
+ "version": 1,
+ "id": "cliff-top-turf",
+ "name": "Cliff-top turf",
+ "group": "Shore",
+ "span": 6,
+ "seed": 204,
+ "sky": "#c4d4e4",
+ "floor": {
+  "litter": [
+   {
+    "id": "meadow-turf",
+    "share": 0.51
+   },
+   {
+    "id": "alpine-turf",
+    "share": 0.3
+   },
+   {
+    "id": "cushion-plant",
+    "share": 0.15
+   },
+   {
+    "id": "lichen-mat",
+    "share": 0.04
+   }
+  ],
+  "soil": "#4a4030",
+  "bare": 0.12,
+  "patch": 1.4,
+  "macro": 0.15,
+  "cover": 0.6,
+  "stones": {
+   "share": 0.03,
+   "colours": [
+    "#8e8a80",
+    "#a8a294",
+    "#6e6a62"
+   ],
+   "size": [
+    0.02,
+    0.1
+   ]
+  },
+  "relief": {
+   "bumps": 0.03,
+   "bumpScale": 0.8
+  },
+  "world": [
+   {
+    "colours": [
+     "#5e6e3a",
+     "#667640"
+    ],
+    "share": 0.3,
+    "scale": 7,
+    "soft": 1
+   },
+   {
+    "colours": [
+     "#7e7a6a",
+     "#868070"
+    ],
+    "share": 0.04,
+    "scale": 3,
+    "soft": 0.6,
+    "rough": 0.8
+   },
+   {
+    "colours": [
+     "#76783e",
+     "#7c7e42"
+    ],
+    "share": 0.08,
+    "scale": 5,
+    "soft": 0.9
+   }
+  ],
+  "graze": {
+   "colour": "#4c6932",
+   "amount": 0.8
+  }
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "lawn",
+    "share": 0.65
+   },
+   {
+    "id": "blue-fescue",
+    "share": 0.35
+   }
+  ],
+  "density": 0.6,
+  "radius": 60,
+  "amount": 0.85,
+  "patchiness": 0.6,
+  "scale": 4,
+  "heads": 0.4
+ },
+ "stood": [
+  {
+   "id": "thrift",
+   "density": 0.5,
+   "size": [
+    0.8,
+    1.3
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.5,
+    "scale": 8
+   },
+   "reach": 25
+  },
+  {
+   "id": "creeping-thyme",
+   "density": 0.15,
+   "size": [
+    0.7,
+    1.1
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.4,
+    "scale": 6
+   },
+   "reach": 18
+  },
+  {
+   "id": "cushion-plant",
+   "density": 0.04,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.3,
+    "scale": 6
+   },
+   "reach": 12
+  },
+  {
+   "id": "gorse",
+   "density": 0.004,
+   "size": [
+    0.3,
+    0.6
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.2,
+    "scale": 20
+   },
+   "reach": 40
+  },
+  {
+   "id": "creeping-juniper",
+   "density": 0.01,
+   "size": [
+    0.5,
+    0.9
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.2,
+    "scale": 14
+   },
+   "reach": 30
+  },
+  {
+   "id": "yarrow",
+   "density": 0.06,
+   "size": [
+    0.7,
+    1
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.3,
+    "scale": 9
+   }
+  },
+  {
+   "id": "daisy",
+   "density": 0.1,
+   "clump": 0.6,
+   "where": {
+    "patches": 0.4,
+    "scale": 8
+   }
+  }
+ ],
+ "trees": [
+  {
+   "id": "monterey-cypress",
+   "density": 2
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "anemone",
+  "name": "Anemone",
+  "kind": "flower",
+  "seed": 1906,
+  "structure": {"stems": 7, "stemHeight": 0.3, "stemRadius": 0.002, "bend": 0.3, "spacing": 0.04, "headType": "cup", "petalCount": 6, "petalLength": 0.03, "petalWidth": 0.03, "petalCurl": 1.5, "headSize": 0.004, "stamens": 40, "colours": 3, "buds": 0.15, "basalLeaves": 3, "leafRise": -0.3, "leafScale": 1, "stemLeaves": 3, "leafTaper": 0, "leafDivide": 2},
+  "foliage": {"leafShape": "pinnate", "leafAspect": 0.4, "leafSize": 0.05, "petiole": 0.4, "leavesPerNode": 3, "leafUp": 0.3, "leafDroop": 0.3},
+  "surface": {"bark": "#5a7a3a", "leaf": "#3e6a30", "petal": "#d01830", "centre": "#141018"}
+}

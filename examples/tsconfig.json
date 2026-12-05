@@ -1,0 +1,8 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["vite/client"],
+    "paths": { "@foliage/core/extras": ["../packages/core/src/extras.ts"], "@foliage/core": ["../packages/core/src/index.ts"], "@foliage/three/extras": ["../packages/three/src/extras.ts"], "@foliage/three": ["../packages/three/src/index.ts"] }
+  },
+  "include": ["three/*.ts"]
+}

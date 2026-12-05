@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "twig-scatter",
+  "name": "Twig scatter",
+  "kind": "log",
+  "seed": 9,
+  "structure": { "form": "sticks", "length": 0.35, "radius": 0.009, "count": 20, "forks": 2, "sink": 0 },
+  "surface": { "barkType": "smooth", "bark": "#86745f" }
+}

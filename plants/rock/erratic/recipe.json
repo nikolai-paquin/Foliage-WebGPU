@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "erratic",
+  "name": "Glacial erratic",
+  "kind": "rock",
+  "seed": 2505,
+  "structure": {
+    "size": 3.6,
+    "height": 0.8,
+    "elongation": 1.35,
+    "roughness": 0.4,
+    "facets": 2,
+    "cutDepth": 0.12,
+    "smoothing": 0.6,
+    "sink": 0.12,
+    "subdiv": 4,
+    "fracture": 4
+  },
+  "surface": {
+    "barkPack": "granite",
+    "rock": "#7f7a70",
+    "lichen": 0.2
+  }
+}

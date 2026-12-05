@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "salvia",
+  "name": "Salvia",
+  "kind": "flower",
+  "seed": 2208,
+  "structure": {
+    "stems": 16,
+    "stemHeight": 0.45,
+    "stemRadius": 0.0025,
+    "bend": 0.15,
+    "spacing": 0.04,
+    "headType": "bell",
+    "spire": 1,
+    "flowers": 28,
+    "petalCount": 3,
+    "petalLength": 0.012,
+    "petalWidth": 0.008,
+    "petalCurl": 0.4,
+    "headSize": 0.004,
+    "buds": 0.25,
+    "branches": 2,
+    "basalLeaves": 6,
+    "stemLeaves": 10,
+    "leafTaper": 0.7,
+    "leafScale": 0.4,
+    "leafRise": -0.25
+  },
+  "foliage": {
+    "leafShape": "lanceolate",
+    "leafAspect": 0.4,
+    "leafSize": 0.07,
+    "petiole": 0.1,
+    "leafUp": 0.4,
+    "leafDroop": 0.2,
+    "fuzz": 0.4
+  },
+  "surface": {
+    "bark": "#5e7656",
+    "leaf": "#6e8466",
+    "petal": "#5a3ad0",
+    "centre": "#3a2a8a"
+  }
+}

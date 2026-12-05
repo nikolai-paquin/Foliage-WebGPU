@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "dwarf-bamboo",
+  "name": "Dwarf bamboo",
+  "kind": "bamboo",
+  "seed": 53,
+  "structure": {
+    "height": 1.2,
+    "culms": 28,
+    "radius": 0.005,
+    "spread": 0.7,
+    "nodes": 12,
+    "branches": 0.8,
+    "branchLength": 0.15,
+    "shoots": 0
+  },
+  "foliage": {
+    "leafSize": 0.14,
+    "leavesPerBranch": 6,
+    "leafShape": "lanceolate",
+    "leafAspect": 0.3,
+    "leafDroop": 0.6,
+    "fold": 0.2,
+    "edge": "smooth",
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#7a9a42",
+    "barkType": "smooth",
+    "barkRough": 0.1,
+    "barkDeep": "#4a6024",
+    "leaf": "#4f8a2e"
+  },
+  "motion": {
+    "sway": 0.5,
+    "flutter": 0.7
+  }
+}

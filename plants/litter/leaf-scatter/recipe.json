@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "id": "leaf-scatter",
+  "name": "Leaf scatter",
+  "kind": "litter",
+  "seed": 811,
+  "foliage": {
+    "leafShape": "ovate",
+    "leafSize": 0.1,
+    "leafAspect": 0.65
+  },
+  "surface": {
+    "autumn": "#b8501a"
+  }
+}

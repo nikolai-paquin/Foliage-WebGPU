@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "washingtonia",
+  "name": "California fan palm",
+  "kind": "palm",
+  "seed": 2502,
+  "structure": {
+    "height": 11,
+    "trunkRadius": 0.4,
+    "lean": 0,
+    "curve": 0,
+    "swell": 0.3,
+    "rings": 0.3,
+    "thatch": 0.45,
+    "frondType": "fan",
+    "fronds": 30,
+    "frondLength": 3,
+    "leaflets": 50,
+    "arch": 0.45,
+    "spread": 0.75,
+    "petiole": 0.45,
+    "skirt": 0
+  },
+  "foliage": {
+    "leafShape": "lanceolate",
+    "leafAspect": 0.25,
+    "fold": 0.35,
+    "edge": "smooth",
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#7a6a58",
+    "barkType": "stringy",
+    "barkRough": 0.6,
+    "barkDeep": "#4a3e32",
+    "barkAccent": "#9a8a74",
+    "leaf": "#5b7d45",
+    "autumn": "#b39a72"
+  },
+  "motion": {
+    "sway": 0.3,
+    "stiffness": 0.7,
+    "flutter": 0.3
+  }
+}

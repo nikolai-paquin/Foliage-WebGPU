@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "dandelion",
+  "name": "Dandelion",
+  "kind": "flower",
+  "seed": 35,
+  "structure": {
+    "stems": 4,
+    "stemHeight": 0.15,
+    "petalCount": 100,
+    "petalLength": 0.019,
+    "petalWidth": 0.0016,
+    "petalCurl": 0.05,
+    "headSize": 0.011,
+    "basalLeaves": 9,
+    "leafRise": -0.5,
+    "stemRadius": 0.0018,
+    "bend": 0.5,
+    "buds": 0.25,
+    "seedHeads": 0.25,
+    "whorls": 1,
+    "fill": 0.6,
+    "leafScale": 1.8,
+    "clock": 60,
+    "globe": 0.3
+  },
+  "foliage": {
+    "leafShape": 2,
+    "leafAspect": 0.3,
+    "lobes": 6
+  },
+  "surface": {
+    "bark": "#6a8a3a",
+    "leaf": "#4f8a30",
+    "petal": "#f2c014",
+    "centre": "#f2efe0"
+  }
+}

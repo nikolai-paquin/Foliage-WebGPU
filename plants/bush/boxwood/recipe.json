@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "boxwood",
+  "name": "Boxwood",
+  "kind": "bush",
+  "seed": 1,
+  "structure": {
+    "height": 0.9,
+    "stems": 12,
+    "spread": 0.45,
+    "envelope": "box",
+    "density": 0.6,
+    "shear": 0.8
+  },
+  "foliage": {
+    "gloss": 0.65,
+    "leafSize": 0.025,
+    "leavesPerBranch": 40,
+    "leafShape": 0,
+    "leafAspect": 0.6,
+    "serration": 0,
+    "fold": 0,
+    "clusterSize": 15,
+    "evergreen": true,
+    "cluster": 1
+  },
+  "surface": {
+    "leaf": "#2f5a26",
+    "bark": "#6b5a44",
+    "barkType": "smooth",
+    "barkPack": "smooth",
+    "barkDeep": "#3c3226",
+    "barkAccent": "#8a7c66"
+  }
+}

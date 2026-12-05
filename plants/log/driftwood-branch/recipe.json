@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "driftwood-branch",
+  "name": "Driftwood branch",
+  "kind": "log",
+  "seed": 47,
+  "structure": {
+    "form": "driftwood",
+    "length": 1.1,
+    "radius": 0.065,
+    "taper": 0.4,
+    "endA": "broken",
+    "endB": "broken",
+    "stubs": 3,
+    "forks": 1,
+    "flare": 0,
+    "crook": 0.8,
+    "sink": 0.1,
+    "flutes": 0.9,
+    "twist": 0.5,
+    "knots": 2,
+    "checks": 1,
+    "loops": 1,
+    "mesh": "driftwood/driftwood-branch"
+  },
+  "surface": {
+    "bark": "#5a3626",
+    "wood": "#7c4c34",
+    "woodDark": "#22100a",
+    "barkAccent": "#5e3624"
+  }
+}

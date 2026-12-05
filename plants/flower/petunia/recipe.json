@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "petunia",
+  "name": "Petunia",
+  "kind": "flower",
+  "seed": 2402,
+  "structure": {
+    "stems": 16,
+    "stemHeight": 0.2,
+    "stemRadius": 0.002,
+    "bend": 0.8,
+    "spacing": 0.06,
+    "headType": "cup",
+    "petalCount": 5,
+    "petalLength": 0.035,
+    "petalWidth": 0.04,
+    "petalCurl": 1.5,
+    "headSize": 0.005,
+    "blotch": 0.45,
+    "nod": 35,
+    "branches": 2,
+    "buds": 0.15,
+    "basalLeaves": 0,
+    "stemLeaves": 6,
+    "leafTaper": 0.3
+  },
+  "foliage": {
+    "leafShape": "ovate",
+    "leafAspect": 0.6,
+    "leafSize": 0.05,
+    "petiole": 0.1,
+    "leafUp": 0.5,
+    "leafDroop": 0.4,
+    "serration": 0,
+    "edge": "smooth",
+    "fuzz": 0.4
+  },
+  "surface": {
+    "bark": "#5a8a3a",
+    "leaf": "#4e8436",
+    "petal": "#8a2ab8",
+    "centre": "#3a0a48"
+  }
+}

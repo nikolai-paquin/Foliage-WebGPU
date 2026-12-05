@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "thrift",
+  "name": "Thrift",
+  "kind": "flower",
+  "seed": 2201,
+  "structure": {
+    "stems": 20,
+    "stemHeight": 0.085,
+    "stemRadius": 0.0009,
+    "bend": 0.25,
+    "spacing": 0.014,
+    "headType": "umbel",
+    "flowers": 24,
+    "spire": 1,
+    "petalCount": 5,
+    "petalLength": 0.0045,
+    "petalWidth": 0.003,
+    "petalCurl": 0,
+    "headSize": 0.008,
+    "buds": 0.1,
+    "basalLeaves": 12,
+    "leafScale": 2.1,
+    "leafRise": 0
+  },
+  "foliage": {
+    "leafShape": "linear",
+    "leafAspect": 0.1,
+    "serration": 0,
+    "edge": "smooth"
+  },
+  "surface": {
+    "bark": "#6a8a50",
+    "leaf": "#6a9a50",
+    "petal": "#e070a8",
+    "centre": "#b84a88"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "foxtail-lily",
+  "name": "Foxtail lily",
+  "kind": "flower",
+  "seed": 2501,
+  "structure": {"stems": 4, "stemHeight": 1.5, "stemRadius": 0.007, "bend": 0.08, "spacing": 0.07, "headType": "bell", "spire": 1, "florets": 520, "petalCount": 6, "petalLength": 0.011, "petalWidth": 0.004, "headSize": 0.032, "spiky": 0.2, "inner": 0.12, "buds": 0.1, "seedHeads": 0.1, "basalLeaves": 9, "leafScale": 1.1, "leafRise": -0.3},
+  "foliage": {"leafShape": "linear", "leafAspect": 0.12, "serration": 0, "edge": "smooth", "veins": "parallel"},
+  "surface": {"bark": "#6f8a4a", "leaf": "#5d8048", "petal": "#f2c23a", "centre": "#d8862a"}
+}

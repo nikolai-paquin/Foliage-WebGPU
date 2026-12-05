@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "daffodil",
+  "name": "Daffodil",
+  "kind": "flower",
+  "seed": 112,
+  "structure": {"stems": 8, "stemHeight": 0.38, "headType": "cup", "petalCount": 6, "petalLength": 0.035, "petalWidth": 0.02, "petalCurl": 0.3, "headSize": 0.007, "basalLeaves": 3, "leafScale": 1.3, "nod": 80, "corona": 1, "tubeFlare": 0.5, "frill": 0.5, "stemRadius": 0.003, "bend": 0.2, "buds": 0.15, "budNod": 30},
+  "foliage": {"leafShape": "linear", "leafAspect": 0.3, "serration": 0},
+  "surface": {"bark": "#5a8a4a", "leaf": "#5a8a52", "petal": "#f4d630", "centre": "#f0b418"}
+}

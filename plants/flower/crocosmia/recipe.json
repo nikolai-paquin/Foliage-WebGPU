@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "crocosmia",
+  "name": "Crocosmia",
+  "kind": "flower",
+  "seed": 2207,
+  "structure": {
+    "stems": 6,
+    "stemHeight": 0.8,
+    "stemRadius": 0.0025,
+    "bend": 0.4,
+    "spacing": 0.05,
+    "headType": "bell",
+    "spire": 0,
+    "flowers": 12,
+    "petalCount": 6,
+    "petalLength": 0.03,
+    "petalWidth": 0.01,
+    "petalCurl": 0.6,
+    "headSize": 0.004,
+    "tube": 0.4,
+    "tubeFlare": 0.5,
+    "buds": 0.35,
+    "branches": 2,
+    "basalLeaves": 5,
+    "leafScale": 1.8
+  },
+  "foliage": {
+    "leafShape": "linear",
+    "leafAspect": 0.12,
+    "serration": 0,
+    "edge": "smooth"
+  },
+  "surface": {
+    "bark": "#5a8a40",
+    "leaf": "#4a7a3a",
+    "petal": "#e83c14",
+    "centre": "#f0a020"
+  }
+}

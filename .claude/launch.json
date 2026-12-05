@@ -1,0 +1,31 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "studio",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
+      "port": 5284
+    },
+    {
+      "name": "pages-preview",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "vite",
+        "preview",
+        "--base",
+        "/WebGPU-Foliage-Generator/",
+        "--port",
+        "5286",
+        "--strictPort",
+        "--outDir",
+        "dist",
+        "apps/studio"
+      ],
+      "port": 5286
+    }
+  ]
+}

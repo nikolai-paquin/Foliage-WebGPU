@@ -1,0 +1,137 @@
+{
+ "version": 1,
+ "id": "tidal-mudflat",
+ "name": "Tidal mudflat",
+ "group": "Wet",
+ "span": 8,
+ "seed": 205,
+ "sky": "#c8d2d8",
+ "floor": {
+  "litter": [],
+  "soil": "#5e5546",
+  "bare": 1,
+  "patch": 1.6,
+  "macro": 0.14,
+  "paint": [
+   {
+    "colours": [
+     "#e4dccc",
+     "#c8bca8",
+     "#3a3428"
+    ],
+    "share": 0.08,
+    "scale": 2,
+    "dot": 0.01
+   }
+  ],
+  "relief": {
+   "ripples": {
+    "length": 0.08,
+    "height": 0.004,
+    "angle": 20,
+    "wander": 0.8
+   },
+   "bumps": 0.012,
+   "bumpScale": 0.4
+  },
+  "world": [
+   {
+    "colours": [
+     "#3e382e",
+     "#443e32"
+    ],
+    "share": 0.35,
+    "scale": 9,
+    "soft": 0.7,
+    "flat": 1,
+    "rough": 0.15
+   },
+   {
+    "colours": [
+     "#6e6656",
+     "#766e5c"
+    ],
+    "share": 0.15,
+    "scale": 6,
+    "soft": 1
+   },
+   {
+    "colours": [
+     "#3e4a2c",
+     "#44502e"
+    ],
+    "share": 0.05,
+    "scale": 2,
+    "soft": 0.7,
+    "flat": 0.8
+   }
+  ]
+ },
+ "stood": [
+  {
+   "id": "glasswort",
+   "density": 0.8,
+   "size": [
+    1.4,
+    2
+   ],
+   "clump": 0.9,
+   "where": {
+    "patches": 0.3,
+    "scale": 8
+   },
+   "reach": 25
+  },
+  {
+   "id": "shell-scatter",
+   "density": 0.03,
+   "size": [
+    0.7,
+    1.1
+   ],
+   "clump": 0.5,
+   "where": {
+    "patches": 0.3,
+    "scale": 10
+   },
+   "reach": 12
+  },
+  {
+   "id": "sea-lettuce",
+   "density": 0.02,
+   "size": [
+    0.6,
+    1
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.2,
+    "scale": 8
+   },
+   "reach": 12
+  },
+  {
+   "id": "tide-wrack",
+   "density": 0.15,
+   "size": [
+    0.5,
+    0.9
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.2,
+    "scale": 10
+   },
+   "reach": 30
+  },
+  {
+   "id": "driftwood-branch",
+   "density": 0.002,
+   "size": [
+    0.7,
+    1
+   ],
+   "reach": 30
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "travellers-palm",
+  "name": "Traveller's palm",
+  "kind": "palm",
+  "seed": 2101,
+  "structure": {
+    "height": 4.2,
+    "trunkRadius": 0.16,
+    "lean": 0,
+    "curve": 0.5,
+    "swell": 0.15,
+    "rings": 0.9,
+    "fronds": 18,
+    "frondLength": 3.6,
+    "leaflets": 80,
+    "leafletLength": 0.15,
+    "leafletAngle": 75,
+    "arch": 0.35,
+    "spread": 0.6,
+    "petiole": 0.42,
+    "plane": 1
+  },
+  "foliage": {
+    "gloss": 0.4,
+    "leafShape": "round",
+    "leafAspect": 1,
+    "fold": 0,
+    "edge": "smooth",
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#8a8470",
+    "barkType": "smooth",
+    "barkRough": 0.5,
+    "barkDeep": "#4e4a3c",
+    "barkAccent": "#a8a28a",
+    "leaf": "#3e7a2c"
+  },
+  "motion": {
+    "sway": 0.25,
+    "stiffness": 0.6,
+    "flutter": 0.5
+  }
+}

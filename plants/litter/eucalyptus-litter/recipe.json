@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "eucalyptus-litter",
+  "name": "Eucalyptus litter",
+  "kind": "litter",
+  "seed": 2114,
+  "structure": {
+    "radius": 0.9,
+    "leaves": 1600,
+    "green": 0.45,
+    "brown": 0.4,
+    "curl": 0.45,
+    "tilt": 0.25,
+    "clumping": 0.5,
+    "edge": 0.7,
+    "twigs": 30
+  },
+  "foliage": {
+    "leafShape": "lanceolate",
+    "leafSize": 0.14,
+    "leafAspect": 0.28,
+    "sizeVary": 0.3
+  },
+  "surface": {
+    "autumn": "#b89a6a",
+    "leaf": "#7a907c"
+  }
+}

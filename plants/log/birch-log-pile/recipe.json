@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "birch-log-pile",
+  "name": "Birch log pile",
+  "kind": "log",
+  "seed": 2213,
+  "structure": {
+    "form": "pile",
+    "count": 6,
+    "length": 0.7,
+    "radius": 0.08,
+    "taper": 0.03,
+    "bend": 0,
+    "endA": "sawn",
+    "endB": "sawn"
+  },
+  "surface": {
+    "barkType": "papery",
+    "bark": "#ddd8cc",
+    "barkDeep": "#1c1a18",
+    "barkRough": 0.3,
+    "barkAccent": "#cdbba8",
+    "wood": "#e6d6b2",
+    "woodDark": "#c8ac80",
+    "heart": 0.1,
+    "lichen": 0.1,
+    "barkScale": 0.15
+  }
+}

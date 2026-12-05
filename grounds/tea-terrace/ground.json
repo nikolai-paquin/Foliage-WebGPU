@@ -1,0 +1,91 @@
+{
+ "version": 1,
+ "id": "tea-terrace",
+ "name": "Tea rows",
+ "group": "Fields",
+ "span": 4,
+ "seed": 236,
+ "sky": "#c4d4dc",
+ "floor": {
+  "litter": [
+   {
+    "id": "old-leaf-litter",
+    "share": 0.4
+   },
+   {
+    "id": "green-litter",
+    "share": 0.6
+   }
+  ],
+  "soil": "#4a3424",
+  "bare": 0.5,
+  "patch": 1.5,
+  "macro": 0.1,
+  "relief": {
+   "ripples": {
+    "length": 1.8,
+    "height": 0.04,
+    "angle": 90,
+    "wander": 0.02
+   },
+   "bumps": 0.01,
+   "bumpScale": 0.1
+  },
+  "world": [
+   {
+    "colours": [
+     "#3a2c1e",
+     "#42321f"
+    ],
+    "share": 0.25,
+    "scale": 10,
+    "soft": 1
+   }
+  ],
+  "graze": {
+   "colour": "#38571c",
+   "amount": 0.9
+  }
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "lawn",
+    "share": 1
+   }
+  ],
+  "density": 0.5,
+  "radius": 40,
+  "amount": 0.25,
+  "patchiness": 0.9,
+  "scale": 3,
+  "rows": {
+   "spacing": 1.8,
+   "angle": 0
+  }
+ },
+ "stood": [
+  {
+   "id": "tea-bush",
+   "density": 0.45,
+   "size": [
+    1.05,
+    1.25
+   ],
+   "clump": 0,
+   "reach": 15,
+   "line": {
+    "width": 0.05,
+    "angle": 0,
+    "every": 1.8,
+    "turn": 4
+   }
+  }
+ ],
+ "trees": [
+  {
+   "id": "silk-tree",
+   "density": 3
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "version": 1,
+ "id": "prairie",
+ "name": "Tallgrass prairie",
+ "group": "Fields",
+ "span": 6,
+ "seed": 233,
+ "sky": "#c4d4e4",
+ "floor": {
+  "litter": [
+   {
+    "id": "dry-turf",
+    "share": 0.6
+   },
+   {
+    "id": "meadow-turf",
+    "share": 0.4
+   }
+  ],
+  "soil": "#4a3a26",
+  "bare": 0.08,
+  "patch": 1.5,
+  "cover": 0.9,
+  "macro": 0.12,
+  "world": [
+   {
+    "colours": [
+     "#6e6a3a",
+     "#76703e"
+    ],
+    "share": 0.25,
+    "scale": 10,
+    "soft": 1
+   },
+   {
+    "colours": [
+     "#8a7a48",
+     "#92804c"
+    ],
+    "share": 0.08,
+    "scale": 5,
+    "soft": 0.8
+   }
+  ]
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "tall-fescue",
+    "share": 0.55
+   },
+   {
+    "id": "wild-meadow",
+    "share": 0.45
+   }
+  ],
+  "density": 1,
+  "radius": 60,
+  "patchiness": 0.6,
+  "scale": 7,
+  "heads": 0.6
+ },
+ "stood": [
+  {
+   "id": "coneflower",
+   "density": 0.3,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.5,
+    "scale": 10
+   }
+  },
+  {
+   "id": "black-eyed-susan",
+   "density": 0.25,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.4,
+    "scale": 10
+   }
+  },
+  {
+   "id": "aster",
+   "density": 0.08,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.3,
+    "scale": 10
+   }
+  },
+  {
+   "id": "yarrow",
+   "density": 0.06,
+   "clump": 0.6,
+   "where": {
+    "patches": 0.3,
+    "scale": 8
+   }
+  },
+  {
+   "id": "lupin",
+   "density": 0.02,
+   "size": [
+    0.8,
+    1.1
+   ],
+   "clump": 0.7,
+   "where": {
+    "patches": 0.2,
+    "scale": 12
+   }
+  },
+  {
+   "id": "reeds",
+   "density": 0.6,
+   "size": [
+    0.95,
+    1.2
+   ],
+   "clump": 0.4,
+   "where": {
+    "patches": 0.85,
+    "scale": 9
+   },
+   "reach": 15
+  }
+ ]
+}

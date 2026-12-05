@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "carnation",
+  "name": "Carnation",
+  "kind": "flower",
+  "seed": 2401,
+  "structure": {
+    "stems": 7,
+    "stemHeight": 0.5,
+    "stemRadius": 0.002,
+    "bend": 0.25,
+    "spacing": 0.05,
+    "headType": "cup",
+    "petalCount": 40,
+    "petalLength": 0.026,
+    "petalWidth": 0.024,
+    "petalCurl": 0.7,
+    "headSize": 0.008,
+    "whorls": 1,
+    "fill": 0.3,
+    "ruffle": 0.9,
+    "nod": 10,
+    "buds": 0.25,
+    "basalLeaves": 4,
+    "stemLeaves": 10,
+    "leafTaper": 0.5
+  },
+  "foliage": {
+    "leafShape": "linear",
+    "leafAspect": 0.1,
+    "leafSize": 0.1,
+    "petiole": 0,
+    "arrangement": "opposite",
+    "leafUp": 0.4,
+    "leafDroop": 0.4,
+    "serration": 0,
+    "edge": "smooth",
+    "gloss": 0.3
+  },
+  "surface": {
+    "bark": "#6e9088",
+    "leaf": "#7a9c98",
+    "petal": "#e8487e",
+    "centre": "#b82a58"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "id": "pond",
+  "name": "Pond",
+  "kind": "biome",
+  "about": "A still lowland pond: water lilies floating, a belt of reeds and club-rush in the shallows, hornwort and milfoil under the surface, sedge on the bank.",
+  "layers": {
+    "grass": { "pick": 3, "plants": [
+      {"plant":"reeds","density":60,"scale":[0.9,1.3],"inWater":true,"ring":[0.8,1],"clumps":4,"spread":1},
+      {"plant":"club-rush","density":20,"scale":[0.9,1.2],"inWater":true,"ring":[0.75,1],"clumps":2,"spread":1},
+      {"plant":"sedge","density":14,"scale":[0.9,1.3],"ring":[0.7,1],"clumps":2,"spread":1.5}
+    ]},
+    "ground": { "pick": 3, "detail": 0.3, "plants": [
+      {"plant":"water-lily","density":30,"scale":[0.8,1.2],"inWater":"float","ring":[0.15,0.8],"clumps":2,"spread":1.2},
+      {"plant":"hornwort","density":20,"scale":[0.8,1.2],"inWater":true,"ring":[0.1,0.7]},
+      {"plant":"water-milfoil","density":12,"scale":[0.8,1.1],"inWater":true,"ring":[0.2,0.7]}
+    ]}
+  },
+  "ground": {"pack":"mud","detail":0.03,"spacing":0.9},
+  "water": {"radius":0.55,"offset":[0.1,0.2],"shape":0.4,"murk":0.6,"ripple":0.15,"sky":"#6d7c88"}
+}

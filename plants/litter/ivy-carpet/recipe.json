@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "ivy-carpet",
+  "name": "Ivy carpet",
+  "kind": "litter",
+  "seed": 2408,
+  "structure": {
+    "leaves": 1400,
+    "radius": 0.8,
+    "green": 1,
+    "brown": 0,
+    "curl": 0,
+    "tilt": 0.55,
+    "clumping": 0.15,
+    "edge": 0.3
+  },
+  "foliage": {
+    "leafShape": "palmate",
+    "lobes": 3,
+    "leafSize": 0.1,
+    "leafAspect": 1,
+    "sizeVary": 0.4,
+    "gloss": 0.7,
+    "veinStrength": 1
+  },
+  "surface": {
+    "leaf": "#142a0e",
+    "autumn": "#4a6a2a"
+  }
+}

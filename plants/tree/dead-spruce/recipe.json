@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "id": "dead-spruce",
+  "name": "Dead spruce",
+  "kind": "tree",
+  "seed": 3108,
+  "structure": {
+    "height": 22,
+    "trunkRadius": 0.26,
+    "flare": 0.35,
+    "wander": 0.05,
+    "bareTrunk": 0.05,
+    "fork": 0,
+    "shape": 0,
+    "branches": 60,
+    "whorl": 5,
+    "branchAngle": 100,
+    "angleVary": 10,
+    "branchLength": 0.15,
+    "sideBranches": 2,
+    "sideLength": 0.4,
+    "levels": 2,
+    "curve": -30,
+    "curveBack": 10,
+    "curveVary": 20,
+    "droop": 0.85,
+    "lightPull": 0,
+    "taper": 0.6,
+    "thinning": 1,
+    "bole": 0.8,
+    "fineTwigs": 1
+  },
+  "foliage": {
+    "leavesPerBranch": 0
+  },
+  "surface": {
+    "bark": "#7a7268",
+    "barkType": "plated",
+    "barkPack": "plated",
+    "barkDeep": "#2e2822",
+    "barkAccent": "#aaa498",
+    "barkScale": 0.3,
+    "barkRough": 0.6,
+    "lichen": 0.2
+  },
+  "motion": {
+    "sway": 0.2,
+    "stiffness": 0.8
+  }
+}

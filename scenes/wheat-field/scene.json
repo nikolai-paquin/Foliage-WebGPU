@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "id": "wheat-field",
+  "name": "Wheat field",
+  "kind": "scene",
+  "seed": 110,
+  "radius": 8,
+  "items": [
+    {"plant":"poplar","count":5,"minScale":0.35,"maxScale":0.45,"variants":1,"ring":[0.85,0.98],"arc":[190,350],"detail":0.25},
+    {"plant":"wheat","count":90,"minScale":1.4,"maxScale":1.8,"variants":1,"ring":[0,0.8],"arc":[-20,200],"detail":0.09},
+    {"plant":"poppy","count":18,"minScale":2,"maxScale":2.6,"variants":1,"ring":[0.72,0.97],"arc":[-10,190],"clumps":3,"spread":0.7,"detail":0.35},
+    {"plant":"cornflower","count":14,"minScale":1.8,"maxScale":2.4,"variants":1,"ring":[0.72,0.97],"arc":[0,200],"clumps":3,"spread":0.7,"detail":0.35}
+  ],
+  "ground": { "pack": "soil","plant":"dry-tuft","detail":0.12,"spacing":0.9}
+}

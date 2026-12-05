@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": "old-man-cactus",
+  "name": "Old man cactus",
+  "kind": "succulent",
+  "seed": 17,
+  "structure": {
+    "form": "column",
+    "height": 1.6,
+    "radius": 0.1,
+    "ribs": 24,
+    "ribDepth": 0.3,
+    "stems": 3,
+    "spines": 0.8,
+    "spineLength": 0.025,
+    "spineCount": 3,
+    "hair": 1
+  },
+  "surface": {
+    "bark": "#a4ae96",
+    "barkType": "smooth",
+    "barkDeep": "#6e7a62",
+    "barkAccent": "#a4ae96",
+    "leaf": "#eeebe2"
+  },
+  "motion": { "sway": 0, "flutter": 0, "stiffness": 1 }
+}

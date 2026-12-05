@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "hydrangea",
+  "name": "Hydrangea",
+  "kind": "bush",
+  "seed": 28,
+  "structure": {
+    "height": 1.2,
+    "stems": 12,
+    "spread": 0.7,
+    "envelope": "round",
+    "density": 0.6
+  },
+  "foliage": {
+    "leafShape": "ovate",
+    "leafSize": 0.12,
+    "leafAspect": 0.65,
+    "serration": 0.5,
+    "leavesPerBranch": 10,
+    "fold": 0.15,
+    "cluster": 0.5,
+    "clusterSize": 8,
+    "arrangement": "opposite",
+    "gloss": 0.5,
+    "panicles": 45,
+    "panicleLength": 0.24,
+    "panicleWidth": 0.6,
+    "panicleFlowers": 60,
+    "panicleHang": 0,
+    "panicleShape": "dome",
+    "floretSize": 1.4,
+    "flowerMix": 0.45,
+    "peduncle": 0.12
+  },
+  "surface": {
+    "leaf": "#24461e",
+    "petal": "#e49ac0",
+    "bark": "#6a5a44",
+    "barkType": "smooth",
+    "barkPack": "smooth",
+    "barkDeep": "#3a3020",
+    "barkAccent": "#8a7a62",
+    "autumn": "#a8602a",
+    "centre": "#86a2e6"
+  }
+}

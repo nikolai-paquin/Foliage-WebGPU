@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "lupin",
+  "name": "Lupin",
+  "kind": "flower",
+  "seed": 33,
+  "structure": {
+    "leafScale": 0.4,
+    "stems": 13,
+    "stemHeight": 1,
+    "headType": "bell",
+    "petalCount": 3,
+    "petalLength": 0.03,
+    "petalWidth": 0.026,
+    "petalCurl": 0.4,
+    "headSize": 0.01,
+    "basalLeaves": 6,
+    "flowers": 46,
+    "spire": 1,
+    "stemRadius": 0.005,
+    "buds": 0.3,
+    "seedHeads": 0.1,
+    "leafRise": -0.3,
+    "stemLeaves": 4,
+    "colours": 2
+  },
+  "foliage": {
+    "leafShape": "palmate-compound",
+    "leafAspect": 0.5,
+    "leafSize": 0.1,
+    "petiole": 0.5,
+    "leafUp": 0.6,
+    "leafDroop": 0.2
+  },
+  "surface": {
+    "bark": "#4f7a35",
+    "leaf": "#4a7a3a",
+    "petal": "#6a4ad0",
+    "centre": "#f0eef8"
+  }
+}

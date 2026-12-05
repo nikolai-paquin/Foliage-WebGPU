@@ -1,0 +1,139 @@
+{
+ "version": 1,
+ "id": "wildflower-meadow",
+ "name": "Wildflower meadow",
+ "group": "Fields",
+ "span": 4,
+ "seed": 61,
+ "sky": "#c4d4e2",
+ "floor": {
+  "litter": [
+   {
+    "id": "meadow-turf",
+    "share": 0.75
+   },
+   {
+    "id": "dry-turf",
+    "share": 0.25
+   }
+  ],
+  "soil": "#4a3a26",
+  "bare": 0.08,
+  "patch": 1.5,
+  "cover": 1,
+  "macro": 0.1,
+  "graze": {
+   "colour": "#3a4a1e"
+  },
+  "world": [
+   {
+    "colours": [
+     "#4c5c26",
+     "#54622a"
+    ],
+    "share": 0.2,
+    "scale": 8,
+    "soft": 1
+   },
+   {
+    "colours": [
+     "#5a5a2c",
+     "#626232"
+    ],
+    "share": 0.1,
+    "scale": 5,
+    "soft": 1
+   }
+  ]
+ },
+ "cover": {
+  "grass": [
+   {
+    "id": "meadow",
+    "share": 0.5
+   },
+   {
+    "id": "wild-meadow",
+    "share": 0.5
+   }
+  ],
+  "patchiness": 0.6,
+  "scale": 6,
+  "heads": 0.5
+ },
+ "stood": [
+  {
+   "id": "poppy",
+   "density": 0.15,
+   "clump": 0.6,
+   "where": {
+    "patches": 0.5,
+    "scale": 10
+   }
+  },
+  {
+   "id": "cornflower",
+   "density": 0.12,
+   "clump": 0.6,
+   "where": {
+    "patches": 0.5,
+    "scale": 9
+   }
+  },
+  {
+   "id": "oxeye-daisy",
+   "density": 0.2,
+   "clump": 0.6,
+   "where": {
+    "patches": 0.5,
+    "scale": 10
+   }
+  },
+  {
+   "id": "buttercup",
+   "density": 0.2,
+   "clump": 0.6,
+   "where": {
+    "patches": 0.6,
+    "scale": 10
+   }
+  },
+  {
+   "id": "yarrow",
+   "density": 0.06,
+   "clump": 0.6,
+   "where": {
+    "patches": 0.4,
+    "scale": 10
+   }
+  },
+  {
+   "id": "wildflower-mix",
+   "density": 0.08,
+   "clump": 0.6,
+   "where": {
+    "patches": 0.4,
+    "scale": 10
+   }
+  },
+  {
+   "id": "queen-annes-lace",
+   "density": 0.02,
+   "clump": 0.6,
+   "where": {
+    "patches": 0.3,
+    "scale": 12
+   }
+  },
+  {
+   "id": "clover",
+   "density": 0.2,
+   "clump": 0.7,
+   "where": {
+    "patches": 0.4,
+    "scale": 6
+   },
+   "far": "none"
+  }
+ ]
+}

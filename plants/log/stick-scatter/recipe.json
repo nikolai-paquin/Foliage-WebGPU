@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "stick-scatter",
+  "name": "Stick scatter",
+  "kind": "log",
+  "seed": 5,
+  "structure": { "form": "sticks", "length": 0.9, "radius": 0.02, "count": 12, "forks": 2, "sink": 0 },
+  "surface": { "barkType": "smooth", "bark": "#7a6a58" }
+}

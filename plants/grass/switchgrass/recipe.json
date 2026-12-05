@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "switchgrass",
+  "name": "Switchgrass",
+  "kind": "grass",
+  "seed": 1814,
+  "structure": {"patchRadius": 0.45, "density": 3000, "height": 1.0, "heightVary": 0.25, "width": 0.006, "lean": 0.12, "curl": 0.2, "clumping": 0.9, "seedHeads": 70, "spike": 0, "spikeletSize": 0.6, "dryness": 0.1},
+  "surface": {"leaf": "#5a7a48", "straw": "#a0543a"}
+}

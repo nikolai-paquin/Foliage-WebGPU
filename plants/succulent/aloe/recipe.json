@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "aloe",
+  "name": "Aloe",
+  "kind": "succulent",
+  "seed": 65,
+  "structure": {
+    "form": "rosette",
+    "height": 0.5,
+    "stems": 3,
+    "leaves": 26,
+    "leafWidth": 0.17,
+    "leafThick": 0.75,
+    "spread": 0.18,
+    "spines": 0.9,
+    "spineLength": 0.008,
+    "spots": 1,
+    "stalk": 2,
+    "flowers": 22
+  },
+  "foliage": {
+    "leafShape": "needle",
+    "leafAspect": 0.3
+  },
+  "surface": {
+    "bark": "#78985a",
+    "barkType": "smooth",
+    "barkRough": 0.05,
+    "barkDeep": "#4a6a34",
+    "barkAccent": "#78985a",
+    "leaf": "#e8e0b0",
+    "petal": "#e8702a",
+    "centre": "#d0a030"
+  },
+  "motion": {
+    "sway": 0,
+    "flutter": 0,
+    "stiffness": 1
+  }
+}

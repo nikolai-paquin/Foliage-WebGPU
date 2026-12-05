@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "id": "shell-scatter",
+ "name": "Shell scatter",
+ "kind": "litter",
+ "seed": 2836,
+ "structure": {
+  "form": "scatter",
+  "radius": 0.8,
+  "leaves": 500,
+  "clumping": 0.4,
+  "edge": 0.7,
+  "tilt": 0.1,
+  "curl": 0,
+  "green": 0,
+  "brown": 0.15
+ },
+ "foliage": {
+  "leafShape": "ovate",
+  "leafSize": 0.03,
+  "leafAspect": 0.85,
+  "sizeVary": 0.5
+ },
+ "surface": {
+  "leaf": "#e8dcc8",
+  "autumn": "#c8b090"
+ }
+}

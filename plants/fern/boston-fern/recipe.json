@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "boston-fern",
+  "name": "Boston fern",
+  "kind": "fern",
+  "seed": 190,
+  "structure": {"fronds":40,"frondLength":0.9,"arch":0.75,"pinnaePairs":48,"pinnaLength":0.075,"pinnaAngle":85,"taper":0.5,"stipe":0.06,"spread":0.8,"pinnaDroop":0.1},
+  "foliage": {"leafShape":1,"leafAspect":0.55,"fold":0.2,"serration":0.15},
+  "surface": {"leaf":"#4e9a2e","bark":"#4a6a2a"}
+}

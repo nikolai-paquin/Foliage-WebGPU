@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "gentian",
+  "name": "Gentian",
+  "kind": "flower",
+  "seed": 2106,
+  "structure": {"stems": 7, "stemHeight": 0.05, "stemRadius": 0.002, "bend": 0.2, "spacing": 0.025, "headType": "cup", "petalCount": 5, "petalLength": 0.045, "petalWidth": 0.026, "petalCurl": 0.6, "headSize": 0.006, "blotch": 0.2, "basalLeaves": 4, "leafRise": -0.8, "leafScale": 1.6},
+  "foliage": {"leafShape": "elliptic", "leafAspect": 0.4, "serration": 0, "edge": "smooth", "gloss": 0.6},
+  "surface": {"bark": "#4a6a30", "leaf": "#3a6a2a", "petal": "#1a2ab0", "centre": "#4a8a3a"}
+}

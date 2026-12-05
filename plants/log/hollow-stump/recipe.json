@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "hollow-stump",
+  "name": "Hollow stump",
+  "kind": "log",
+  "seed": 2311,
+  "structure": {
+    "form": "stump",
+    "length": 1.1,
+    "radius": 0.3,
+    "flare": 0.6,
+    "hollow": 0.8,
+    "endB": "broken",
+    "peel": 0.3
+  },
+  "surface": {
+    "barkPack": "furrowed",
+    "bark": "#5e5040",
+    "moss": 0.3,
+    "woodDark": "#3a2618",
+    "wood": "#9a7c58"
+  }
+}

@@ -1,0 +1,111 @@
+{
+ "version": 1,
+ "id": "vegetable-patch",
+ "name": "Vegetable patch",
+ "group": "Gardens",
+ "span": 4,
+ "seed": 66,
+ "sky": "#c8d8e4",
+ "floor": {
+  "litter": [
+   {
+    "id": "ploughed-earth",
+    "share": 0.85
+   },
+   {
+    "id": "dry-turf",
+    "share": 0.15
+   }
+  ],
+  "soil": "#4a3826",
+  "bare": 0.6,
+  "patch": 1.5,
+  "macro": 0.08,
+  "relief": {
+   "ripples": {
+    "length": 0.6,
+    "height": 0.05,
+    "angle": 90,
+    "wander": 0.03
+   },
+   "bumps": 0.012,
+   "bumpScale": 0.1
+  }
+ },
+ "stood": [
+  {
+   "id": "tomato",
+   "density": 0.45,
+   "size": [
+    0.8,
+    1.1
+   ],
+   "clump": 0.9,
+   "where": {
+    "patches": 0.3,
+    "scale": 6
+   },
+   "reach": 30
+  },
+  {
+   "id": "pumpkin",
+   "density": 0.12,
+   "size": [
+    0.8,
+    1.1
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.2,
+    "scale": 6
+   },
+   "reach": 30
+  },
+  {
+   "id": "runner-beans",
+   "density": 0.09,
+   "size": [
+    0.8,
+    1
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.2,
+    "scale": 8
+   },
+   "reach": 40
+  },
+  {
+   "id": "sunflower",
+   "density": 0.12,
+   "size": [
+    0.8,
+    1.1
+   ],
+   "clump": 0.8,
+   "where": {
+    "patches": 0.2,
+    "scale": 6
+   },
+   "reach": 40
+  },
+  {
+   "id": "marigold",
+   "density": 0.3,
+   "clump": 0.7,
+   "where": {
+    "patches": 0.3,
+    "scale": 5
+   }
+  },
+  {
+   "id": "nasturtium",
+   "density": 0.24,
+   "clump": 0.7,
+   "where": {
+    "patches": 0.3,
+    "scale": 5
+   }
+  }
+ ]
+}

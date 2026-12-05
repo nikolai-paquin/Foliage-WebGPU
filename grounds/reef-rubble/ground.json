@@ -1,0 +1,211 @@
+{
+ "version": 1,
+ "id": "reef-rubble",
+ "name": "Reef rubble",
+ "group": "Under water",
+ "span": 5,
+ "seed": 73,
+ "sky": "#1a6680",
+ "deep": 16,
+ "floor": {
+  "litter": [],
+  "soil": "#d8ccb0",
+  "bare": 0.35,
+  "patch": 1.3,
+  "macro": 0.12,
+  "stones": {
+   "share": 0.25,
+   "colours": [
+    "#e8e0d0",
+    "#d0c4ac",
+    "#bcb098",
+    "#c8a8a0"
+   ],
+   "size": [
+    0.01,
+    0.05
+   ]
+  },
+  "relief": {
+   "bumps": 0.02,
+   "bumpScale": 0.8
+  },
+  "world": [
+   {
+    "colours": [
+     "#a89a7a",
+     "#b0a282"
+    ],
+    "share": 0.2,
+    "scale": 6,
+    "soft": 0.8
+   },
+   {
+    "colours": [
+     "#5a6a32",
+     "#627236"
+    ],
+    "share": 0.14,
+    "scale": 2.5,
+    "soft": 1
+   },
+   {
+    "colours": [
+     "#b07a8a",
+     "#c08a96"
+    ],
+    "share": 0.05,
+    "scale": 1.5,
+    "soft": 1
+   }
+  ]
+ },
+ "stood": [
+  {
+   "id": "brain-coral",
+   "density": 0.032,
+   "size": [
+    0.7,
+    1.2
+   ],
+   "clump": 0.5,
+   "where": {
+    "patches": 0.3,
+    "scale": 12
+   },
+   "reach": 35
+  },
+  {
+   "id": "staghorn-coral",
+   "density": 0.04,
+   "size": [
+    0.7,
+    1.2
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.4,
+    "scale": 12
+   },
+   "reach": 35
+  },
+  {
+   "id": "finger-coral",
+   "density": 0.08,
+   "size": [
+    0.7,
+    1.2
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.4,
+    "scale": 10
+   },
+   "reach": 30
+  },
+  {
+   "id": "sea-fan",
+   "density": 0.024,
+   "size": [
+    0.7,
+    1.2
+   ],
+   "clump": 0.5,
+   "where": {
+    "patches": 0.3,
+    "scale": 12
+   },
+   "reach": 35
+  },
+  {
+   "id": "encrusting-sponge",
+   "density": 0.08,
+   "size": [
+    0.7,
+    1.2
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.3,
+    "scale": 8
+   },
+   "reach": 25
+  },
+  {
+   "id": "tube-sponge",
+   "density": 0.024,
+   "size": [
+    0.7,
+    1.2
+   ],
+   "clump": 0.5,
+   "where": {
+    "patches": 0.3,
+    "scale": 12
+   },
+   "reach": 35
+  },
+  {
+   "id": "sea-anemone",
+   "density": 0.08,
+   "size": [
+    0.7,
+    1.2
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.3,
+    "scale": 8
+   },
+   "reach": 25
+  },
+  {
+   "id": "mushroom-coral",
+   "density": 0.08,
+   "size": [
+    0.7,
+    1.2
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.3,
+    "scale": 8
+   },
+   "reach": 25
+  },
+  {
+   "id": "boulder-coral",
+   "density": 0.016,
+   "size": [
+    0.7,
+    1.2
+   ],
+   "clump": 0.4,
+   "reach": 40
+  },
+  {
+   "id": "sea-urchin",
+   "density": 0.02,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.6,
+   "where": {
+    "patches": 0.3,
+    "scale": 8
+   },
+   "reach": 18
+  },
+  {
+   "id": "starfish",
+   "density": 0.006,
+   "size": [
+    0.8,
+    1.2
+   ],
+   "clump": 0.3,
+   "reach": 15
+  }
+ ]
+}

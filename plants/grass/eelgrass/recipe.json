@@ -1,0 +1,1 @@
+{"version":1,"id":"eelgrass","name":"Eelgrass","kind":"grass","seed":3106,"structure":{"patchRadius":1.2,"density":450,"height":0.9,"heightVary":0.5,"width":0.03,"lean":0.3,"curl":0.5,"clumping":0.3,"flow":0.5,"dryness":0},"surface":{"leaf":"#5a8a40"}}

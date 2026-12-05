@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": "cairn",
+  "name": "Cairn",
+  "kind": "rock",
+  "seed": 191,
+  "structure": {
+    "form": "bed",
+    "count": 7,
+    "size": 0.55,
+    "spread": 0,
+    "sizeVary": 0.55,
+    "height": 0.45,
+    "elongation": 1.3,
+    "facets": 0,
+    "smoothing": 0.4,
+    "roughness": 0.3,
+    "sink": 0.05,
+    "subdiv": 2,
+    "tintVary": 0.8,
+    "stack": 0.9
+  },
+  "surface": {
+    "barkPack": "slate",
+    "rock": "#8a857c"
+  }
+}

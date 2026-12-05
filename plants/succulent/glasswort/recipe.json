@@ -1,0 +1,35 @@
+{
+ "version": 1,
+ "id": "glasswort",
+ "name": "Glasswort",
+ "kind": "succulent",
+ "seed": 2833,
+ "structure": {
+  "form": "column",
+  "height": 0.12,
+  "radius": 0.01,
+  "ribs": 0,
+  "ribDepth": 0,
+  "stems": 14,
+  "flare": 1,
+  "spines": 0,
+  "flowers": 0
+ },
+ "foliage": {
+  "leafShape": "needle",
+  "leafAspect": 0.3
+ },
+ "surface": {
+  "bark": "#6a9a3a",
+  "barkType": "smooth",
+  "barkRough": 0.05,
+  "barkDeep": "#8a3a2a",
+  "barkAccent": "#a8b848",
+  "leaf": "#6a9a3a"
+ },
+ "motion": {
+  "sway": 0,
+  "flutter": 0,
+  "stiffness": 1
+ }
+}

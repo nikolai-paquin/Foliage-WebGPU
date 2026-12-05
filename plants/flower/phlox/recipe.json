@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "phlox",
+  "name": "Garden phlox",
+  "kind": "flower",
+  "seed": 2302,
+  "structure": {
+    "stems": 8,
+    "stemHeight": 0.6,
+    "stemRadius": 0.0035,
+    "bend": 0.12,
+    "spacing": 0.05,
+    "headType": "umbel",
+    "flowers": 60,
+    "spire": 0.7,
+    "petalCount": 5,
+    "petalLength": 0.012,
+    "petalWidth": 0.011,
+    "petalCurl": 0.1,
+    "headSize": 0.06,
+    "blotch": 0.3,
+    "basalLeaves": 0,
+    "stemLeaves": 18,
+    "leafTaper": 0.25
+  },
+  "foliage": {
+    "leafShape": "lanceolate",
+    "leafAspect": 0.35,
+    "leafSize": 0.1,
+    "petiole": 0,
+    "arrangement": "opposite",
+    "leafUp": 0.5,
+    "leafDroop": 0.2,
+    "serration": 0,
+    "edge": "smooth"
+  },
+  "surface": {
+    "bark": "#4e7034",
+    "leaf": "#46703a",
+    "petal": "#e47ab4",
+    "centre": "#b8306e"
+  }
+}

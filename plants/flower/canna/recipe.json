@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "id": "canna",
+  "name": "Canna",
+  "kind": "flower",
+  "seed": 2404,
+  "structure": {
+    "stems": 4,
+    "stemHeight": 1.3,
+    "stemRadius": 0.012,
+    "bend": 0.08,
+    "spacing": 0.1,
+    "headType": "bell",
+    "spire": 1,
+    "flowers": 10,
+    "petalCount": 4,
+    "petalLength": 0.08,
+    "petalWidth": 0.04,
+    "petalCurl": 0.8,
+    "headSize": 0.01,
+    "tube": 0.5,
+    "tubeFlare": 0.8,
+    "fill": 0.5,
+    "buds": 0.3,
+    "basalLeaves": 0,
+    "stemLeaves": 8,
+    "leafTaper": 0.6,
+    "ombre": 1
+  },
+  "foliage": {
+    "leafShape": "elliptic",
+    "leafAspect": 0.5,
+    "leafSize": 0.6,
+    "petiole": 0,
+    "arrangement": "alternate",
+    "leafUp": 0.7,
+    "leafDroop": 0.3,
+    "serration": 0,
+    "edge": "smooth",
+    "veins": "parallel",
+    "veinStrength": 0.8,
+    "gloss": 0.6
+  },
+  "surface": {
+    "bark": "#5a3a30",
+    "leaf": "#5a3238",
+    "petal": "#f05a1a",
+    "centre": "#e0281a"
+  }
+}

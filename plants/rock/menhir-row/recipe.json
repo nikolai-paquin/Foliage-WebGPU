@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "menhir-row",
+  "name": "Menhir row",
+  "kind": "rock",
+  "seed": 2210,
+  "structure": {
+    "form": "pillar",
+    "count": 6,
+    "size": 1,
+    "spread": 3.5,
+    "sizeVary": 0.6,
+    "height": 3,
+    "roughness": 0.7,
+    "wear": 0.35,
+    "facets": 5,
+    "cutDepth": 0.15,
+    "sink": 0.05,
+    "subdiv": 3,
+    "tintVary": 0.5,
+    "path": 0.03
+  },
+  "surface": {
+    "barkPack": "granite",
+    "lichen": 0.45,
+    "moss": 0.15
+  }
+}

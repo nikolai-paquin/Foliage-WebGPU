@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "areca-palm",
+  "name": "Areca palm",
+  "kind": "palm",
+  "seed": 203,
+  "structure": {
+    "height": 4,
+    "trunkRadius": 0.04,
+    "lean": 0.6,
+    "curve": 0.6,
+    "swell": 0,
+    "rings": 1,
+    "fronds": 12,
+    "frondLength": 1.6,
+    "leaflets": 34,
+    "leafletLength": 0.18,
+    "leafletAngle": 50,
+    "arch": 0.8,
+    "spread": 0.6,
+    "petiole": 0.15,
+    "clump": 5
+  },
+  "foliage": {
+    "gloss": 0.5,
+    "leafShape": "lanceolate",
+    "leafAspect": 0.2,
+    "fold": 0.4,
+    "edge": "smooth",
+    "serration": 0
+  },
+  "surface": {
+    "bark": "#a8a640",
+    "barkType": "smooth",
+    "barkRough": 0.1,
+    "barkDeep": "#7a7a2a",
+    "barkAccent": "#c8c060",
+    "leaf": "#6a9a2a"
+  },
+  "motion": {
+    "sway": 0.5,
+    "stiffness": 0.4,
+    "flutter": 0.7
+  }
+}
