@@ -2,7 +2,7 @@
 
 The `<foliage-plant>` web component: one plant in any page, no interface. three.js is a peer dependency.
 
-Part of Foliage, an open-source generator for trees, bushes, grass, ferns, flowers and more, each grown from a recipe under 2 KB. The full guide, the recipe format and the plants are in the [Foliage repository](https://github.com/nikolai-paquin/WebGPU-Foliage-Generator) (`docs/USAGE.md`, `docs/RECIPE.md`, `docs/EXPORT.md`).
+Part of Foliage, an open-source generator for trees, bushes, grass, ferns, flowers and more, each grown from a recipe under 2 KB. The full guide, the recipe format and the plants are in the [Foliage repository](https://github.com/nikolai-paquin/Foliage-WebGPU) (`docs/USAGE.md`, `docs/RECIPE.md`, `docs/EXPORT.md`).
 
 ```html
 <script type="module">import '@foliage/element/define';</script>

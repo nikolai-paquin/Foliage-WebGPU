@@ -2,7 +2,7 @@
 
 The three.js adapter for Foliage: plant meshes with wind and leaf shading, scenes, and the museum stage. three.js is a peer dependency (0.170 to below 0.200).
 
-Part of Foliage, an open-source generator for trees, bushes, grass, ferns, flowers and more, each grown from a recipe under 2 KB. The full guide, the recipe format and the plants are in the [Foliage repository](https://github.com/nikolai-paquin/WebGPU-Foliage-Generator) (`docs/USAGE.md`, `docs/RECIPE.md`, `docs/EXPORT.md`).
+Part of Foliage, an open-source generator for trees, bushes, grass, ferns, flowers and more, each grown from a recipe under 2 KB. The full guide, the recipe format and the plants are in the [Foliage repository](https://github.com/nikolai-paquin/Foliage-WebGPU) (`docs/USAGE.md`, `docs/RECIPE.md`, `docs/EXPORT.md`).
 
 ```js
 import { grow, normalise } from '@foliage/core';

@@ -2,7 +2,7 @@
 
 GLB export with levels of detail for Foliage plants, as a library and as the `foliage` command. No three.js, no DOM.
 
-Part of Foliage, an open-source generator for trees, bushes, grass, ferns, flowers and more, each grown from a recipe under 2 KB. The full guide, the recipe format and the plants are in the [Foliage repository](https://github.com/nikolai-paquin/WebGPU-Foliage-Generator) (`docs/USAGE.md`, `docs/RECIPE.md`, `docs/EXPORT.md`).
+Part of Foliage, an open-source generator for trees, bushes, grass, ferns, flowers and more, each grown from a recipe under 2 KB. The full guide, the recipe format and the plants are in the [Foliage repository](https://github.com/nikolai-paquin/Foliage-WebGPU) (`docs/USAGE.md`, `docs/RECIPE.md`, `docs/EXPORT.md`).
 
 ```bash
 npx foliage export recipe.json -o out/ --engine godot

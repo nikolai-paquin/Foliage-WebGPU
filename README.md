@@ -2,9 +2,9 @@
 
 Plants for the web, grown in the browser from a recipe of a few hundred bytes: trees, bushes, grass, ferns, flowers, palms, bamboo, succulents, rocks, logs, mushrooms and leaf litter, with wind that runs on the graphics card and a pointer that lights, pushes and brushes them. Use one as a `<foliage-plant>` tag, in your own three.js scene, or as a GLB file.
 
-**[Live demo: the studio in your browser](https://nikolai-paquin.github.io/WebGPU-Foliage-Generator/)**
+**[Live demo: the studio in your browser](https://nikolai-paquin.github.io/Foliage-WebGPU/)**
 
-This is the **WebGPU version**. The demo draws through WebGPU where your browser has it and through WebGL where it has not; the WebGL | WebGPU link in the studio's top bar switches between them. Also live: [a forest to walk through](https://nikolai-paquin.github.io/WebGPU-Foliage-Generator/world.html?demo&gpu), [grounds](https://nikolai-paquin.github.io/WebGPU-Foliage-Generator/ground.html?gpu) and the experimental [cluster forest](https://nikolai-paquin.github.io/WebGPU-Foliage-Generator/forest.html) (real-triangle leaves, WebGPU only). What differs from WebGL is in [docs/WEBGPU.md](docs/WEBGPU.md). The WebGL original stays in its own repository: [WebGL-Foliage-Generator](https://github.com/nikolai-paquin/WebGL-Foliage-Generator).
+This is the **WebGPU version**. The demo draws through WebGPU where your browser has it and through WebGL where it has not; the WebGL | WebGPU link in the studio's top bar switches between them. Also live: [a forest to walk through](https://nikolai-paquin.github.io/Foliage-WebGPU/world.html?demo&gpu), [grounds](https://nikolai-paquin.github.io/Foliage-WebGPU/ground.html?gpu) and the experimental [cluster forest](https://nikolai-paquin.github.io/Foliage-WebGPU/forest.html) (real-triangle leaves, WebGPU only). What differs from WebGL is in [docs/WEBGPU.md](docs/WEBGPU.md). The WebGL original stays in its own repository: [WebGL-Foliage-Generator](https://github.com/nikolai-paquin/WebGL-Foliage-Generator).
 
 ![The plants in the studio](docs/sheet.png)
 
@@ -13,7 +13,7 @@ This is the **WebGPU version**. The demo draws through WebGPU where your browser
 ## Quick start
 
 ```bash
-git clone https://github.com/nikolai-paquin/WebGPU-Foliage-Generator.git && cd WebGPU-Foliage-Generator
+git clone https://github.com/nikolai-paquin/Foliage-WebGPU.git && cd Foliage-WebGPU
 npm install
 npm run dev        # the studio: http://localhost:5284 (press F for the museum view, ? for shortcuts)
 npm run build

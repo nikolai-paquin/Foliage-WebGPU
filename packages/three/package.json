@@ -5,11 +5,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/nikolai-paquin/WebGPU-Foliage-Generator.git",
+    "url": "git+https://github.com/nikolai-paquin/Foliage-WebGPU.git",
     "directory": "packages/three"
   },
-  "homepage": "https://github.com/nikolai-paquin/WebGPU-Foliage-Generator#readme",
-  "bugs": "https://github.com/nikolai-paquin/WebGPU-Foliage-Generator/issues",
+  "homepage": "https://github.com/nikolai-paquin/Foliage-WebGPU#readme",
+  "bugs": "https://github.com/nikolai-paquin/Foliage-WebGPU/issues",
   "private": true,
   "type": "module",
   "sideEffects": [
